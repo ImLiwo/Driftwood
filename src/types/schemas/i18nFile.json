@@ -3,7 +3,7 @@
 	"$schema": "http://json-schema.org/draft-07/schema#",
 	"definitions": {
 		"Env": {
-			"enum": ["main", "inject", "popup", "background", "roseal"],
+			"enum": ["main", "inject", "popup", "background"],
 			"type": "string"
 		},
 		"I18nDetail": {

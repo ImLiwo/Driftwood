@@ -1,19 +1,23 @@
 {
+	"name": "driftwood",
 	"private": true,
 	"sideEffects": false,
+	"workspaces": [
+		"packages/*"
+	],
 	"scripts": {
 		"build": "bun i && bun ./scripts/build.ts",
 		"redist": "bun i && bun ./scripts/buildRedistribution.ts",
 		"get-src": "bun ./scripts/getSrc.ts",
 		"get-i18n": "bun ./scripts/getCrowdinI18n.ts",
-		"sign-amo": "bun ./scripts/signAMO.ts",
 		"convert-crowdin-i18n": "bun ./scripts/convertCrowdinI18n.ts",
 		"dev": "bun --watch ./scripts/dev.ts",
 		"schema": "bun ts-json-schema-generator --path ./scripts/build/constants.ts --type Manifest --tsconfig ./tsconfig.json > ./src/types/schemas/manifest.json && bun ts-json-schema-generator --path ./scripts/build/constants.ts --type I18nFile --tsconfig ./tsconfig.json > ./src/types/schemas/i18nFile.json",
 		"lint": "bun biome lint ./",
 		"fmt": "bun biome format ./",
 		"check": "bun biome check ./ --fix",
-		"lc": "find . -name '*.ts*' -not -path './node_modules/*' -not -path './secret/*' -not -name '*.gen.*' | xargs wc -l"
+		"lc": "find . -name '*.ts*' -not -path './node_modules/*' -not -path './secret/*' -not -name '*.gen.*' | xargs wc -l",
+		"icons": "bun ./scripts/genIcons.ts"
 	},
 	"dependencies": {
 		"@formatjs/intl-durationformat": "0.11.1",
@@ -24,7 +28,7 @@
 		"@phosphor-icons/react": "2.1.10",
 		"@preact/compat": "17.1.2",
 		"@preact/signals": "2.11.4",
-		"@roseal/http-client": "github:RoSeal-Extension/HTTPClient#0.3.7",
+		"@driftwood/http-client": "workspace:*",
 		"chart.js": "4.6.1",
 		"classnames": "2.5.1",
 		"client-zip": "2.5.1",
@@ -68,14 +72,18 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.3",
 		"@formatjs/icu-messageformat-parser": "3.5.22",
+		"@resvg/resvg-js": "^2.6.2",
 		"@total-typescript/ts-reset": "0.6.1",
 		"@types/angular": "1.8.9",
 		"@types/bun": "1.4.4",
 		"@types/chrome": "0.3.6",
+		"@types/d3-drag": "3.0.7",
 		"@types/fs-extra": "11.0.4",
 		"@types/html-minifier-terser": "7.0.2",
 		"@types/klaw": "3.0.8",
 		"@types/react": "npm:@preact/compat@17.1.2",
+		"@types/react-simple-maps": "3.0.6",
+		"@types/tinycolor2": "1.4.6",
 		"fs-extra": "11.4.1",
 		"html-minifier-terser": "7.2.0",
 		"jsonc-parser": "3.3.1",
@@ -84,9 +92,6 @@
 		"sass-embedded": "1.106.1",
 		"ts-json-schema-generator": "2.9.0",
 		"typescript": "7.0.2",
-		"web-ext": "10.8.0",
-		"@types/d3-drag": "3.0.7",
-		"@types/tinycolor2": "1.4.6",
-		"@types/react-simple-maps": "3.0.6"
+		"web-ext": "10.8.0"
 	}
 }

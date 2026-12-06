@@ -1,0 +1,40 @@
+{
+    "disabledFeatures": ["avatarItemQuickFreePurchase", "bypassUserInventoryBadges"],
+    "disabledFeaturesV2": [{
+        "id": "moveExperienceEvents",
+        "variants": [0, 1]
+    }, {
+        "id": "experienceLiveStatsChart"
+    }, {
+        "id": "customEmojis"
+    }, {
+        "id": "improvedConnectionsCarousel"
+    }, {
+        "id": "avatarItemArchiveInInventory"
+    }, {
+        "id": "avatarEditorSearch"
+    }, {
+        "id": "viewUserProfileLocale"
+    }, {
+        "id": "improvedServerJoinModal.useDeepLinkProtocol",
+        "versions": ["2.1.20"]
+    }, {
+        "id": "hexBodyColors"
+    }, {
+        "id": "moveAgeBracket"
+    }, {
+        "id": "improvedUserCurrentlyWearing"
+    }, {
+        "id": "improvedAvatarBodySection"
+    }, {
+        "id": "improvedServerJoinModal.tryGetMatchmadeServer",
+        "versions": ["2.1.48", "2.1.49"]
+    }, {
+        "id": "experienceStoreFiltering"
+    }, {
+        "id": "viewExperienceTopSongs"
+    }, {
+        "id": "improvedExperienceServersTab",
+        "variants": [1]
+    }]
+}

@@ -4,7 +4,7 @@ import { handleI18NNamespace } from "./build/utils";
 
 const formattedData = handleI18NNamespace(
 	data as unknown as I18nFile,
-	["main", "inject", "popup", "roseal", "background", "manifest"],
+	["main", "inject", "popup", "background", "manifest"],
 	undefined,
 	undefined,
 	true,
@@ -25,4 +25,4 @@ for (const key in formattedData) {
 	};
 }
 
-await Bun.write("builds-dist/RoSeal-Extension-i18n.json", JSON.stringify(newData, null, 2));
+await Bun.write("builds-dist/Driftwood-i18n.json", JSON.stringify(newData, null, 2));

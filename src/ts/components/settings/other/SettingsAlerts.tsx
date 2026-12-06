@@ -2,7 +2,7 @@ import MdOutlineError from "@material-symbols/svg-400/outlined/error-fill.svg";
 import { useEffect, useState } from "preact/hooks";
 import { FEATURE_STORAGE_KEY } from "src/ts/helpers/features/constants";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
-import { getRoSealUrl } from "src/ts/utils/baseUrls";
+import { getDriftwoodDataPermissionOrigin } from "src/ts/utils/baseUrls";
 import { initialLaunchDataFetch } from "src/ts/utils/interastral";
 import useHasPermissions from "../../hooks/useHasPermissions";
 import usePromise from "../../hooks/usePromise";
@@ -16,9 +16,9 @@ export default function SettingsAlerts() {
 				.catch(() => false),
 		[],
 	);
-	const rosealSiteAccessible = useHasPermissions(
+	const driftwoodSiteAccessible = useHasPermissions(
 		{
-			origins: [`*://${getRoSealUrl("*", "/*")}`],
+			origins: [getDriftwoodDataPermissionOrigin()],
 		},
 		true,
 	);
@@ -40,12 +40,12 @@ export default function SettingsAlerts() {
 		return () => clearTimeout(timeout);
 	}, []);
 
-	let alertCase: "storageUnavailable" | "rosealPermissionRequired" | "otherReason" | undefined;
+	let alertCase: "storageUnavailable" | "driftwoodPermissionRequired" | "otherReason" | undefined;
 
 	if (storageAccessible === false) {
 		alertCase = "storageUnavailable";
-	} else if (!rosealSiteAccessible) {
-		alertCase = "rosealPermissionRequired";
+	} else if (!driftwoodSiteAccessible) {
+		alertCase = "driftwoodPermissionRequired";
 	} else if (featuresLoaded === false) {
 		alertCase = "otherReason";
 	}
@@ -54,7 +54,7 @@ export default function SettingsAlerts() {
 		return (
 			<div className="settings-alert section-content">
 				<div className="alert-icon">
-					<MdOutlineError className="roseal-icon" />
+					<MdOutlineError className="driftwood-icon" />
 				</div>
 				<div className="alert-text">
 					<div className="container-header">

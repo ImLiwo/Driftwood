@@ -43,7 +43,7 @@ export default function FavoriteItemButton({ assetId, canFavorite }: FavoriteIte
 	return (
 		<div
 			className={classNames("favorites-button-container", {
-				"roseal-disabled": !canFavorite,
+				"driftwood-disabled": !canFavorite,
 			})}
 		>
 			{/* weird padding fix, do not remove*/}
@@ -57,7 +57,7 @@ export default function FavoriteItemButton({ assetId, canFavorite }: FavoriteIte
 						<button
 							type="button"
 							id="toggle-favorite"
-							className="roseal-btn"
+							className="driftwood-btn"
 							onClick={
 								canFavorite
 									? () => {

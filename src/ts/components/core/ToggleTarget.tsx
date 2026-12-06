@@ -10,7 +10,7 @@ export type ToggleTargetProps = {
 	id?: string;
 	includeToggleTarget?: boolean;
 	children?: ComponentChildren;
-	includeRoSealPrefix?: boolean;
+	includeDriftwoodPrefix?: boolean;
 };
 
 export default function ToggleTarget({
@@ -20,12 +20,12 @@ export default function ToggleTarget({
 	id,
 	children,
 	includeToggleTarget = true,
-	includeRoSealPrefix = true,
+	includeDriftwoodPrefix = true,
 }: ToggleTargetProps) {
 	const [collapsed, setCollapsed] = useState(true);
 	const [canCollapse, setCanCollapse] = useState(false);
 
-	const prefix = includeRoSealPrefix ? "roseal-" : "";
+	const prefix = includeDriftwoodPrefix ? "driftwood-" : "";
 	return (
 		<div
 			className={classNames(

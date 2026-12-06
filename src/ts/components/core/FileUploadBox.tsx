@@ -18,7 +18,7 @@ export default function FileUploadBox({
 }: FileUploadBoxProps) {
 	return (
 		<div
-			className={classNames("roseal-file-upload-container", className, {
+			className={classNames("driftwood-file-upload-container", className, {
 				disabled,
 				slim,
 			})}

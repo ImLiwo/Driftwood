@@ -92,7 +92,7 @@ export default function R2EButtons({ state }: R2EButtonsProps) {
 				</div>
 			</SimpleModal>
 			<Button
-				className="roseal-requestR2e"
+				className="driftwood-requestR2e"
 				size="sm"
 				type="control"
 				disabled={state.value.pending || state.value.hasError}
@@ -178,7 +178,7 @@ export default function R2EButtons({ state }: R2EButtonsProps) {
 			</Button>
 			{state.value.downloadUrl && (
 				<Button
-					className="roseal-markR2eRead"
+					className="driftwood-markR2eRead"
 					size="sm"
 					type="control"
 					disabled={!state.value.messageIds.length}

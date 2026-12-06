@@ -16,8 +16,8 @@ export default function FileUpload({
 	return (
 		<input
 			type="file"
-			className={classNames("roseal-file-input", className, {
-				"roseal-disabled": disabled,
+			className={classNames("driftwood-file-input", className, {
+				"driftwood-disabled": disabled,
 			})}
 			accept={format}
 			disabled={disabled}

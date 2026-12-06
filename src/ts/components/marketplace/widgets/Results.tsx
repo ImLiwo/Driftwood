@@ -25,7 +25,7 @@ export type MarketplaceResultsContainerProps = {
 
 export default function MarketplaceResultsContainer({ tabs }: MarketplaceResultsContainerProps) {
 	const [widgets, , error] = usePromise(() => {
-		const requestId = `roseal_${crypto.randomUUID()}`;
+		const requestId = `driftwood_${crypto.randomUUID()}`;
 
 		return Promise.all(
 			tabs.map((context) =>
@@ -74,7 +74,7 @@ export default function MarketplaceResultsContainer({ tabs }: MarketplaceResults
 	if (error) return null;
 
 	return (
-		<div id="roseal-main-view">
+		<div id="driftwood-main-view">
 			<div id="react-items-container" className="results-container">
 				<div id="results" className="results-container">
 					{!widgets && (

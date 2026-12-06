@@ -138,6 +138,8 @@ export const ONBOARDING_COMPLETED_STORAGE_KEY = "onboarding.completed";
 export const FFLAGS_APPLICATION_NAME = "PCDesktopClient";
 
 export const SEAL_EMOJI_CODE = "🦭";
+// Shown next to Driftwood-added UI (passed to messages as {sealEmoji})
+export const BRAND_EMOJI_CODE = "🪵";
 export const TACO_EMOJI_CODE = "🌮";
 export const KITTY_EMOJI_CODE = "🐈";
 

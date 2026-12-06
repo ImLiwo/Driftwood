@@ -279,7 +279,7 @@ export function transformState(
 					})),
 					subtitle: "",
 					topic: customSort.name,
-					topicId: `rosealCustom_${customSort.id}`,
+					topicId: `driftwoodCustom_${customSort.id}`,
 					treatmentType: "Carousel",
 					topicLayoutData: {},
 				});
@@ -342,7 +342,7 @@ export function transformState(
 		}
 	}
 	for (const sort of secondSorts) {
-		if (startingSecondIndex === -1 || !String(sort.sort.topicId).startsWith("rosealCustom_")) {
+		if (startingSecondIndex === -1 || !String(sort.sort.topicId).startsWith("driftwoodCustom_")) {
 			newState.push(sort.sort);
 		} else {
 			newState.splice(startingSecondIndex - 1, 0, sort.sort);
@@ -403,12 +403,12 @@ export function getTreeLayout(
 			if (
 				playlists &&
 				typeof sort.topicId === "string" &&
-				sort.topicId.startsWith("rosealCustom_")
+				sort.topicId.startsWith("driftwoodCustom_")
 			) {
 				for (let i = 0; i < playlists.length; i++) {
 					const item = playlists[i];
 
-					if (sort.topicId === `rosealCustom_${item.id}`) {
+					if (sort.topicId === `driftwoodCustom_${item.id}`) {
 						playlist = item;
 						playlistIndex = i;
 

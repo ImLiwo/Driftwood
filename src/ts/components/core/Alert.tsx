@@ -27,7 +27,7 @@ export default function Alert({
 		<>
 			{show && (
 				<div
-					className={classNames(`alert alert-${type} roseal-alert`, className)}
+					className={classNames(`alert alert-${type} driftwood-alert`, className)}
 					role="alert"
 				>
 					{contentLink ? (

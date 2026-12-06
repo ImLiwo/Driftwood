@@ -59,7 +59,7 @@ export default function AvatarEditorSearch({ filters }: AvatarEditorSearchProps)
 
 	return (
 		<div
-			className={classNames("roseal-search-filters", {
+			className={classNames("driftwood-search-filters", {
 				"half-width": halfWidth,
 			})}
 		>

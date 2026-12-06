@@ -1,4 +1,4 @@
-import type { HTTPRequestCredentials } from "@roseal/http-client";
+import type { HTTPRequestCredentials } from "@driftwood/http-client";
 import { getRobloxUrl } from "src/ts/utils/baseUrls.ts";
 import { getOrSetCache, getOrSetCaches } from "../../cache.ts";
 import { httpClient } from "../main.ts";

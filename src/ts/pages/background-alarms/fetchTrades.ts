@@ -14,8 +14,8 @@ import { getCurrentAuthenticatedUser } from "src/ts/helpers/requests/services/ac
 import { getTradeById, listTrades } from "src/ts/helpers/requests/services/trades";
 import { storage } from "src/ts/helpers/storage";
 import {
-	getRoSealNotificationIcon,
-	showRoSealNotification,
+	getDriftwoodNotificationIcon,
+	showDriftwoodNotification,
 } from "src/ts/utils/background/notifications";
 import type { BackgroundAlarmListener } from "src/types/dataTypes";
 
@@ -69,11 +69,11 @@ export async function fetchTradesAndUpdateData() {
 											theirOfferRAP += item.recentAveragePrice;
 										}
 
-										await showRoSealNotification(
+										await showDriftwoodNotification(
 											`${TRADING_NOTIFICATIONS_NOTIFICATION_PREFIX}${tradeStatusType}:${item.id}`,
 											{
 												type: "list",
-												iconUrl: await getRoSealNotificationIcon({
+												iconUrl: await getDriftwoodNotificationIcon({
 													type: "AvatarHeadShot",
 													targetId: item.user.id,
 													size: "420x420",

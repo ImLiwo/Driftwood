@@ -372,7 +372,7 @@ export default function FriendsListCarousel({
 
 	return (
 		<div
-			className="react-friends-carousel-container roseal-friends-carousel-container"
+			className="react-friends-carousel-container driftwood-friends-carousel-container"
 			onMouseEnter={() => setIsHovering(true)}
 			onMouseLeave={() => setIsHovering(false)}
 		>

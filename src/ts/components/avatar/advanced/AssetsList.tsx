@@ -403,8 +403,8 @@ export function AssetsList({
 			)}
 			{wornAssets?.length ? (
 				<ul
-					className={classNames("assets-list list-striped roseal-scrollbar", {
-						"roseal-disabled": isUpdating,
+					className={classNames("assets-list list-striped driftwood-scrollbar", {
+						"driftwood-disabled": isUpdating,
 					})}
 				>
 					{wornAssets.map((asset) => (

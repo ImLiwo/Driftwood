@@ -41,7 +41,7 @@ export default function Dropdown<T extends string | number | boolean | undefined
 
 	return (
 		<div
-			className={classNames("roseal-dropdown rbx-select-group select-group", className, {
+			className={classNames("driftwood-dropdown rbx-select-group select-group", className, {
 				"rbx-select-group-borderless": borderless,
 				disabled,
 			})}
@@ -150,7 +150,7 @@ export function BootstrapDropdown<T extends string | number | boolean | undefine
 		<BSDropdown
 			{...otherProps}
 			id={id}
-			className={classNames(className, "roseal-bootstrap-dropdown", "input-group-btn", {
+			className={classNames(className, "driftwood-bootstrap-dropdown", "input-group-btn", {
 				"dropdown-fit-content": fitContent,
 			})}
 		>

@@ -10,7 +10,7 @@ import {
 	getRobloxExperiments,
 	type RobloxExperiment,
 	type RobloxExperimentVariable,
-} from "src/ts/helpers/requests/services/roseal";
+} from "src/ts/helpers/requests/services/driftwood";
 import Button from "../../core/Button";
 import Dropdown from "../../core/Dropdown";
 import useFeatureValue from "../../hooks/useFeatureValue";

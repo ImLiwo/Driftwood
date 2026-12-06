@@ -8,8 +8,8 @@ export type GameJoinAttemptOrigin =
 	| "friendServerListJoin"
 	| "privateServerListJoin"
 	| "PlayButton"
-	| "RoSealFetchInfo"
-	| "RoSealActivityNotification";
+	| "DriftwoodFetchInfo"
+	| "DriftwoodActivityNotification";
 
 export type GetPrivateServerDataRequest = {
 	placeId: number;

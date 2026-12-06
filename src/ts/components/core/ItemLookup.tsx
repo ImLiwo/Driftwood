@@ -94,7 +94,7 @@ export default function ItemLookup<
 			{open && (
 				<ul
 					className={classNames(
-						"dropdown-menu search-results-dropdown-menu roseal-scrollbar",
+						"dropdown-menu search-results-dropdown-menu driftwood-scrollbar",
 						listClassName,
 					)}
 				>

@@ -312,7 +312,7 @@ export default {
 								eventCount={count}
 								pastEvents={pastEvents}
 								onRender={() => {
-									resolve("#roseal-current-events-container");
+									resolve("#driftwood-current-events-container");
 								}}
 							/>,
 							aboutTab,
@@ -671,7 +671,7 @@ export default {
 						placeId,
 						overridePlatformType: deviceMeta?.platformType ?? "Desktop",
 						gameJoinAttemptId: crypto.randomUUID(),
-						joinOrigin: "RoSealFetchInfo",
+						joinOrigin: "DriftwoodFetchInfo",
 						requireSuccessful: false,
 					}).then((data) => {
 						if (data?.success && data.data?.sessionInfo.placeId === placeId) {
@@ -706,7 +706,7 @@ export default {
 					placeId: rootPlaceId,
 					overridePlatformType: deviceMeta?.platformType ?? "Desktop",
 					gameJoinAttemptId: crypto.randomUUID(),
-					joinOrigin: "RoSealFetchInfo",
+					joinOrigin: "DriftwoodFetchInfo",
 					requireSuccessful: false,
 				}).then((data) => {
 					const ban = data?.statusData?.creatorExperienceBan;

@@ -1,6 +1,6 @@
 import classNames from "classnames";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
-import type { RobloxSharedExperiencePass } from "src/ts/helpers/requests/services/roseal";
+import type { RobloxSharedExperiencePass } from "src/ts/helpers/requests/services/driftwood";
 import { getPassDetailsLink } from "src/ts/utils/links";
 import RobuxView from "../../core/RobuxView";
 import Thumbnail from "../../core/Thumbnail";

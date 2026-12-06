@@ -1,12 +1,12 @@
 {
   "$schema": "../../../../src/types/schemas/i18nFile.json",
   "manifest": {
-    "$context": "RoSeal extension manifest file",
+    "$context": "Driftwood extension manifest file",
     "$types": [
       "manifest"
     ],
     "name": {
-      "$message": "RoSeal - покращення роблокса!",
+      "$message": "Driftwood - покращення роблокса!",
       "$context": "The name of the extension as shown in chrome://extensions, or about:addons"
     },
     "description": {
@@ -15,7 +15,7 @@
     },
     "action": {
       "title": {
-        "$message": "Відкрити налаштування RoSeal",
+        "$message": "Відкрити налаштування Driftwood",
         "$context": "The title of the extension action button"
       }
     }
@@ -28,10 +28,10 @@
     "$context": "Notification strings",
     "startup": {
       "context": {
-        "$message": "Повідомлення про запуск RoSeal"
+        "$message": "Повідомлення про запуск Driftwood"
       },
       "title": {
-        "$message": "RoSeal запустився"
+        "$message": "Driftwood запустився"
       },
       "message": {
         "$message": "Привіт друже, {displayName}",
@@ -42,7 +42,7 @@
     },
     "trades": {
       "context": {
-        "$message": "Повідомлення про трейд від RoSeal"
+        "$message": "Повідомлення про трейд від Driftwood"
       },
       "title": {
         "Open": {
@@ -220,9 +220,9 @@
         }
       }
     },
-    "rosealSettings": {
-      "$message": "{sealEmoji} Налаштування RoSeal",
-      "$context": "The option to option RoSeal settings in the Roblox settings page navigation"
+    "driftwoodSettings": {
+      "$message": "{sealEmoji} Налаштування Driftwood",
+      "$context": "The option to option Driftwood settings in the Roblox settings page navigation"
     },
     "voiceSuspensionDate": {
       "$message": "Доступ буде відновлено через {date}",
@@ -279,9 +279,9 @@
       }
     }
   },
-  "rosealSettings": {
-    "$message": "{sealEmoji} Налаштування Roseal",
-    "$context": "The title of the RoSeal settings page"
+  "driftwoodSettings": {
+    "$message": "{sealEmoji} Налаштування Driftwood",
+    "$context": "The title of the Driftwood settings page"
   },
   "experience.playtime": {
     "times": {
@@ -1110,22 +1110,22 @@
       "$context": "Modal title",
       "install": {
         "$context": "From install",
-        "$message": "Ласкаво просимо до {sealEmoji} RoSeal!"
+        "$message": "Ласкаво просимо до {sealEmoji} Driftwood!"
       },
       "update": {
         "$context": "From update",
-        "$message": "{sealEmoji} Roseal оновлено"
+        "$message": "{sealEmoji} Driftwood оновлено"
       }
     },
     "body": {
       "$context": "Modal body, rating section has 3 different variants for each web store",
       "install": {
         "$context": "From install",
-        "$message": "Дякую за завантаження RoSeal! Ти можеш подивитися усі RoSeal фішки та кастомізувати їх як ти захочеш в налаштуваннях RoSeal: {image}Після цього будь ласка залиш коментар що тобі сподобалось у <webStoreLink>{target, select, edge {Майкрософт Едж плагіни} firefox {Firefox плагіни} other {Хром плагіни} }</webStoreLink>."
+        "$message": "Дякую за завантаження Driftwood! Ти можеш подивитися усі Driftwood фішки та кастомізувати їх як ти захочеш в налаштуваннях Driftwood: {image}Після цього будь ласка залиш коментар що тобі сподобалось у <webStoreLink>{target, select, edge {Майкрософт Едж плагіни} firefox {Firefox плагіни} other {Хром плагіни} }</webStoreLink>."
       },
       "update": {
         "$context": "From update",
-        "$message": "RoSeal було оновлено до версії 2.0! Ти можеш подивитися усі нові фішки та кастомізувати їх як захочеш в налаштуваннях RoSeal:\n{image}<changelogLink>Натисни сюда щоб подивитися що додали у 2.0</changelogLink>Після того як все подивишся, будь ласка залиш гарний коментар у  <webStoreLink>{target, select, edge {Майкрософт Едж плагіни} firefox {Firefox плагіни} other {Хром плагіни} }</webStoreLink>."
+        "$message": "Driftwood було оновлено до версії 2.0! Ти можеш подивитися усі нові фішки та кастомізувати їх як захочеш в налаштуваннях Driftwood:\n{image}<changelogLink>Натисни сюда щоб подивитися що додали у 2.0</changelogLink>Після того як все подивишся, будь ласка залиш гарний коментар у  <webStoreLink>{target, select, edge {Майкрософт Едж плагіни} firefox {Firefox плагіни} other {Хром плагіни} }</webStoreLink>."
       }
     },
     "action": {
@@ -1133,7 +1133,7 @@
       "$context": "Modal action button"
     },
     "neutral": {
-      "$message": "Відкрити налаштування Roseal",
+      "$message": "Відкрити налаштування Driftwood",
       "$context": "Modal neutral button, goes to the settings page"
     }
   },
@@ -1152,7 +1152,7 @@
     },
     "messages": {
       "nonEnglish": {
-        "$message": "Схоже, що RoSeal не має перекладу на твою мову(",
+        "$message": "Схоже, що Driftwood не має перекладу на твою мову(",
         "$context": "You can set this to whatever you want, but this shows on the home user header"
       },
       "default": {
@@ -1401,7 +1401,7 @@
           "$context": "Home user header message"
         },
         "62": {
-          "$message": "Готов до нового оновлення RoSeal?",
+          "$message": "Готов до нового оновлення Driftwood?",
           "$context": "Home user header message"
         },
         "63": {
@@ -1902,7 +1902,7 @@
     }
   },
   "settings": {
-    "$context": "RoSeal Settings pages",
+    "$context": "Driftwood Settings pages",
     "alerts": {
       "storageUnavailable": {
         "$context": "Storage unavailable thing",
@@ -1910,16 +1910,16 @@
           "$message": "Критично: Сховище недоступно"
         },
         "message": {
-          "$message": "Виникла критична помилка, викликана вашим браузером - який вимкнув функціональність Roseal. Ми не знаємо, чому так коїлось, тому ми рекомендуємо тобі перезавантажити Roseal, якщо перезавантаження сторінки та комп'ютера не допомогло."
+          "$message": "Виникла критична помилка, викликана вашим браузером - який вимкнув функціональність Driftwood. Ми не знаємо, чому так коїлось, тому ми рекомендуємо тобі перезавантажити Driftwood, якщо перезавантаження сторінки та комп'ютера не допомогло."
         }
       },
-      "rosealPermissionRequired": {
-        "$context": "Roseal.live no permission",
+      "driftwoodPermissionRequired": {
+        "$context": "Data host (cdn.jsdelivr.net) no permission",
         "title": {
-          "$message": "Попередження: Дозвіл на доступ веб-сайту RoSeal відмовлено"
+          "$message": "Попередження: Дозвіл на доступ веб-сайту Driftwood відмовлено"
         },
         "message": {
-          "$message": "Ти відмовив RoSeal право на домен roseal.live. RoSeal потрібно це право для базового функціонування. Будь ласка, дозвольте це у твоєму браузері в розширеннях право на цей домен для RoSeal."
+          "$message": "Ти відмовив Driftwood право на домен cdn.jsdelivr.net. Driftwood потрібно це право для базового функціонування. Будь ласка, дозвольте це у твоєму браузері в розширеннях право на цей домен для Driftwood."
         }
       },
       "otherReason": {
@@ -1928,7 +1928,7 @@
           "$message": "Критична помилка: Функції не вдалося завантажити"
         },
         "message": {
-          "$message": "Через невідому причину, початковий запуск Roseal не вдався. Скоріш за все - це баг. Повідомте про це в діскорді офіційного RoSeal або перезавантажте сторінку/комп'ютер."
+          "$message": "Через невідому причину, початковий запуск Driftwood не вдався. Скоріш за все - це баг. Повідомте про це в діскорді офіційного Driftwood або перезавантажте сторінку/комп'ютер."
         }
       }
     },
@@ -1936,7 +1936,7 @@
       "$context": "Management",
       "support": {
         "message": {
-          "$message": "Для підтримки зверніться до засновників Roseal за допомогою одного з цих методів:",
+          "$message": "Для підтримки зверніться до засновників Driftwood за допомогою одного з цих методів:",
           "$context": "Support message"
         },
         "links": {
@@ -1945,8 +1945,8 @@
             "$context": "Discord server link"
           },
           "website": {
-            "$message": "Вебсайт RoSeal",
-            "$context": "RoSeal website link"
+            "$message": "Вебсайт Driftwood",
+            "$context": "Driftwood website link"
           },
           "robloxGroup": {
             "$message": "Роблокс ком'юніті",
@@ -1967,18 +1967,18 @@
         }
       },
       "languageSwitcher": {
-        "$context": "RoSeal language switcher",
+        "$context": "Driftwood language switcher",
         "title": {
-          "$message": "Мова RoSeal",
+          "$message": "Мова Driftwood",
           "$context": "Title of switcher"
         },
         "list": {
           "supported": {
-            "$message": "Мови, які підтримує Roseal",
+            "$message": "Мови, які підтримує Driftwood",
             "$context": "Dropdown group label fro supported languages"
           },
           "unsupported": {
-            "$message": "Мови, які не підтримує Roseal",
+            "$message": "Мови, які не підтримує Driftwood",
             "$context": "Dropdown group label for unsupported languages"
           }
         },
@@ -2027,7 +2027,7 @@
           "$context": "Title"
         },
         "description": {
-          "$message": "Ти можеш експортувати та імпортувати дані використані Roseal сюди. Зверніть увагу, що аккаунти менеджера не можуть бути передані.",
+          "$message": "Ти можеш експортувати та імпортувати дані використані Driftwood сюди. Зверніть увагу, що аккаунти менеджера не можуть бути передані.",
           "$context": "Description"
         },
         "import": {
@@ -2067,7 +2067,7 @@
       }
     },
     "tabs": {
-      "$context": "RoSeal Settings tabs",
+      "$context": "Driftwood Settings tabs",
       "features": {
         "$message": "Функції",
         "$context": "Features tab"
@@ -2103,7 +2103,7 @@
     },
     "return": {
       "$message": "Повернутися до налаштувань Роблокс",
-      "$context": "Return to Roblox Settings button at the top of RoSeal settings"
+      "$context": "Return to Roblox Settings button at the top of Driftwood settings"
     },
     "features": {
       "$context": "Features section",
@@ -2124,11 +2124,11 @@
         }
       },
       "defaultDeprecationNote": {
-        "$message": "Ця функція <bold>застаріла</bold>. Використовуйте альтернативні функції від роблокс або RoSeal.",
+        "$message": "Ця функція <bold>застаріла</bold>. Використовуйте альтернативні функції від роблокс або Driftwood.",
         "$context": "The default deprecation note for features"
       },
       "defaultDisabledNote": {
-        "$message": "Ця функція була вимкнена за рішенням RoSeal.",
+        "$message": "Ця функція була вимкнена за рішенням Driftwood.",
         "$context": "Feature was disabled globally"
       },
       "supportedTargets": {
@@ -2170,7 +2170,7 @@
       "$context": "i.e. host access for https://www.roblox.com, this is not used at the moment, but may be used in the future"
     },
     "options": {
-      "$context": "RoSeal options page, only used on Firefox",
+      "$context": "Driftwood options page, only used on Firefox",
       "default": {
         "$message": "Ця сторінка для підказування додаткових дозволів.",
         "$context": "Placeholder text for the options page"
@@ -2649,7 +2649,7 @@
           "$message": "Виконувати перевірку на фоні"
         },
         "description": {
-          "$message": "Коли увімкнено, розширення (RoSeal) буде перевіряти на наявність оновлень трейдів у фоні. Це також буде відображати вашу присутність як онлайн, поки браузер буде відкритий."
+          "$message": "Коли увімкнено, розширення (Driftwood) буде перевіряти на наявність оновлень трейдів у фоні. Це також буде відображати вашу присутність як онлайн, поки браузер буде відкритий."
         }
       }
     },
@@ -2658,7 +2658,7 @@
         "$message": "Повідомлення про активність друзів"
       },
       "description": {
-        "$message": "Коли увімкнено, RoSeal буде надсилати повідомлення про активність друзів. Це вимагає увімкнення відстеження на випадаючому меню в їхній сторінці профіля."
+        "$message": "Коли увімкнено, Driftwood буде надсилати повідомлення про активність друзів. Це вимагає увімкнення відстеження на випадаючому меню в їхній сторінці профіля."
       },
       "inExperience": {
         "name": {
@@ -2680,7 +2680,7 @@
           "$message": "Запустити фонову перевірку"
         },
         "description": {
-          "$message": "Коли увімкнено, розширення RoSeal буде перевіряти на наявність оновлень активності в друзів на фоні. Це також буде показувати твою присутність як онлайн доти, поки браузер буде відкритий."
+          "$message": "Коли увімкнено, розширення Driftwood буде перевіряти на наявність оновлень активності в друзів на фоні. Це також буде показувати твою присутність як онлайн доти, поки браузер буде відкритий."
         }
       }
     },
@@ -2699,11 +2699,11 @@
         "$message": "Покращене приєднання до сервера"
       },
       "description": {
-        "$message": "Коли увімкнено, перевизначає приєднання Roblox системи на систему RoSeal. Це дозволяє RoSeal відображати власника посилань на приватний сервер та регіон цього сервера."
+        "$message": "Коли увімкнено, перевизначає приєднання Roblox системи на систему Driftwood. Це дозволяє Driftwood відображати власника посилань на приватний сервер та регіон цього сервера."
       },
       "tryGetMatchmadeServer": {
         "name": {
-          "$message": "Спробувати вирішити matchmade сервер (мається на увазі вирішити, на який сервер вас розмістить роблокс та показати вам інформацію про нього) до RoSeal для відображення перед тим як відправити це клієнту"
+          "$message": "Спробувати вирішити matchmade сервер (мається на увазі вирішити, на який сервер вас розмістить роблокс та показати вам інформацію про нього) до Driftwood для відображення перед тим як відправити це клієнту"
         }
       },
       "delayServerJoin": {
@@ -2774,7 +2774,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Коли увімкнено, додає нову вкладку до налаштувань RoSeal яка дозволяє тобі бути як онлайн доти, поки ти не закриєш браузер."
+        "$message": "Коли увімкнено, додає нову вкладку до налаштувань Driftwood яка дозволяє тобі бути як онлайн доти, поки ти не закриєш браузер."
       }
     },
     "viewAvatarItemHeldPeriod": {
@@ -3215,7 +3215,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Коли увімкнено, додає відлік часу до сторінки деталів гри коли буде реліз гри, оновлення або коли буде новий івент. Якщо гра наразі недоступна і тут як мінімум один івент, то найновіший івент буде показаний як відлік. Деякі популярні ігри будуть мати відлік вручну зроблену від розробника RoSeal - Juliaoverflow.",
+        "$message": "Коли увімкнено, додає відлік часу до сторінки деталів гри коли буде реліз гри, оновлення або коли буде новий івент. Якщо гра наразі недоступна і тут як мінімум один івент, то найновіший івент буде показаний як відлік. Деякі популярні ігри будуть мати відлік вручну зроблену від розробника Driftwood - Juliaoverflow.",
         "$context": ""
       }
     },
@@ -3835,7 +3835,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Коли увімкнено, RoSeal буде очищати локальний кеш роблокса коли сховище буде заповнено. Це стосується випадків, коли певні сторінки не завантажуються через переповнення кешу.",
+        "$message": "Коли увімкнено, Driftwood буде очищати локальний кеш роблокса коли сховище буде заповнено. Це стосується випадків, коли певні сторінки не завантажуються через переповнення кешу.",
         "$context": ""
       }
     },
@@ -4205,7 +4205,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Коли увімкнено, замінює весь вміст вкладки «Сервери» версією, створеною та оптимізованою RoSeal. Це забезпечує набагато більше можливостей налаштування та функцій. Може конфліктувати з іншими розширеннями.",
+        "$message": "Коли увімкнено, замінює весь вміст вкладки «Сервери» версією, створеною та оптимізованою Driftwood. Це забезпечує набагато більше можливостей налаштування та функцій. Може конфліктувати з іншими розширеннями.",
         "$context": ""
       },
       "excludeFullServersDefault": {
@@ -4420,7 +4420,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Коли увімкнено, заміняє цілу сторінку друзів на версію зробленою та оптимізованою RoSeal. Це також дозволяє кастомізацію. Це може конфліктувати з іншими розширеннями.",
+        "$message": "Коли увімкнено, заміняє цілу сторінку друзів на версію зробленою та оптимізованою Driftwood. Це також дозволяє кастомізацію. Це може конфліктувати з іншими розширеннями.",
         "$context": ""
       },
       "peopleYouMayKnow": {
@@ -4517,7 +4517,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Коли увімкнено, показує коли друг останній раз був в мережі. Це показується в його профілі. Розширення RoSeal записує ці дані локально, тобто якщо твій браузер закритий, дані записуватися не будуть.",
+        "$message": "Коли увімкнено, показує коли друг останній раз був в мережі. Це показується в його профілі. Розширення Driftwood записує ці дані локально, тобто якщо твій браузер закритий, дані записуватися не будуть.",
         "$context": ""
       },
       "backgroundChecks": {
@@ -4526,7 +4526,7 @@
           "$context": ""
         },
         "description": {
-          "$message": "Коли увімкнено, розширення RoSeal буде перевіряти, чи приєднався хтось до мережі в роблокс. Це також буде відображати тебе в роблоксі як \"онлайн\", коли браузер буде відкритий.",
+          "$message": "Коли увімкнено, розширення Driftwood буде перевіряти, чи приєднався хтось до мережі в роблокс. Це також буде відображати тебе в роблоксі як \"онлайн\", коли браузер буде відкритий.",
           "$context": ""
         }
       }
@@ -5114,13 +5114,13 @@
     },
     "sealsPages": {
       "name": {
-        "$message": "RoSeal тестувальні сторінки (/seals, /no-seals)",
+        "$message": "Driftwood тестувальні сторінки (/seals, /no-seals)",
         "$context": ""
       }
     },
     "referencePages": {
       "name": {
-        "$message": "RoSeal посилання (/reference/icons)",
+        "$message": "Driftwood посилання (/reference/icons)",
         "$context": ""
       }
     },
@@ -5146,9 +5146,9 @@
         "$context": ""
       }
     },
-    "rosealSettingsInDropdown": {
+    "driftwoodSettingsInDropdown": {
       "name": {
-        "$message": "Показувати налаштування RoSeal у випадаючому меню",
+        "$message": "Показувати налаштування Driftwood у випадаючому меню",
         "$context": ""
       }
     },
@@ -5493,7 +5493,7 @@
         "$message": "Покращена карусель друзів"
       },
       "description": {
-        "$message": "Коли увімкнено, RoSeal замінює карусель друзів від роблокса на ту, яка є більш продуктивної та має більше функцій."
+        "$message": "Коли увімкнено, Driftwood замінює карусель друзів від роблокса на ту, яка є більш продуктивної та має більше функцій."
       },
       "showCardUsername": {
         "name": {
@@ -6195,11 +6195,11 @@
     "text": {
       "$context": "The state of text that appears on the page",
       "moderated": {
-        "$message": "Цей набір модерований, тому тільки користувачі RoSeal можуть переглядати цю сторінку.",
+        "$message": "Цей набір модерований, тому тільки користувачі Driftwood можуть переглядати цю сторінку.",
         "$context": "The bundle was moderated by Roblox"
       },
       "hidden": {
-        "$message": "Цей набір схований на вебсайті, тому тільки користувачі RoSeal можуть переглядати цю сторінку. Автор, скоріш за все, архівував або сховав цей набір.",
+        "$message": "Цей набір схований на вебсайті, тому тільки користувачі Driftwood можуть переглядати цю сторінку. Автор, скоріш за все, архівував або сховав цей набір.",
         "$context": "The bundle is hidden from public view"
       }
     },
@@ -6273,7 +6273,7 @@
           "$message": "Отримано з {date}{showRolimonsLink, select, true {{separator}<rolimonsLink>Переглянути на Rolimon's</rolimonsLink>} other{}}"
         },
         "viewOnRolimons": {
-          "$context": "Button to view on rolimons when roseal can not fetch when the user got the item (bundles)",
+          "$context": "Button to view on rolimons when driftwood can not fetch when the user got the item (bundles)",
           "$message": "Подивитися на Rolimon's"
         },
         "offer": {
@@ -6380,16 +6380,16 @@
       "body": {
         "$context": "Body variants of the banner",
         "moderated": {
-          "$message": "Цей предмет модерований, тому тільки користувачі RoSeal можуть передивлятися цю сторінку.",
+          "$message": "Цей предмет модерований, тому тільки користувачі Driftwood можуть передивлятися цю сторінку.",
           "$context": "The item was moderated by Roblox"
         },
         "unreleased": {
-          "$message": "Цей предмет схований на вебсайті, тому тільки користувачі RoSeal можуть передивлятися цю сторінку. Автор цього предмета, може, кинув в архів або сховав цей предмет.",
+          "$message": "Цей предмет схований на вебсайті, тому тільки користувачі Driftwood можуть передивлятися цю сторінку. Автор цього предмета, може, кинув в архів або сховав цей предмет.",
           "$context": "The item is hidden from public view"
         }
       },
       "footer": {
-        "$message": "Користувачі роблокс без RoSeal можуть подивитися цей предмет на <rolimonsLink>Rolimon's</rolimonsLink>.",
+        "$message": "Користувачі роблокс без Driftwood можуть подивитися цей предмет на <rolimonsLink>Rolimon's</rolimonsLink>.",
         "$context": "Text below the body of the banner"
       }
     },
@@ -6723,37 +6723,37 @@
         "$context": "Footer variants",
         "experience": {
           "Explicit": {
-            "$message": "Ти заблокував цю гру. Ти можеш керувати заблокованими іграми в <settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Ти заблокував цю гру. Ти можеш керувати заблокованими іграми в <settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Explicitly blocked this experience"
           },
           "Creator": {
-            "$message": "Ти заблокував засновника цієї гри. Ти можеш керувати заблокованими засновниками в <settingsLink>налаштуваннях RoSeal</settingsLink>. ",
+            "$message": "Ти заблокував засновника цієї гри. Ти можеш керувати заблокованими засновниками в <settingsLink>налаштуваннях Driftwood</settingsLink>. ",
             "$context": "Blocked because creator is blocked"
           },
           "Name": {
-            "$message": "Назва цієї гри має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у<settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Назва цієї гри має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у<settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Blocked because of the name keyword"
           },
           "Description": {
-            "$message": "Опис цієї гри має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у<settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Опис цієї гри має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у<settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Blocked because of the description keyword"
           }
         },
         "item": {
           "Explicit": {
-            "$message": "Ти заблокував цей предмет. Ти можеш керувати заблокованими предметами у <settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Ти заблокував цей предмет. Ти можеш керувати заблокованими предметами у <settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Explicitly blocked this item"
           },
           "Creator": {
-            "$message": "Ти заблокував засновника цього предмета. Ти можеш керувати заблокованими засновниками у<settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Ти заблокував засновника цього предмета. Ти можеш керувати заблокованими засновниками у<settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Blocked because creator is blocked"
           },
           "Name": {
-            "$message": "Назва цього предмету має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у <settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Назва цього предмету має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у <settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Blocked because of the name keyword"
           },
           "Description": {
-            "$message": "Назва цього предмету має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у <settingsLink>налаштуваннях RoSeal</settingsLink>.",
+            "$message": "Назва цього предмету має заблоковане слово: {keyword}. Ти можеш керувати заблокованими словами у <settingsLink>налаштуваннях Driftwood</settingsLink>.",
             "$context": "Blocked because of the description keyword"
           }
         }
@@ -7015,9 +7015,9 @@
     }
   },
   "auModal": {
-    "$context": "RoSeal agreements update modal",
+    "$context": "Driftwood agreements update modal",
     "title": {
-      "$message": "{sealEmoji} Угоди RoSeal оновлено",
+      "$message": "{sealEmoji} Угоди Driftwood оновлено",
       "$context": "Title"
     },
     "action": {
@@ -7025,7 +7025,7 @@
       "$context": "Accept button"
     },
     "body": {
-      "$message": "Ми оновили політику конфіденційності та умови надання послуг RoSeal з того моменту, коли ти останній раз заходив в роблокс.\n\n<privacyPolicyLink>Прочитай політику конфіденційності та умови надання послуг щоб продовжити.</privacyPolicyLink>",
+      "$message": "Ми оновили політику конфіденційності та умови надання послуг Driftwood з того моменту, коли ти останній раз заходив в роблокс.\n\n<privacyPolicyLink>Прочитай політику конфіденційності та умови надання послуг щоб продовжити.</privacyPolicyLink>",
       "$context": "Body content"
     }
   },
@@ -9131,7 +9131,7 @@
           "$context": "Location permission prompt title"
         },
         "message": {
-          "$message": "RoSeal може використовувати цю інформацію щоб більш точно відображати сервери з гарним з'єднанням до тебе.",
+          "$message": "Driftwood може використовувати цю інформацію щоб більш точно відображати сервери з гарним з'єднанням до тебе.",
           "$context": "Location permission prompt message"
         },
         "buttons": {
@@ -10863,7 +10863,7 @@
     }
   },
   "accountTrackingPrevention": {
-    "$context": "Account tracking prevention section in RoSeal settings",
+    "$context": "Account tracking prevention section in Driftwood settings",
     "onlineStatus": {
       "$context": "Online status section",
       "title": {
@@ -10871,7 +10871,7 @@
         "$context": "Title"
       },
       "description": {
-        "$message": "Ти можеш увімкнути цю функцію щоб сховати від людей що ти в онлайні, або показати що ти в роблокс студії. Це працює тільки тоді коли браузер працює та розширення RoSeal увімкнено. Це не може обійти статус \"у грі\".",
+        "$message": "Ти можеш увімкнути цю функцію щоб сховати від людей що ти в онлайні, або показати що ти в роблокс студії. Це працює тільки тоді коли браузер працює та розширення Driftwood увімкнено. Це не може обійти статус \"у грі\".",
         "$context": "Description"
       },
       "statuses": {
@@ -10930,13 +10930,13 @@
         "$context": "Title"
       },
       "description": {
-        "$message": "Ти можеш увімкнути цю функцію щоб запобігати завантаженню твого аватару будь-де. Це працює постійно, змінюючи твою мініатюру аватару у фоні. Це може конфліктувати з менеджером аккаунтів коли ти змінюєш аккаунти. Це працює тільки тоді, коли браузер відкритий та RoSeal увімкнено.{lineBreak}{lineBreak}Якщо ти маєш намір щоб ніхто до тебе не зміг приєднатися, включаючи друзів, то встанови у своїй конфіденційності приєднання \"ніхто\" у своїх <privacySettingsLink>налаштуваннях конфіденційності</privacySettingsLink>. Це також зупине \"сервер-снайперів\" до приєднання до тебе.{lineBreak}{lineBreak}Сервер-снайпер це акт обходу обмежень конфіденційності та знайти когось і приєднатися до нього на сервер.",
+        "$message": "Ти можеш увімкнути цю функцію щоб запобігати завантаженню твого аватару будь-де. Це працює постійно, змінюючи твою мініатюру аватару у фоні. Це може конфліктувати з менеджером аккаунтів коли ти змінюєш аккаунти. Це працює тільки тоді, коли браузер відкритий та Driftwood увімкнено.{lineBreak}{lineBreak}Якщо ти маєш намір щоб ніхто до тебе не зміг приєднатися, включаючи друзів, то встанови у своїй конфіденційності приєднання \"ніхто\" у своїх <privacySettingsLink>налаштуваннях конфіденційності</privacySettingsLink>. Це також зупине \"сервер-снайперів\" до приєднання до тебе.{lineBreak}{lineBreak}Сервер-снайпер це акт обходу обмежень конфіденційності та знайти когось і приєднатися до нього на сервер.",
         "$context": "Description"
       }
     }
   },
   "allowedItems": {
-    "$context": "Allowed Items section under Blocked Items in RoSeal settings",
+    "$context": "Allowed Items section under Blocked Items in Driftwood settings",
     "limitText": {
       "$message": "{count}/{limit}",
       "$context": "Limit text"
@@ -11012,7 +11012,7 @@
     }
   },
   "blockedItems": {
-    "$context": "Blocked items section in RoSeal settings",
+    "$context": "Blocked items section in Driftwood settings",
     "limitText": {
       "$message": "{count}/{limit}",
       "$context": "Limit text"
@@ -11134,7 +11134,7 @@
     }
   },
   "robloxExperiments": {
-    "$context": "Roblox Experiments section in RoSeal settings",
+    "$context": "Roblox Experiments section in Driftwood settings",
     "warning": {
       "$context": "Warning shown before entering the experiments page",
       "title": {
@@ -11165,7 +11165,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Внутрішні експерименти роблокс, виявлені цією інсталяцією RoSeal.",
+        "$message": "Внутрішні експерименти роблокс, виявлені цією інсталяцією Driftwood.",
         "$context": ""
       },
       "ixp": {
@@ -11356,7 +11356,7 @@
       "$context": ""
     },
     "body": {
-      "$message": "Маючи як мінімум одного дозволеного автора буде мати певний вплив на продуктивність завантаження домашньої сторінки та чартів.\n\nТи завжди можеш прибрати автора з дозволених пізніше у <settingsLink>налаштуваннях RoSeal</settingsLink>.",
+      "$message": "Маючи як мінімум одного дозволеного автора буде мати певний вплив на продуктивність завантаження домашньої сторінки та чартів.\n\nТи завжди можеш прибрати автора з дозволених пізніше у <settingsLink>налаштуваннях Driftwood</settingsLink>.",
       "$context": ""
     },
     "action": {
@@ -11375,7 +11375,7 @@
       "$context": ""
     },
     "body": {
-      "$message": "Маючи як мінімум одного заблокованого автора може мати деякий вплив на завантаження ігор на домашній сторінці та чартах.\n\nТи завжди можеш розблокувати автора піхніше у <settingsLink>налаштуваннях RoSeal</settingsLink>.",
+      "$message": "Маючи як мінімум одного заблокованого автора може мати деякий вплив на завантаження ігор на домашній сторінці та чартах.\n\nТи завжди можеш розблокувати автора піхніше у <settingsLink>налаштуваннях Driftwood</settingsLink>.",
       "$context": ""
     },
     "action": {

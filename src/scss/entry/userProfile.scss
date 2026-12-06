@@ -1,4 +1,4 @@
-.roseal-admin-badge {
+.driftwood-admin-badge {
     zoom: 0.2;
 
     .asset-thumb-container {
@@ -33,7 +33,7 @@
     padding-bottom: 500px;
 }
 
-.roseal-filtered-preview {
+.driftwood-filtered-preview {
     margin-top: 15px;
     margin-bottom: 10px;
 
@@ -58,7 +58,7 @@
     }
 }
 
-[data-rosealfe-cssfixes] {
+[data-driftwoodfe-cssfixes] {
     .favorite-games-container {
         .game-cards .game-card {
             width: 159px;
@@ -72,7 +72,7 @@
     }
 }
 
-[data-rosealfe-userprofileaddpadding] {
+[data-driftwoodfe-userprofileaddpadding] {
     .profile-collections,
     #people-list-container,
     div[groups-showcase],
@@ -102,7 +102,7 @@
     }
 }
 
-[data-rosealfe-imageresolutionoverride] {
+[data-driftwoodfe-imageresolutionoverride] {
     groups-showcase-grid .thumbnail-2d-container {
         width: inherit;
         height: inherit;
@@ -116,20 +116,20 @@
     }
 }
 
-[data-rosealfe-showcommunityjoineddate] {
+[data-driftwoodfe-showcommunityjoineddate] {
     #groups-switcher .slide-item-stats .list-item {
         width: calc(100% / 3) !important;
     }
 }
 
-[data-rosealfe-improveduserfriendspage-mutualstab] {
+[data-driftwoodfe-improveduserfriendspage-mutualstab] {
     // hide ropro's mutual friends count
     .profile-header-social-counts li:has([href*="#mutuals"]) {
         display: none;
     }
 }
 
-.roseal-profile-header-social-count {
+.driftwood-profile-header-social-count {
     font-size: 16px;
     line-height: 1.4em;
 
@@ -138,13 +138,13 @@
     }
 }
 
-[data-rosealfe-viewuserprofileportrait] {
+[data-driftwoodfe-viewuserprofileportrait] {
     .profile-avatar-left .enable-three-dee {
         right: 105px;
     }
 }
 
-.profile-platform-container:has(.roseal-currently-wearing) .profile-currently-wearing:not(.roseal-currently-wearing) {
+.profile-platform-container:has(.driftwood-currently-wearing) .profile-currently-wearing:not(.driftwood-currently-wearing) {
     display: none;
 }
 
@@ -190,7 +190,7 @@
     }
 }
 
-#roseal-player-badges-container {
+#driftwood-player-badges-container {
     .asset-thumb-container {
         position: relative;
     }
@@ -215,7 +215,7 @@
     }
 }
 
-#roseal-player-badges-container {
+#driftwood-player-badges-container {
     .asset-thumb-container {
         width: 140px;
         height: 140px;
@@ -241,7 +241,7 @@
     align-items: center;
 
     .locale-icon-container {
-        .roseal-icon,
+        .driftwood-icon,
         & {
             height: 24px;
             width: 24px;
@@ -256,7 +256,7 @@
     }
 }
 
-.roseal-user-collectibles-list-modal {
+.driftwood-user-collectibles-list-modal {
     .modal-body {
         display: flex;
         justify-content: center;
@@ -278,18 +278,18 @@
     }
 }
 
-.roseal-profile-stat .text-lead {
+.driftwood-profile-stat .text-lead {
     text-align: center;
 }
 
-.roseal-currently-wearing {
+.driftwood-currently-wearing {
     .collection-carousel-container {
         gap: 2px !important;
         .carousel {
             height: 230px !important;
         }
     }
-    .roseal-total-value {
+    .driftwood-total-value {
         padding-left: 6px;
         display: inline-flex;
         align-items: center;
@@ -317,7 +317,7 @@
     }
 }
 
-.roseal-profile-carousel {
+.driftwood-profile-carousel {
     .collection-carousel-container {
         display: flex;
         flex-direction: column;
@@ -359,13 +359,13 @@
     }
 }
 
-.roseal-valra {
+.driftwood-valra {
     background-color: transparent !important;
     margin: 0 auto;
     width: 100%;
 }
 
-.roseal-user-last-seen-v2 {
+.driftwood-user-last-seen-v2 {
     p,
     span {
         display: inline;
@@ -373,7 +373,7 @@
     }
 }
 
-.roseal-user-profile-btn {
+.driftwood-user-profile-btn {
     text-decoration: none;
     width: 100%;
     display: flex;

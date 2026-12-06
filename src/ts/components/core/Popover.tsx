@@ -70,7 +70,7 @@ export default function Popover({
 					id={id as string}
 					style={style}
 					className={classNames(
-						"roseal-popover",
+						"driftwood-popover",
 						className,
 						state ? "in" : "out",
 						placement,

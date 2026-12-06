@@ -165,7 +165,7 @@ export default function PrivateServerLinkList({
 						</Tooltip>
 						<button
 							type="button"
-							className="roseal-btn collapse-servers-btn"
+							className="driftwood-btn collapse-servers-btn"
 							onClick={() => setCollapsed(!collapsed)}
 						>
 							<Icon name={!collapsed ? "up" : "down"} size="16x16" />

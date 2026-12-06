@@ -80,7 +80,7 @@ export function hijackFunction<
 let isHijacking = false;
 
 // We actually define the .set property before/after extensions like BTRoblox
-// so we need to hijack defineProperty so BTRoblox, RoSeal and other extensions respect the old value
+// so we need to hijack defineProperty so BTRoblox, Driftwood and other extensions respect the old value
 if (String(Object.defineProperty).includes("[native code]")) {
 	hijackFunction(
 		Object,

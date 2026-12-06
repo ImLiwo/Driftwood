@@ -79,14 +79,14 @@ export default function AddToPlaylistButton({ universeId }: AddToPlaylistButtonP
 				trigger="click"
 				button={
 					<div className="toggle-playlist-button-container">
-						<button type="button" className="roseal-btn toggle-playlist-button">
+						<button type="button" className="driftwood-btn toggle-playlist-button">
 							<div className="icon-variants">
 								{isAdded ? (
-									<MdOutlineLibraryAddCheckFilled className="roseal-icon regular-icon-added" />
+									<MdOutlineLibraryAddCheckFilled className="driftwood-icon regular-icon-added" />
 								) : (
 									<>
-										<MdOutlineLibraryAdd className="roseal-icon regular-icon" />
-										<MdOutlineLibraryAddFilled className="roseal-icon hover-icon" />
+										<MdOutlineLibraryAdd className="driftwood-icon regular-icon" />
+										<MdOutlineLibraryAddFilled className="driftwood-icon hover-icon" />
 									</>
 								)}
 							</div>
@@ -106,7 +106,7 @@ export default function AddToPlaylistButton({ universeId }: AddToPlaylistButtonP
 					</div>
 					<div className="container-body">
 						{storageValue._custom && storageValue._custom.length > 0 && (
-							<ul className="playlist-list roseal-scrollbar">
+							<ul className="playlist-list driftwood-scrollbar">
 								{storageValue._custom.map((sort, index) => {
 									const addedIndex = sort.items.findIndex(
 										(item) => item.id === universeId,
@@ -117,7 +117,7 @@ export default function AddToPlaylistButton({ universeId }: AddToPlaylistButtonP
 										<li key={sort.id} className="playlist-item-container">
 											<button
 												type="button"
-												className={classNames("roseal-btn playlist-item", {
+												className={classNames("driftwood-btn playlist-item", {
 													"is-added": isAdded,
 												})}
 												onClick={() => {
@@ -148,9 +148,9 @@ export default function AddToPlaylistButton({ universeId }: AddToPlaylistButtonP
 													})}
 												>
 													{isAdded ? (
-														<MdOutlineCheckBox className="roseal-icon" />
+														<MdOutlineCheckBox className="driftwood-icon" />
 													) : (
-														<MdOutlineCheckBoxOutlineBlank className="roseal-icon" />
+														<MdOutlineCheckBoxOutlineBlank className="driftwood-icon" />
 													)}
 												</div>
 											</button>

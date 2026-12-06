@@ -13,7 +13,7 @@ export function FeatureTypeLabel({ feature }: FeatureTypeLabelProps) {
 				<Tooltip
 					button={
 						<span
-							className={`roseal-feature-type-label roseal-${feature.type.toLowerCase()}-feature-label`}
+							className={`driftwood-feature-type-label driftwood-${feature.type.toLowerCase()}-feature-label`}
 						>
 							{getMessage(
 								`settings.features.labels.${

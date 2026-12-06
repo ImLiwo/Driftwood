@@ -64,7 +64,7 @@ const UFE0F_REGEX = /\uFE0F/g;
 const U200D = String.fromCharCode(0x200d);
 const HTML_SPECIAL_CHARS_REGEX = /[&<>'"]/g;
 const SHOULDNT_BE_PARSED_REGEX =
-	/^(?:iframe|noframes|noscript|script|select|style|textarea|roseal-font)$/;
+	/^(?:iframe|noframes|noscript|script|select|style|textarea|driftwood-font)$/;
 
 // Utility functions
 const escapeHTML = (s: string): string =>
@@ -309,7 +309,7 @@ const twemoji: TwemojiInstance = {
 	base: import.meta.env.TWEMOJI_EMOJI_BASE_URL!,
 	ext: ".svg",
 	size: "svg",
-	className: "roseal-custom-emoji",
+	className: "driftwood-custom-emoji",
 
 	convert: {
 		fromCodePoint,

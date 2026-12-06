@@ -84,7 +84,7 @@ export default function BetterPrivateServerSubscriptions() {
 			{hasAnyItems && (
 				<div
 					className={classNames("subscription-cards", {
-						"roseal-disabled": loading,
+						"driftwood-disabled": loading,
 					})}
 				>
 					{items.map((item) => (

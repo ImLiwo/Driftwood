@@ -65,7 +65,7 @@ export default function CreatePrivateServerModal({
 	return (
 		<SimpleModal
 			id="purchase-private-server-modal"
-			className="roseal-purchase-private-server-modal"
+			className="driftwood-purchase-private-server-modal"
 			title={getMessage(`${translationPrefix}.title`, {
 				sealEmoji: SEAL_EMOJI_COMPONENT,
 			})}

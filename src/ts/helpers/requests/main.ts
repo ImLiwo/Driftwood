@@ -1,11 +1,11 @@
-import { HTTPClient, RESTError } from "@roseal/http-client";
+import { HTTPClient, RESTError } from "@driftwood/http-client";
 import { HBAClient } from "roblox-bat";
-import { ROSEAL_ACCOUNT_TOKEN_SEARCH_PARAM_NAME } from "src/ts/constants/accountsManager.ts";
+import { DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME } from "src/ts/constants/accountsManager.ts";
 import { camelizeObject } from "src/ts/utils/objects.ts";
 import {
 	type PlatformType,
-	ROSEAL_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
-	ROSEAL_TRACKING_HEADER_NAME,
+	DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
+	DRIFTWOOD_TRACKING_HEADER_NAME,
 } from "../../../../scripts/build/constants.ts";
 import { getRobloxCDNUrl, getRobloxUrl } from "../../utils/baseUrls.ts";
 import { bypassCORSFetch } from "./utils/bypassCORSFetch.ts";
@@ -51,9 +51,9 @@ export const httpClient = new HTTPClient<PlatformType>({
 		: undefined,
 	camelizeObject,
 
-	overridePlatformTypeSearchParam: ROSEAL_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
-	trackingSearchParam: ROSEAL_TRACKING_HEADER_NAME,
-	accountTokenSearchParam: ROSEAL_ACCOUNT_TOKEN_SEARCH_PARAM_NAME,
+	overridePlatformTypeSearchParam: DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
+	trackingSearchParam: DRIFTWOOD_TRACKING_HEADER_NAME,
+	accountTokenSearchParam: DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME,
 
 	isDev: import.meta.env.IS_DEV,
 });

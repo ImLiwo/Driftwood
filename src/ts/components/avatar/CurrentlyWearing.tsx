@@ -20,7 +20,7 @@ export default function AvatarEditorCurrentlyWearing() {
 	);
 
 	return (
-		<ul id="currently-wearing-items" className="item-cards-stackable roseal-scrollbar">
+		<ul id="currently-wearing-items" className="item-cards-stackable driftwood-scrollbar">
 			{currentlyWearing.map((item) => (
 				<CurrentlyWearingItem
 					key={item.id}

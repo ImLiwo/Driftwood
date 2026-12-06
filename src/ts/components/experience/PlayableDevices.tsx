@@ -35,27 +35,27 @@ export default function ExperiencePlayableDevices({ universeId }: ExperiencePlay
 		let icon: JSX.Element | undefined;
 		switch (deviceType) {
 			case "Desktop": {
-				icon = <MdOutlineComputer className="roseal-icon" />;
+				icon = <MdOutlineComputer className="driftwood-icon" />;
 				break;
 			}
 			case "Phone": {
-				icon = <MdOutlineSmartphone className="roseal-icon" />;
+				icon = <MdOutlineSmartphone className="driftwood-icon" />;
 				break;
 			}
 			case "Tablet": {
-				icon = <MdOutlineTablet className="roseal-icon" />;
+				icon = <MdOutlineTablet className="driftwood-icon" />;
 				break;
 			}
 			case "Console": {
-				icon = <MdOutlineConsole className="roseal-icon" />;
+				icon = <MdOutlineConsole className="driftwood-icon" />;
 				break;
 			}
 			case "VR": {
-				icon = <MdOutlineHMD className="roseal-icon" />;
+				icon = <MdOutlineHMD className="driftwood-icon" />;
 				break;
 			}
 			case "TV": {
-				icon = <MdOutlineTV className="roseal-icon" />;
+				icon = <MdOutlineTV className="driftwood-icon" />;
 				break;
 			}
 		}

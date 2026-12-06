@@ -87,7 +87,7 @@ export default function FriendRequestFilters({
 					})}
 				>
 					<div className="filter-icon-container">
-						<MdOutlineFilterAltFilled className="roseal-icon" />
+						<MdOutlineFilterAltFilled className="driftwood-icon" />
 					</div>
 					<div className="filter-text-container">
 						{getMessage("friends.filters.buttonText")}
@@ -109,7 +109,7 @@ export default function FriendRequestFilters({
 								<ul className="filter-options multi-item-options one-row">
 									<li className="multi-item-option has-dropdown">
 										<div className="filter-option-icon-container">
-											<span className="icon-regular-roblox-plus icon roseal-icon plus-zoom" />
+											<span className="icon-regular-roblox-plus icon driftwood-icon plus-zoom" />
 										</div>
 										<div className="filter-option-dropdown-container">
 											<Dropdown
@@ -453,7 +453,7 @@ export default function FriendRequestFilters({
 								<div className="filter-option">
 									<input
 										type="date"
-										className="roseal-date-picker"
+										className="driftwood-date-picker"
 										value={minJoinedDateValue}
 										max={currentData}
 										onChange={(e) => {
@@ -478,7 +478,7 @@ export default function FriendRequestFilters({
 								<div className="filter-option">
 									<input
 										type="date"
-										className="roseal-date-picker"
+										className="driftwood-date-picker"
 										value={maxJoinedDateValue}
 										max={currentData}
 										onChange={(e) => {

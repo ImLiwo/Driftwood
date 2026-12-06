@@ -25,7 +25,7 @@ export default function Option({
 	return (
 		<Type
 			className={classNames("menu-option", {
-				"roseal-menu-secondary-option": isSecondary,
+				"driftwood-menu-secondary-option": isSecondary,
 				active: isActive,
 			})}
 			role="tab"

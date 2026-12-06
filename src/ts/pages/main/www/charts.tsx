@@ -164,7 +164,7 @@ export default {
 						return watch(
 							".games-page-container > .section .grid-item-container, .game-sort-detail-container > .game-grid, #games-search-page .game-grid, #game-search-web-app .game-grid",
 							async (el) => {
-								if (document.querySelector(".roseal-filters-container")) {
+								if (document.querySelector(".driftwood-filters-container")) {
 									return;
 								}
 								const grid = el.closest(".section, .game-grid")!;

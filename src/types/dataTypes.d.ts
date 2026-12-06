@@ -33,8 +33,8 @@ import type {
 import type { RealtimeNotifications } from "src/ts/helpers/requests/services/notifications";
 import type {
 	RobloxExperimentVariable,
-	RoSealLaunchData,
-} from "src/ts/helpers/requests/services/roseal";
+	DriftwoodLaunchData,
+} from "src/ts/helpers/requests/services/driftwood";
 import type { FriendInviteData } from "src/ts/helpers/requests/services/sharelinks";
 import type { OmniSort } from "src/ts/helpers/requests/services/universes";
 import type { ListUserOnlineFriendsResponse } from "src/ts/helpers/requests/services/users";
@@ -512,8 +512,6 @@ export type DOMCommunicationInvokeDataTypes = {
 	};
 };
 
-export type ExportDataType = "accounts" | "data";
-
 export type BackgroundCommunicationDataTypes = {
 	fetch: {
 		args: CrossFetchArgs;
@@ -530,15 +528,6 @@ export type BackgroundCommunicationDataTypes = {
 		res: {
 			data: string;
 			reason: DefaultError;
-		};
-	};
-	exportData: {
-		args: {
-			type: ExportDataType;
-		};
-		res: {
-			data: unknown;
-			reason: DefaultError | "InvalidSender";
 		};
 	};
 	listRobloxAccounts: {
@@ -617,7 +606,7 @@ export type BackgroundCommunicationDataTypes = {
 	getLaunchData: {
 		args: undefined;
 		res: {
-			data: RoSealLaunchData;
+			data: DriftwoodLaunchData;
 			reason: DefaultError;
 		};
 	};

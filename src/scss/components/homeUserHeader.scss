@@ -1,23 +1,23 @@
-#roseal-home-header {
+#driftwood-home-header {
     min-height: var(--AVATAR-THUMB-SIZE);
     margin-bottom: 12px;
 
-    [data-rosealfe-homeuserheader-thumbnailsize="extraLarge"] & {
+    [data-driftwoodfe-homeuserheader-thumbnailsize="extraLarge"] & {
         --AVATAR-THUMB-SIZE: 175px;
         --AVATAR-SMALL-THUMB-SIZE: 125px;
     }
 
-    [data-rosealfe-homeuserheader-thumbnailsize="large"] & {
+    [data-driftwoodfe-homeuserheader-thumbnailsize="large"] & {
         --AVATAR-THUMB-SIZE: 150px;
         --AVATAR-SMALL-THUMB-SIZE: 120px;
     }
 
-    [data-rosealfe-homeuserheader-thumbnailsize="medium"] & {
+    [data-driftwoodfe-homeuserheader-thumbnailsize="medium"] & {
         --AVATAR-THUMB-SIZE: 130px;
         --AVATAR-SMALL-THUMB-SIZE: 100px;
     }
 
-    [data-rosealfe-homeuserheader-thumbnailsize="small"] & {
+    [data-driftwoodfe-homeuserheader-thumbnailsize="small"] & {
         --AVATAR-THUMB-SIZE: 100px;
         --AVATAR-SMALL-THUMB-SIZE: 80px;
     }

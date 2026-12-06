@@ -44,7 +44,7 @@ export default function FreePrivateServersList({
 	return (
 		<div className="modal-list-item free-private-servers-deactivate-list">
 			<span>{getMessage("experience.servers.deactivatePrivateServerList.body")}</span>
-			<ul className="private-servers-list roseal-scrollbar">
+			<ul className="private-servers-list driftwood-scrollbar">
 				{loading && <Loading />}
 				{items.map((item) => {
 					const isDisabled = disabledIds.includes(item.privateServerId);

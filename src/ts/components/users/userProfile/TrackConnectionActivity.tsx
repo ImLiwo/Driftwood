@@ -35,7 +35,7 @@ export default function TrackConnectionActivityButton({
 	}, [userId, isToggled, storage]);
 
 	return (
-		<li id="track-connection-activity-li" className="roseal-menu-item">
+		<li id="track-connection-activity-li" className="driftwood-menu-item">
 			<button type="button" className="copy-share-link-btn" onClick={toggleTracking}>
 				{isToggled ? "Untrack Activity" : "Track Activity"}
 			</button>

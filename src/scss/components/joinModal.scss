@@ -1,4 +1,4 @@
-.roseal-join-modal {
+.driftwood-join-modal {
     .modal-sm {
         width: fit-content;
     }
@@ -146,7 +146,7 @@
 
                     .stat-icon {
                         &,
-                        .roseal-icon {
+                        .driftwood-icon {
                             color: var(--RS_ICON-COLOR);
                             width: 26px;
                             height: 26px;
@@ -191,7 +191,7 @@
             text-align: center;
             font-weight: 700;
 
-            .roseal-icon {
+            .driftwood-icon {
                 width: 20px;
                 height: 20px;
                 animation: rotation 1s linear infinite normal;

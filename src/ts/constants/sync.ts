@@ -3,7 +3,7 @@ export const SYNC_DATA_LOCAL_STORAGE_KEY = "syncData";
 export const SYNC_DATA_SYNC_STORAGE_KEY = "syncData";
 export const SYNC_DATA_ALARM_NAME = "syncData";
 
-export const SYNC_ROSEAL_SETTINGS_FEATURE_ID = "syncRoSealSettings";
+export const SYNC_DRIFTWOOD_SETTINGS_FEATURE_ID = "syncDriftwoodSettings";
 
 export type SyncDataSyncStorageValue = {
 	installationId: string;

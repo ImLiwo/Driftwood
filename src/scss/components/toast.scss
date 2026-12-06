@@ -1,15 +1,15 @@
 @use "../../../node_modules/react-toastify/dist/ReactToastify.css";
 
-.roseal-toast {
-    .roseal-error-icon {
+.driftwood-toast {
+    .driftwood-error-icon {
         color: var(--RS_ALERT-COLOR);
     }
 
-    .roseal-warning-icon {
+    .driftwood-warning-icon {
         color: var(--RS_WARNING-COLOR);
     }
 
-    .roseal-success-icon {
+    .driftwood-success-icon {
         color: var(--RS_SUCCESS-COLOR);
     }
 
@@ -20,12 +20,12 @@
         cursor: pointer;
 
         &,
-        .roseal-icon {
+        .driftwood-icon {
             width: 20px;
             height: 20px;
         }
 
-        .roseal-icon {
+        .driftwood-icon {
             color: var(--RS_ICON-COLOR);
         }
     }

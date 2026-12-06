@@ -57,10 +57,10 @@ export default function ChannelVersionWarning() {
 		<div className="channel-version-warning prompt-container section-content">
 			<div className="prompt-icon">
 				{(type === "development" || type === "prerelease") && (
-					<MdOutlineFastForward className="roseal-icon" />
+					<MdOutlineFastForward className="driftwood-icon" />
 				)}
 				{(type === "outdated" || type === "veryOutdated") && (
-					<MdOutlineSyncProblem className="roseal-icon" />
+					<MdOutlineSyncProblem className="driftwood-icon" />
 				)}
 			</div>
 			<div className="prompt-text">

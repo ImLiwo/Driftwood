@@ -112,8 +112,8 @@ export default function ArchiveInInventoryButton({
 	if (!hasInstance) return null;
 
 	return (
-		<li id="roseal-archive-item-li">
-			<button id="roseal-archive-item-btn" type="button" onClick={onClick}>
+		<li id="driftwood-archive-item-li">
+			<button id="driftwood-archive-item-btn" type="button" onClick={onClick}>
 				{getMessage(`item.contextMenu.${isArchived ? "unarchive" : "archive"}`)}
 			</button>
 		</li>

@@ -10,8 +10,8 @@ if (import.meta.env.IS_DEV_WS_ACCESSIBLE) {
 
 import { alarmListeners } from "#pages/background-alarms";
 import { messageListeners } from "#pages/background-listeners";
-import { COOKIE_HEADER_NAME } from "node_modules/@roseal/http-client/src";
-import { ROSEAL_TRACKING_HEADER_NAME } from "scripts/build/constants";
+import { COOKIE_HEADER_NAME } from "@driftwood/http-client";
+import { DRIFTWOOD_TRACKING_HEADER_NAME } from "scripts/build/constants";
 import type { AuthenticatedUserWithCreatedAndBadge } from "src/types/dataTypes";
 import {
 	ACCOUNTS_DISCOVERY_FEATURE_ID,
@@ -21,7 +21,7 @@ import {
 	type AccountsRulesStorageValue,
 	ROBLOX_ACCOUNT_LIMIT,
 	ROBLOX_COOKIES,
-	ROSEAL_ACCOUNT_TOKEN_SEARCH_PARAM_NAME,
+	DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME,
 	SET_COOKIE_STORE_DOMAIN,
 	type StoredAccount,
 	UNENCRYPTED_ACCOUNTS_STORAGE_KEY,
@@ -88,7 +88,7 @@ import { getRobloxUrl } from "../utils/baseUrls";
 import { deepLinksParser } from "../utils/deepLinks";
 import {
 	getHomePageUrl,
-	getRoSealSettingsLink,
+	getDriftwoodSettingsLink,
 	getTradesLink,
 	getUserProfileLink,
 } from "../utils/links";
@@ -117,7 +117,7 @@ handleAlarmListeners(alarmListeners);
 	: browser.browserAction
 ).onClicked.addListener(() => {
 	browser.tabs.create({
-		url: getRoSealSettingsLink(),
+		url: getDriftwoodSettingsLink(),
 	});
 });
 
@@ -505,7 +505,7 @@ function handleNotificationsChange() {
 			const url = deepLinksParser()
 				.createDeepLink("joinUser", {
 					userId: split[1],
-					joinAttemptOrigin: "RoSealActivityNotification",
+					joinAttemptOrigin: "DriftwoodActivityNotification",
 					joinAttemptId: crypto.randomUUID(),
 				})
 				?.toProtocolUrl();
@@ -629,7 +629,7 @@ async function updateAccountIdsCookies() {
 					],
 				},
 				condition: {
-					urlFilter: `||${getRobloxUrl("").substring(1)}/*${ROSEAL_ACCOUNT_TOKEN_SEARCH_PARAM_NAME}=${token}`,
+					urlFilter: `||${getRobloxUrl("").substring(1)}/*${DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME}=${token}`,
 					resourceTypes: ["xmlhttprequest"],
 				},
 			});
@@ -796,7 +796,7 @@ browser.declarativeNetRequest.getSessionRules().then((data) => {
 					],
 				},
 				condition: {
-					urlFilter: `||${getRobloxUrl("").replace(".", "")}/*${ROSEAL_TRACKING_HEADER_NAME}`,
+					urlFilter: `||${getRobloxUrl("").replace(".", "")}/*${DRIFTWOOD_TRACKING_HEADER_NAME}`,
 					resourceTypes: ["xmlhttprequest"],
 				},
 			},
@@ -808,7 +808,7 @@ browser.declarativeNetRequest.getSessionRules().then((data) => {
 UNUSED: Background settings sync. Not enabled because of sync storage limits per key
 export default {
 	action: SYNC_DATA_ALARM_NAME,
-	featureIds: [SYNC_ROSEAL_SETTINGS_FEATURE_ID],
+	featureIds: [SYNC_DRIFTWOOD_SETTINGS_FEATURE_ID],
 	fn: async () => {
 		const localData = await storage.get([
 			EXTENSION_INSTALLATION_ID_STORAGE_KEY,
@@ -837,7 +837,7 @@ export default {
 
 
 browser.runtime.onStartup.addListener(() =>
-	featureValueIs(SYNC_ROSEAL_SETTINGS_FEATURE_ID, true, async () => {
+	featureValueIs(SYNC_DRIFTWOOD_SETTINGS_FEATURE_ID, true, async () => {
 		const remoteSyncData: SyncDataSyncStorageValue | undefined = (
 			await browser.storage.sync?.get(SYNC_DATA_SYNC_STORAGE_KEY)
 		)?.[SYNC_DATA_SYNC_STORAGE_KEY];
@@ -879,7 +879,7 @@ browser.runtime.onStartup.addListener(() =>
 	}),
 );
 
-featureValueIsLater(SYNC_ROSEAL_SETTINGS_FEATURE_ID, true, async () => {
+featureValueIsLater(SYNC_DRIFTWOOD_SETTINGS_FEATURE_ID, true, async () => {
 	if (!(await browser.alarms.get(SYNC_DATA_ALARM_NAME))) {
 		await browser.alarms.create(SYNC_DATA_ALARM_NAME, {
 			periodInMinutes: 5,

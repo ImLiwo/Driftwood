@@ -124,7 +124,7 @@ export default {
 											})),
 											subtitle: "",
 											topic: customSort.name,
-											topicId: `rosealCustom_${customSort.id}`,
+											topicId: `driftwoodCustom_${customSort.id}`,
 											treatmentType: "Carousel",
 											topicLayoutData: {},
 										});

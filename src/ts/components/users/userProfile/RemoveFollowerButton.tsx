@@ -34,8 +34,8 @@ export default function RemoveFollowerButton({ userId }: RemoveFollowerButtonPro
 		[authenticatedUser?.userId, userId],
 	);
 
-	const className = classNames("roseal-menu-item", {
-		"roseal-disabled": inProgress,
+	const className = classNames("driftwood-menu-item", {
+		"driftwood-disabled": inProgress,
 	});
 
 	return (

@@ -38,7 +38,7 @@ export default function LanguageSwitcher() {
 	return (
 		<>
 			<Dropdown
-				className="roseal-language-switcher"
+				className="driftwood-language-switcher"
 				selectedItemValue={activeLanguage}
 				onSelect={(value) => {
 					setActiveLanguage(value);

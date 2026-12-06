@@ -46,7 +46,7 @@ export function FriendCardTypesItem({
 		>
 			<button
 				type="button"
-				className="type-selection-btn roseal-btn"
+				className="type-selection-btn driftwood-btn"
 				onClick={() => {
 					setConnectionType(type.id);
 					document.body?.click();

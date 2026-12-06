@@ -124,7 +124,7 @@ export default {
 					groupProviderProps = props as Record<string, Record<string, unknown>>;
 
 					const socialLinksContainer = document.body?.querySelector(
-						".roseal-social-links-container",
+						".driftwood-social-links-container",
 					);
 					if (!groupProviderProps?.aboutData?.socialLinks && socialLinksContainer) {
 						socialLinksContainer.remove();
@@ -141,7 +141,7 @@ export default {
 					}
 
 					const socialLinksContainer = document.body?.querySelector(
-						".roseal-social-links-container",
+						".driftwood-social-links-container",
 					);
 					if (socialLinksContainer) {
 						if (previousSocialLinks === (props as Record<string, unknown>).socialLinks)
@@ -153,7 +153,7 @@ export default {
 
 					if (groupProviderType && groupProviderProps) {
 						const div = document.createElement("div");
-						div.classList.add("roseal-social-links-container");
+						div.classList.add("driftwood-social-links-container");
 						insightsContainer.before(div);
 
 						try {
@@ -199,7 +199,7 @@ export default {
 
 		addMessageListener("group.setActiveGroup", (data) => {
 			groupId.value = data.groupId;
-			document.body?.querySelector(".roseal-social-links-container")?.remove();
+			document.body?.querySelector(".driftwood-social-links-container")?.remove();
 			const scope = dependencies!.angular.element("[group-base] div").scope<
 				angular.IScope & {
 					layout?: {

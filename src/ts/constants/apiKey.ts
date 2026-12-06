@@ -21,8 +21,8 @@ export const API_KEY_SCOPE_OBJS = [
 ] as APIKeyScope[];
 
 export const API_KEY_SCOPE_STR = "user.inventory-item:*:read";
-export const API_KEY_PREFIX = "RoSeal Extension Key";
+export const API_KEY_PREFIX = "Driftwood Extension Key";
 export const API_KEY_DESCRIPTION =
-	"This API key is used so under 13 users can still use some RoSeal features. If you are now over 13 and reading this message, feel free to delete this key.";
+	"This API key is used so under 13 users can still use some Driftwood features. If you are now over 13 and reading this message, feel free to delete this key.";
 
 export const API_KEY_ERROR_MESSAGES = ["Invalid API Key", "Invalid authentication data provided"];

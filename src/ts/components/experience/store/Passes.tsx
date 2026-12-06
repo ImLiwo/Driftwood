@@ -10,7 +10,7 @@ import {
 import {
 	getRobloxSharedExperiencePasses,
 	type RobloxSharedExperiencePass,
-} from "src/ts/helpers/requests/services/roseal";
+} from "src/ts/helpers/requests/services/driftwood";
 import type { RequestedUser } from "src/ts/helpers/requests/services/users";
 import { getManagePassesLink } from "src/ts/utils/links";
 import FiltersContainer from "../../core/filters/FiltersContainer";
@@ -159,7 +159,7 @@ export default function Passes({ universeId, canManageUniverse }: PassesProps) {
 	const loading = pageLoading || (targetUser !== undefined && !targetUserOwned);
 
 	return (
-		<div id="roseal-game-passes" className="container-list game-dev-store">
+		<div id="driftwood-game-passes" className="container-list game-dev-store">
 			<div className="container-header">
 				<h3>{getMessage("experience.passes.title")}</h3>
 			</div>
@@ -293,7 +293,7 @@ export default function Passes({ universeId, canManageUniverse }: PassesProps) {
 					/>
 				</div>
 			)}
-			<ul className="hlist store-cards roseal-store-cards">
+			<ul className="hlist store-cards driftwood-store-cards">
 				{!error &&
 					!loading &&
 					items.map((pass) => (

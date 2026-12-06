@@ -1,4 +1,4 @@
-import type { RobloxExperimentVariable } from "../helpers/requests/services/roseal";
+import type { RobloxExperimentVariable } from "../helpers/requests/services/driftwood";
 
 export const EXPERIMENTS_STORAGE_KEY = "robloxExperiments.overrides";
 export const EXPERIMENTS_DISCOVERED_STORAGE_KEY = "robloxExperiments.discovered";

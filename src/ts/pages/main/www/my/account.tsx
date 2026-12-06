@@ -7,7 +7,7 @@ import InExperienceBadgeToggle from "src/ts/components/robloxSettings/InExperien
 import BetterExperienceNotifications from "src/ts/components/settings/BetterExperienceNotifications";
 import BetterGroupNotifications from "src/ts/components/settings/BetterGroupNotifications";
 import BetterPrivateServerSubscriptions from "src/ts/components/settings/BetterPrivateServerSubscriptions";
-import RoSealSettings from "src/ts/components/settings/RoSealSettings";
+import DriftwoodSettings from "src/ts/components/settings/DriftwoodSettings";
 import UsernamePreviewContainer from "src/ts/components/users/UsernamePreviewContainer";
 import { SEAL_EMOJI_COMPONENT } from "src/ts/constants/preact";
 import { hideEl, modifyTitle, watch, watchOnce } from "src/ts/helpers/elements";
@@ -29,12 +29,12 @@ export default {
 		const content = await watchOnce(".content");
 
 		const settingsDiv = document.createElement("div");
-		const renderRoSealSettings = (tabId?: string) => {
-			modifyTitle("My RoSeal Settings");
+		const renderDriftwoodSettings = (tabId?: string) => {
+			modifyTitle("My Driftwood Settings");
 
 			render(
 				createPortal(
-					<RoSealSettings
+					<DriftwoodSettings
 						initialActiveTabId={tabId}
 						returnToRoblox={() => {
 							modifyTitle("My Settings");
@@ -48,7 +48,7 @@ export default {
 			);
 		};
 		const updateQuery = () => {
-			renderRoSealSettings("features");
+			renderDriftwoodSettings("features");
 		};
 
 		watchOnce("#user-account #settings-container").then(async (settingsContainer) => {
@@ -61,8 +61,8 @@ export default {
 					"#user-account #settings-container .mobile-navigation-dropdown select *",
 				);
 				renderIn(
-					<option value="roseal-settings">
-						{getMessage("robloxSettings.rosealSettings", {
+					<option value="driftwood-settings">
+						{getMessage("robloxSettings.driftwoodSettings", {
 							sealEmoji: SEAL_EMOJI_COMPONENT,
 						})}
 					</option>,
@@ -71,7 +71,7 @@ export default {
 				mobile.addEventListener(
 					"change",
 					(e) => {
-						if ((e.target as HTMLSelectElement).value === "roseal-settings") {
+						if ((e.target as HTMLSelectElement).value === "driftwood-settings") {
 							e.stopImmediatePropagation();
 							updateQuery();
 						}
@@ -89,9 +89,9 @@ export default {
 				renderIn(
 					<>
 						<Divider thick />
-						<Option id="btn-roseal-settings">
+						<Option id="btn-driftwood-settings">
 							<OptionContent
-								title={getMessage("robloxSettings.rosealSettings", {
+								title={getMessage("robloxSettings.driftwoodSettings", {
 									sealEmoji: SEAL_EMOJI_COMPONENT,
 								})}
 								onClick={updateQuery}
@@ -194,12 +194,12 @@ export default {
 		);
 
 		if (
-			currentUrl.value.url.searchParams.has("roseal") &&
+			currentUrl.value.url.searchParams.has("driftwood") &&
 			!["rogold", "tab", "roblokis", "conf"].some((setting) =>
 				currentUrl.value.url.searchParams.has(setting),
 			)
 		) {
-			renderRoSealSettings(currentUrl.value.url.searchParams.get("roseal") || "features");
+			renderDriftwoodSettings(currentUrl.value.url.searchParams.get("driftwood") || "features");
 		}
 	},
 } satisfies Page;

@@ -31,7 +31,7 @@ export default function Slider({
 	return (
 		<input
 			type="range"
-			className={classNames("roseal-range", className)}
+			className={classNames("driftwood-range", className)}
 			style={{
 				"--value": getProgress(value, min, max),
 			}}

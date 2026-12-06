@@ -104,7 +104,7 @@ export default function HomeUserHeader() {
 		: greetingName;
 
 	return (
-		<div id="roseal-home-header" className="col-xs-12 home-header-container">
+		<div id="driftwood-home-header" className="col-xs-12 home-header-container">
 			<div className="home-header">
 				<a
 					className={classNames("user-avatar-container avatar", {

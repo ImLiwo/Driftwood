@@ -2,7 +2,7 @@ import { useMemo } from "preact/hooks";
 import { SEAL_EMOJI_COMPONENT } from "src/ts/constants/preact";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import { getRegularTime } from "src/ts/helpers/i18n/intlFormats";
-import type { RobloxSharedExperiencePass } from "src/ts/helpers/requests/services/roseal";
+import type { RobloxSharedExperiencePass } from "src/ts/helpers/requests/services/driftwood";
 import { multigetUniversesByIds } from "src/ts/helpers/requests/services/universes";
 import Loading from "../../core/Loading";
 import SimpleModal from "../../core/modal/SimpleModal";
@@ -105,7 +105,7 @@ export default function SharedPassModal({
 						<h2>{getMessage("experience.passes.sharedPassModal.experiences.title")}</h2>
 						{periodChangeText !== undefined && <p>{periodChangeText}</p>}
 					</div>
-					<ul className="shared-pass-experience-list game-carousel game-cards roseal-game-cards">
+					<ul className="shared-pass-experience-list game-carousel game-cards driftwood-game-cards">
 						{universesDetails ? (
 							universesDetails.map((item) => (
 								<SlimExperienceCard

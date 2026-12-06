@@ -22,8 +22,8 @@ export default function PlacesTabItem({
 	friendsPlaying,
 }: PlacesTabItemProps) {
 	return (
-		<li className="list-item game-card game-tile roseal-game-card">
-			<div className="grid-item-container game-card-container roseal-game-card-container">
+		<li className="list-item game-card game-tile driftwood-game-card">
+			<div className="grid-item-container game-card-container driftwood-game-card-container">
 				<a className="game-card-link" id={id.toString()} href={getExperienceLink(id, name)}>
 					<Thumbnail
 						containerClassName="game-card-thumb-container"
@@ -56,7 +56,7 @@ export default function PlacesTabItem({
 								))}
 								{friendsPlaying.length > 3 && (
 									<span className="friend-playing avatar-card avatar-card-online">
-										<span className="thumbnail-2d-container roseal-thumbnail-2d-container avatar avatar-headshot avatar-headshot-xs players-hidden-placeholder">
+										<span className="thumbnail-2d-container driftwood-thumbnail-2d-container avatar avatar-headshot avatar-headshot-xs players-hidden-placeholder">
 											{getMessage("plusNumber", {
 												number: friendsPlaying.length - 3,
 											})}

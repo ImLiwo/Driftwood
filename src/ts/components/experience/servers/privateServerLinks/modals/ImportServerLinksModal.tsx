@@ -201,7 +201,7 @@ export default function ImportServerLinksModal({
 								total: dataToImport.length,
 							},
 						)}
-						<ul className="import-server-list roseal-scrollbar">
+						<ul className="import-server-list driftwood-scrollbar">
 							{dataToImport.map((item) => (
 								<li className="font-caption-body" key={item.linkCode}>
 									{item.name || "\u00A0"}

@@ -43,8 +43,8 @@ export default function PlacesTabContent({ universeId, currentPlaceId }: PlacesT
 	return (
 		<div className="other-places-container">
 			<ul
-				className={classNames("game-carousel game-cards roseal-game-cards", {
-					"roseal-disabled": loading,
+				className={classNames("game-carousel game-cards driftwood-game-cards", {
+					"driftwood-disabled": loading,
 				})}
 			>
 				{items.map((item) => (

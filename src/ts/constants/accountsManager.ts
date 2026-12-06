@@ -66,7 +66,7 @@ export type StoredAccount = StoredAccountPartial & {
 export const ENCRYPTION_KEY_NAME = "ENCRYPTION_KEY";
 export const LEGACY_MIZORE_ACCOUNTS_STORAGE_KEY = "RobloxAccounts";
 
-export const ROSEAL_ACCOUNT_TOKEN_SEARCH_PARAM_NAME = "_rosealAccountToken";
+export const DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME = "_driftwoodAccountToken";
 
 export type LegacyMizoreAccountComponent = {
 	userId: number;

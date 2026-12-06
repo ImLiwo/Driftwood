@@ -1,5 +1,5 @@
 import { getMessage } from "src/ts/helpers/i18n/getMessage.ts";
-import { getRoSealExperienceLinks } from "src/ts/helpers/requests/services/roseal.ts";
+import { getDriftwoodExperienceLinks } from "src/ts/helpers/requests/services/driftwood.ts";
 import Loading from "../../core/Loading.tsx";
 import useFeatureValue from "../../hooks/useFeatureValue.ts";
 import usePromise from "../../hooks/usePromise.ts";
@@ -13,7 +13,7 @@ export default function ExperienceLinks({ universeId }: ExperienceLinksProps) {
 	const [shouldUseFandomMirror] = useFeatureValue("experienceLinks.useFandomMirror", false);
 	const [experienceLinks, fetched] = usePromise(
 		() =>
-			getRoSealExperienceLinks({
+			getDriftwoodExperienceLinks({
 				universeId,
 			}),
 		[universeId],

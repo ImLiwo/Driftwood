@@ -1,4 +1,4 @@
-import type { HTTPRequestCredentials } from "@roseal/http-client";
+import type { HTTPRequestCredentials } from "@driftwood/http-client";
 import type {
 	UserPresenceLocationType,
 	UserPresenceType,

@@ -7,8 +7,8 @@ export type OptionSecondaryContainerProps = {
 
 export default function OptionSecondaryContainer({ children }: OptionSecondaryContainerProps) {
 	return (
-		<li className="roseal-menu-secondary-container">
-			<ul className="roseal-menu-secondary">
+		<li className="driftwood-menu-secondary-container">
+			<ul className="driftwood-menu-secondary">
 				{children &&
 					toChildArray(children).map((child) => {
 						if (isValidElement(child)) {

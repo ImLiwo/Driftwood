@@ -14,15 +14,16 @@ import {
 	getUserAgentOverrides,
 	type I18nFile,
 	type Manifest,
-	ROSEAL_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
-	ROSEAL_TRACKING_HEADER_NAME,
+	DRIFTWOOD_GITHUB_REPOSITORY,
+	DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
+	DRIFTWOOD_TRACKING_HEADER_NAME,
 	SCSS_ENTRYPOINT,
 	TARGETS,
 	type Target,
 	type TargetBase,
 	TS_ENTRYPOINT,
 } from "./build/constants.ts";
-import { buildPagesPlugin } from "./build/plugins/rosealPlugins.ts";
+import { buildPagesPlugin } from "./build/plugins/driftwoodPlugins.ts";
 import {
 	CONTENT_SECURITY_POLICY_HEADER_NAME,
 	type DevServersAvailable,
@@ -39,9 +40,10 @@ import {
 } from "./build/utils.ts";
 
 const BASE_COMMENT_BANNER = `
- * RoSeal Extension
+ * Driftwood Extension
  *
- * Copyright (C) 2022-${new Date().getFullYear()} roseal.live
+ * Copyright (C) 2022-2026 roseal.live (original RoSeal project)
+ * Copyright (C) 2026-${new Date().getFullYear()} Driftwood contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -56,7 +58,7 @@ const BASE_COMMENT_BANNER = `
  * You should have received a copy of the GNU Affero General Public License
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  *
- * Repository: https://github.com/RoSeal-Extension/RoSeal
+ * Repository: https://github.com/${DRIFTWOOD_GITHUB_REPOSITORY}
 `;
 
 const COMMON_COMMENT_BANNER = `/*${BASE_COMMENT_BANNER}*/`;
@@ -159,24 +161,19 @@ function replaceTextVariable(
 	isDev?: boolean,
 	devServers?: DevServersAvailable,
 ) {
-	const {
-		ROBLOX_DOMAIN,
-		ROSEAL_DOMAIN,
-		ROBLOX_CDN_DOMAIN,
-		ROSEAL_WEBSITE_DOMAIN,
-		ROLIMONS_DOMAIN,
-	} = getDomains(target, isDev, devServers);
+	const { ROBLOX_DOMAIN, DRIFTWOOD_DATA_DOMAIN, ROBLOX_CDN_DOMAIN, ROLIMONS_DOMAIN } = getDomains(
+		target,
+		isDev,
+		devServers,
+	);
 
 	return text
 		.replaceAll(/{ROBLOX_DOMAIN\('(.+?)'\)}/g, ROBLOX_DOMAIN.replace("{service}", "$1"))
 		.replaceAll(/{ROBLOX_CDN_DOMAIN\('(.+?)'\)}/g, ROBLOX_CDN_DOMAIN.replace("{service}", "$1"))
-		.replaceAll(/{ROSEAL_DOMAIN\('(.+?)'\)}/g, ROSEAL_DOMAIN.replace("{service}", "$1"))
-		.replaceAll(
-			/{ROSEAL_WWW_URL}/g,
-			`${isDev && devServers?.IS_DEV_WWW_ACCESSIBLE ? "http" : "https"}://${ROSEAL_WEBSITE_DOMAIN}`,
-		)
+		// Match patterns can't include a port
+		.replaceAll(/{DRIFTWOOD_DATA_DOMAIN}/g, DRIFTWOOD_DATA_DOMAIN.split(":")[0])
 		.replaceAll(/{ROLIMONS_DOMAIN\('(.+?)'\)}/g, ROLIMONS_DOMAIN.replace("{service}", "$1"))
-		.replaceAll(/{ROSEAL_TRACKING_HEADER_NAME}/g, ROSEAL_TRACKING_HEADER_NAME);
+		.replaceAll(/{DRIFTWOOD_TRACKING_HEADER_NAME}/g, DRIFTWOOD_TRACKING_HEADER_NAME);
 }
 
 export type WriteDNRRuleProps = {
@@ -190,7 +187,7 @@ export type WriteDNRRuleProps = {
 };
 
 export function makeUserAgentSuffix(target: Target, version: string, isDev?: boolean) {
-	return `RoSealExtension (RoSeal/${target}/${version}/${isDev ? "dev" : "prod"})`;
+	return `DriftwoodExtension (Driftwood/${target}/${version}/${isDev ? "dev" : "prod"})`;
 }
 
 export function writeDNRRules({
@@ -234,7 +231,7 @@ export function writeDNRRules({
 							],
 						},
 						condition: {
-							urlFilter: `||${ROBLOX_DOMAIN.replace(/{service}\.?/, "")}/*${ROSEAL_OVERRIDE_PLATFORM_TYPE_HEADER_NAME}=${item.platformType}`,
+							urlFilter: `||${ROBLOX_DOMAIN.replace(/{service}\.?/, "")}/*${DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME}=${item.platformType}`,
 							resourceTypes: ["xmlhttprequest"],
 						},
 					})),
@@ -513,10 +510,10 @@ export function writeHTMLFiles({ outDir, target, isDev }: WriteHTMLFilesProps) {
 export async function convertToSafariExtension(outDir: string) {
 	if (process.platform !== "darwin") return;
 	return updateLog(
-		Bun.$`xcrun safari-web-extension-converter --copy-resources --project-location ./dist-safari/ --macos-only --no-open --app-name RoSeal --no-prompt --bundle-identifier com.roseal.roseal ${outDir}`.then(
+		Bun.$`xcrun safari-web-extension-converter --copy-resources --project-location ./dist-safari/ --macos-only --no-open --app-name Driftwood --no-prompt --bundle-identifier io.github.imliwo.driftwood ${outDir}`.then(
 			async () => {
 				await remove(outDir);
-				await rename("./dist-safari/RoSeal", outDir);
+				await rename("./dist-safari/Driftwood", outDir);
 				await remove("./dist-safari/");
 			},
 		),
@@ -544,7 +541,7 @@ export async function build({
 	cspPolicy,
 }: BuildArgs) {
 	console.info(
-		`Building RoSeal for ${target} ${kleur.gray(
+		`Building Driftwood for ${target} ${kleur.gray(
 			`[${targetBase}, ${isDev ? "development" : "production"}]`,
 		)}`,
 	);

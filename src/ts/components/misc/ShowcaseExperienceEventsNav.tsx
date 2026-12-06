@@ -110,7 +110,7 @@ export default function ShowcaseExperienceEventsNav() {
 	return (
 		<>
 			{data && data.length > 0 && (
-				<div className="roseal-events-nav">
+				<div className="driftwood-events-nav">
 					<h5>{getMessage("navigation.events.title")}</h5>
 					<ul className="event-list">
 						{(showMore ? data : firstThreeEvents)?.map((event) => (

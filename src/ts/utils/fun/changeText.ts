@@ -22,7 +22,7 @@ export function changeAllTextTo(texts: string[]) {
 			node.nodeValue = text;
 		} else if (node.nodeType === Node.ELEMENT_NODE) {
 			const el = node as unknown as HTMLElement;
-			if (el.closest("#roseal-settings-container")) {
+			if (el.closest("#driftwood-settings-container")) {
 				return;
 			}
 
@@ -61,7 +61,7 @@ export function changeAllTextTo(texts: string[]) {
 	};
 
 	watch<HTMLElement>("body *", (node) => {
-		if (node.closest("#roseal-settings-container")) {
+		if (node.closest("#driftwood-settings-container")) {
 			return;
 		}
 		handleNodeAdded(node);

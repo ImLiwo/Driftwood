@@ -1,4 +1,4 @@
-import { getRobloxUrl, getRolimonsUrl, getRoSealAPIUrl } from "src/ts/utils/baseUrls.ts";
+import { getRobloxUrl, getRolimonsUrl, getDriftwoodDataHost, getDriftwoodDataUrl } from "src/ts/utils/baseUrls.ts";
 import * as background from "../../communication/background.ts";
 import * as dom from "../../communication/dom.ts";
 
@@ -9,24 +9,8 @@ const allowedUrlsFromDOM = [
 		regex: /^\/v1\/games\/multiget-playability-status$/,
 	},
 	{
-		type: "roseal",
-		regex: /^\/v2\/alerts\.json$/,
-	},
-	{
-		type: "roseal",
-		regex: /^\/v2\/launch-data\.json$/,
-	},
-	{
-		type: "roseal",
-		regex: /^\/v2\/experience-links\.json$/,
-	},
-	{
-		type: "roseal",
-		regex: /^\/v2\/experience-countdowns\.json$/,
-	},
-	{
-		type: "roseal",
-		regex: /^\/v2\/roblox-experiments\.json$/,
+		type: "driftwood",
+		regex: /^\/(alerts|launch-data|experience-links|experience-countdowns|roblox-experiments)\.json$/,
 	},
 	{
 		type: "rolimons",
@@ -56,15 +40,26 @@ export async function bypassCORSFetch<T extends boolean>(
 	if (fromDOM) {
 		let isAllowed = false;
 
+		const driftwoodDataPath = new URL(`https://${getDriftwoodDataUrl("")}`).pathname;
 		for (const target of allowedUrlsFromDOM) {
-			if (
-				((target.type === "roblox" &&
-					target.service &&
-					getRobloxUrl(target.service) === url.hostname) ||
-					(target.type === "roseal" && getRoSealAPIUrl("") === url.hostname) ||
-					(target.type === "rolimons" && getRolimonsUrl("") === url.hostname)) &&
-				target.regex.test(url.pathname)
-			) {
+			let pathname: string | undefined;
+			if (target.type === "roblox") {
+				if (target.service && getRobloxUrl(target.service) === url.hostname) {
+					pathname = url.pathname;
+				}
+			} else if (target.type === "driftwood") {
+				// Data files live under a path prefix (e.g. /gh/<owner>/<repo>@<branch>/data)
+				if (
+					getDriftwoodDataHost() === url.hostname &&
+					url.pathname.startsWith(driftwoodDataPath)
+				) {
+					pathname = url.pathname.slice(driftwoodDataPath.replace(/\/$/, "").length);
+				}
+			} else if (target.type === "rolimons" && getRolimonsUrl("") === url.hostname) {
+				pathname = url.pathname;
+			}
+
+			if (pathname !== undefined && target.regex.test(pathname)) {
 				isAllowed = true;
 				break;
 			}

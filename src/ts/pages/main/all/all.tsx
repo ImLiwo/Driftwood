@@ -15,7 +15,7 @@ import type { Page } from "src/ts/helpers/pages/handleMainPages";
 import {
 	getRobloxExperiments,
 	type RobloxExperimentVariable,
-} from "src/ts/helpers/requests/services/roseal";
+} from "src/ts/helpers/requests/services/driftwood";
 import { storage } from "src/ts/helpers/storage";
 import { isIframe } from "src/ts/utils/context";
 import { renderAppendBody } from "src/ts/utils/render";

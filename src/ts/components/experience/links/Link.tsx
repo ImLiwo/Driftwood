@@ -3,7 +3,7 @@ import { useMemo, useState } from "preact/hooks";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import { languageNamesFormat } from "src/ts/helpers/i18n/intlFormats.ts";
 import { locales } from "src/ts/helpers/i18n/locales.ts";
-import type { ExperienceLink as ExperienceLinkData } from "src/ts/helpers/requests/services/roseal";
+import type { ExperienceLink as ExperienceLinkData } from "src/ts/helpers/requests/services/driftwood";
 import Button from "../../core/Button";
 import ThirdPartyLinkModal from "../../core/ThirdPartyLinkModal.tsx";
 
@@ -49,7 +49,7 @@ export default function ExperienceLinkItem({
 					setShowModal(true);
 				}}
 			>
-				<MdOutlineMenuBook className="roseal-icon" />
+				<MdOutlineMenuBook className="driftwood-icon" />
 				<span className="experience-link-text">
 					{isSameLocale
 						? getMessage(messagePrefix)

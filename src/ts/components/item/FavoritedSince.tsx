@@ -52,7 +52,7 @@ export default function ItemFavoritedSince({
 	return (
 		<Tooltip
 			containerClassName="item-favorited-since"
-			button={<MdOutlineInfo className="roseal-icon" />}
+			button={<MdOutlineInfo className="driftwood-icon" />}
 		>
 			{getMessage("item.favoritedSince", {
 				date: getAbsoluteTime(data.created),

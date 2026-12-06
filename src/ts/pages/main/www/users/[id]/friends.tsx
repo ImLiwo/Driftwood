@@ -26,7 +26,7 @@ export default {
 		const isRedesignedFriendsPageEnabled = await getFeatureValue("improvedUserFriendsPage");
 		if (isRedesignedFriendsPageEnabled) {
 			watchOnce("#friends-web-app").then((app) => {
-				app.id = "roseal-friends-web-app";
+				app.id = "driftwood-friends-web-app";
 				app.replaceChildren();
 				render(
 					<UserFriendsPage

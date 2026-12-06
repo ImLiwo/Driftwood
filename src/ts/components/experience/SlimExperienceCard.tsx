@@ -13,8 +13,8 @@ export default function SlimExperienceCard({
 	rootPlaceId,
 }: SlimExperienceCardProps) {
 	return (
-		<li className="list-item game-card game-tile roseal-game-card">
-			<div className="grid-item-container game-card-container roseal-game-card-container">
+		<li className="list-item game-card game-tile driftwood-game-card">
+			<div className="grid-item-container game-card-container driftwood-game-card-container">
 				<a
 					id={universeId.toString()}
 					className="game-card-link"

@@ -265,7 +265,7 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 								placeId,
 								accessCode: (server as PlacePrivateServer).accessCode,
 								gameJoinAttemptId: crypto.randomUUID(),
-								joinOrigin: "RoSealFetchInfo",
+								joinOrigin: "DriftwoodFetchInfo",
 							},
 							1,
 						);
@@ -274,7 +274,7 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 							getUserServerData,
 							{
 								userIdToFollow: oneFriend.id,
-								joinOrigin: "RoSealFetchInfo",
+								joinOrigin: "DriftwoodFetchInfo",
 								gameJoinAttemptId: crypto.randomUUID(),
 							},
 							1,
@@ -286,7 +286,7 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 								placeId,
 								gameId: server.id,
 								gameJoinAttemptId: crypto.randomUUID(),
-								joinOrigin: "RoSealFetchInfo",
+								joinOrigin: "DriftwoodFetchInfo",
 							},
 							1,
 						);
@@ -562,7 +562,7 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 					<ul
 						id={`${cssKey}-game-server-item-container`}
 						className={classNames(`card-list ${cssKey}-game-server-item-container`, {
-							"roseal-disabled": shouldBeDisabled,
+							"driftwood-disabled": shouldBeDisabled,
 							"has-three-or-more-players": hasThreeOrMorePlayers,
 							"has-four-or-more-players": hasFourOrMorePlayers,
 							"has-five-or-more-players": hasFiveOrMorePlayers,
@@ -676,7 +676,7 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 					)}
 					<button
 						type="button"
-						className="roseal-btn collapse-servers-btn"
+						className="driftwood-btn collapse-servers-btn"
 						onClick={() => setShowServers(!showServers)}
 					>
 						<Icon name={showServers ? "up" : "down"} size="16x16" />
@@ -782,10 +782,10 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 									{selectedDataCenter ? (
 										<CountryFlag
 											code={selectedDataCenter.location.country}
-											className="roseal-icon"
+											className="driftwood-icon"
 										/>
 									) : (
-										<MdOutlineGlobeFill className="roseal-icon" />
+										<MdOutlineGlobeFill className="driftwood-icon" />
 									)}
 								</div>
 								<div className="filter-text-container">
@@ -798,13 +798,13 @@ export default function ServerList({ type, id, innerId }: ServerListProps) {
 								{selectedDataCenter && (
 									<button
 										type="button"
-										className="remove-region-container roseal-btn"
+										className="remove-region-container driftwood-btn"
 										onClick={(e) => {
 											e.stopImmediatePropagation();
 											setSelectedDataCenter(undefined);
 										}}
 									>
-										<MdOutlineCloseSmall className="roseal-icon" />
+										<MdOutlineCloseSmall className="driftwood-icon" />
 									</button>
 								)}
 							</button>

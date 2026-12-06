@@ -27,7 +27,7 @@ export default function ExperienceDevStats({
 				placeId,
 				overridePlatformType: deviceMeta?.platformType ?? "Desktop",
 				gameJoinAttemptId: crypto.randomUUID(),
-				joinOrigin: "RoSealFetchInfo",
+				joinOrigin: "DriftwoodFetchInfo",
 				requireSuccessful: false,
 			}),
 		);

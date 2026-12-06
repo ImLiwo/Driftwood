@@ -139,9 +139,9 @@ export default function DeletedUserProfilePreview({ userId }: DeletedUserProfile
 						<button
 							type="button"
 							onClick={() => setUseHoverEffect(true)}
-							className="hide-preview-image-btn roseal-btn"
+							className="hide-preview-image-btn driftwood-btn"
 						>
-							<MdOutlineVisibility className="roseal-icon" />
+							<MdOutlineVisibility className="driftwood-icon" />
 						</button>
 					</Thumbnail>
 					<div className="preview-names">

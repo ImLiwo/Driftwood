@@ -29,7 +29,7 @@ export default function ConnectCard({ count }: ConnectCardProps) {
 									{asLocaleString(count)}
 								</span>
 							)}
-							<MdOutlineAddFilled className="roseal-icon add-friends-icon" />
+							<MdOutlineAddFilled className="driftwood-icon add-friends-icon" />
 						</div>
 						<div
 							className="friends-carousel-tile-labels"

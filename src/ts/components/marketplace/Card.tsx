@@ -100,7 +100,7 @@ export default function MarketplaceCard({
 	return (
 		<Type
 			className={classNames(
-				containerClassName || "catalog-item-container roseal-catalog-item-container",
+				containerClassName || "catalog-item-container driftwood-catalog-item-container",
 				{
 					"look-container-item": type === "Look",
 				},
@@ -109,7 +109,7 @@ export default function MarketplaceCard({
 			onMouseLeave={() => setIsHovering(false)}
 			onClick={onClick}
 		>
-			<div className="item-card-container roseal-item-card-container">
+			<div className="item-card-container driftwood-item-card-container">
 				<a href={link} className="item-card-link">
 					<div className="item-card-link">
 						<div className="item-card-thumb-container">
@@ -224,7 +224,7 @@ export default function MarketplaceCard({
 							{totalValue !== undefined && totalValue !== totalPrice && (
 								<RobuxView
 									textClassName="text-robux-tile"
-									containerClassName="roseal-disabled old-price"
+									containerClassName="driftwood-disabled old-price"
 									priceInRobux={totalValue}
 									gray
 									crossedOut

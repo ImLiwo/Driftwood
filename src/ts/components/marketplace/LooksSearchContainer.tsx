@@ -19,7 +19,7 @@ export default function LooksSearchContainer({ searchKeyword }: LooksSearchConta
 	const [results] = usePromise(() => {
 		if (!searchKeyword.value) return;
 
-		const requestId = `roseal_${crypto.randomUUID()}`;
+		const requestId = `driftwood_${crypto.randomUUID()}`;
 		return searchMarketplaceWidgets({
 			query: searchKeyword.value,
 			requestId,
@@ -74,7 +74,7 @@ export default function LooksSearchContainer({ searchKeyword }: LooksSearchConta
 
 	return (
 		<ItemsListContainer
-			className="roseal-looks-search-list"
+			className="driftwood-looks-search-list"
 			title={getMessage("marketplace.landing.categories.SearchToAvatarLooksWidget")}
 			items={results}
 		/>

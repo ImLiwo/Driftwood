@@ -159,11 +159,11 @@ export default function AddToAvatarListButton({
 							>
 								<div className="icon-variants">
 									{isAdded ? (
-										<MdOutlineLibraryAddCheckFilled className="roseal-icon regular-icon-added" />
+										<MdOutlineLibraryAddCheckFilled className="driftwood-icon regular-icon-added" />
 									) : (
 										<>
-											<MdOutlineLibraryAdd className="roseal-icon regular-icon" />
-											<MdOutlineLibraryAddFilled className="roseal-icon hover-icon" />
+											<MdOutlineLibraryAdd className="driftwood-icon regular-icon" />
+											<MdOutlineLibraryAddFilled className="driftwood-icon hover-icon" />
 										</>
 									)}
 								</div>
@@ -185,7 +185,7 @@ export default function AddToAvatarListButton({
 						</div>
 						<div className="container-body">
 							{storageValue.lists.length > 0 && (
-								<ul className="lists roseal-scrollbar">
+								<ul className="lists driftwood-scrollbar">
 									{storageValue.lists.map((list, index) => {
 										if (list.type === "Group") {
 											return (
@@ -201,7 +201,7 @@ export default function AddToAvatarListButton({
 																	"avatar.itemTabs.unnamed",
 																))}
 													</div>
-													<ul className="lists roseal-scrollbar">
+													<ul className="lists driftwood-scrollbar">
 														{list.items.map((list2, index2) => {
 															return (
 																<AvatarItemListedList

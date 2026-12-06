@@ -55,7 +55,7 @@ export default function ThumbnailConfigItem<
 	return (
 		<div
 			className={classNames("config-section", {
-				"roseal-disabled":
+				"driftwood-disabled":
 					(viewType === "Avatar" && name === "distanceScale") || !isEnabled,
 			})}
 			key={name}

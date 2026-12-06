@@ -388,7 +388,7 @@ export default function SortItem({
 			</Popover>
 			<SortTextContainerType
 				type="button"
-				className="roseal-btn sort-item-text text-overflow"
+				className="driftwood-btn sort-item-text text-overflow"
 				onClick={playlist && render.onToggle}
 			>
 				<span className="sort-text text-overflow">
@@ -404,9 +404,9 @@ export default function SortItem({
 				{playlist && (
 					<div className="expand-playlist-btn">
 						{render.isOpen ? (
-							<MdOutlineArrowDropUp className="roseal-icon" />
+							<MdOutlineArrowDropUp className="driftwood-icon" />
 						) : (
-							<MdOutlineArrowDropDown className="roseal-icon" />
+							<MdOutlineArrowDropDown className="driftwood-icon" />
 						)}
 					</div>
 				)}

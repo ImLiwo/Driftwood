@@ -263,7 +263,7 @@ export default function CustomizeLayoutButton({ state }: CustomizeLayoutButtonPr
 							<Tree
 								classes={{
 									placeholder: "drop-placeholder",
-									root: "dnd-sorts-layout rbx-scrollbar roseal-scrollbar",
+									root: "dnd-sorts-layout rbx-scrollbar driftwood-scrollbar",
 									container: "dnd-list",
 								}}
 								sort={false}
@@ -446,7 +446,7 @@ export default function CustomizeLayoutButton({ state }: CustomizeLayoutButtonPr
 						</DndProvider>
 						<div
 							className={classNames("configuration-btns", {
-								"roseal-disabled": !hasSetLayout,
+								"driftwood-disabled": !hasSetLayout,
 							})}
 						>
 							<div

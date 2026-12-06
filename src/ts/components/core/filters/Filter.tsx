@@ -115,7 +115,7 @@ export default function Filter<T extends FilterData>({
 	}, [value, filter.value]);
 
 	return (
-		<div ref={dropdownContainerRef} className={classNames("roseal-filter-item", className)}>
+		<div ref={dropdownContainerRef} className={classNames("driftwood-filter-item", className)}>
 			<Button
 				onClick={isDropdownOpen ? closeAndResetDropdown : () => setIsDropdownOpen(true)}
 				type={isDropdownOpen ? "primary" : "secondary"}
@@ -284,7 +284,7 @@ export default function Filter<T extends FilterData>({
 										</div>
 										<button
 											type="button"
-											className="roseal-btn"
+											className="driftwood-btn"
 											onClick={() => {
 												const newValue = [
 													...(value as ColorFilterWithCheckbox[]),
@@ -297,14 +297,14 @@ export default function Filter<T extends FilterData>({
 											}}
 										>
 											{data.enabled ? (
-												<MdOutlineCheckBox className="roseal-icon" />
+												<MdOutlineCheckBox className="driftwood-icon" />
 											) : (
-												<MdOutlineCheckBoxOutlineBlank className="roseal-icon" />
+												<MdOutlineCheckBoxOutlineBlank className="driftwood-icon" />
 											)}
 										</button>
-										<div className="roseal-color-group">
+										<div className="driftwood-color-group">
 											<input
-												className="roseal-color-input circular-input"
+												className="driftwood-color-input circular-input"
 												type="color"
 												value={colorHex}
 												onChange={(e) => {
@@ -415,7 +415,7 @@ export default function Filter<T extends FilterData>({
 										/>
 										<button
 											type="button"
-											className="remove-target-btn roseal-btn"
+											className="remove-target-btn driftwood-btn"
 											onClick={(e) => {
 												setValue(undefined);
 												e.stopImmediatePropagation();
@@ -477,9 +477,9 @@ export default function Filter<T extends FilterData>({
 											<span>{option.label}</span>
 											{filter.type === "checkbox" ? (
 												isSelected ? (
-													<MdOutlineCheckBox className="roseal-icon" />
+													<MdOutlineCheckBox className="driftwood-icon" />
 												) : (
-													<MdOutlineCheckBoxOutlineBlank className="roseal-icon" />
+													<MdOutlineCheckBoxOutlineBlank className="driftwood-icon" />
 												)
 											) : (
 												<Icon
@@ -502,7 +502,7 @@ export default function Filter<T extends FilterData>({
 					)}
 					<div
 						className={classNames("action-buttons-container", {
-							"has-roseal-btn": filter.type === "number",
+							"has-driftwood-btn": filter.type === "number",
 						})}
 					>
 						<Button

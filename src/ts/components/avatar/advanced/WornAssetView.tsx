@@ -66,18 +66,18 @@ export default function WornAssetView({
 						) : undefined}
 						<button
 							type="button"
-							className="roseal-btn edit-item-btn"
+							className="driftwood-btn edit-item-btn"
 							onClick={() => {
 								setAssetData(structuredClone(asset));
 							}}
 						>
-							<MdOutlineTune className="roseal-icon" />
+							<MdOutlineTune className="driftwood-icon" />
 						</button>
 					</>
 				)}
 				<button
 					type="button"
-					className="roseal-btn remove-item-btn"
+					className="driftwood-btn remove-item-btn"
 					onClick={() => removeAssetFromAvatar(asset.id)}
 				>
 					<Icon name="close" />

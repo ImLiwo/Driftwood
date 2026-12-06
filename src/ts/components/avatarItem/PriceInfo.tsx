@@ -14,7 +14,7 @@ export type PriceInfoProps = {
 export default function PriceInfo({ price }: PriceInfoProps) {
 	return (
 		<ItemField
-			className="roseal-price-info"
+			className="driftwood-price-info"
 			labelClassName="price-label"
 			title={getMessage("item.price")}
 		>

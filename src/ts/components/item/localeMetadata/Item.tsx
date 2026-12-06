@@ -79,7 +79,7 @@ export function LocalizedMetadataItem({
 
 						{description && (
 							<div
-								className={classNames("locale-description text roseal-scrollbar", {
+								className={classNames("locale-description text driftwood-scrollbar", {
 									"universe-description": itemType === "Universe",
 								})}
 							>

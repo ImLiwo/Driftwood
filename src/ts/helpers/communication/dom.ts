@@ -65,7 +65,7 @@ export type MessageTarget = {
 const onLoaded =
 	import.meta.env.ENV === "main" || import.meta.env.ENV === "inject"
 		? watchOnce(
-				`meta[name="roseal-script-loaded"]:not([data-script-env=${import.meta.env.ENV}])`,
+				`meta[name="driftwood-script-loaded"]:not([data-script-env=${import.meta.env.ENV}])`,
 			)
 		: undefined;
 
@@ -76,7 +76,7 @@ export function sendMessage<
 	if (!onLoaded) {
 		(target?.window ?? window).postMessage(
 			{
-				type: "rosealCommunication",
+				type: "driftwoodCommunication",
 				details: {
 					action,
 					args,
@@ -91,7 +91,7 @@ export function sendMessage<
 		onLoaded.then(() =>
 			(target?.window ?? window).postMessage(
 				{
-					type: "rosealCommunication",
+					type: "driftwoodCommunication",
 					details: {
 						action,
 						args,
@@ -109,7 +109,7 @@ export function sendMessage<
 if (import.meta.env.ENV !== "background") {
 	if (onLoaded) {
 		const el = document.createElement("meta");
-		el.setAttribute("name", "roseal-script-loaded");
+		el.setAttribute("name", "driftwood-script-loaded");
 		el.setAttribute("data-script-env", import.meta.env.ENV);
 		document.documentElement.appendChild(el);
 	}
@@ -118,7 +118,7 @@ if (import.meta.env.ENV !== "background") {
 		if (
 			typeof data === "object" &&
 			"type" in data &&
-			data.type === "rosealCommunication" &&
+			data.type === "driftwoodCommunication" &&
 			"details" in data &&
 			(source === window ||
 				data.details.action === "featurePermissions.showError" ||

@@ -92,7 +92,7 @@ export default function FiltersContainer<T extends FilterData>({
 	applyFilterValue,
 }: FiltersContainerProps<T>) {
 	return (
-		<div className="roseal-filters-container">
+		<div className="driftwood-filters-container">
 			{title && (
 				<div className="filters-header-container">
 					<span className="filters-header">{title}</span>

@@ -147,7 +147,7 @@ export default function ThumbnailsCustomization({
 	return (
 		<div
 			className={classNames("thumbnail-customization text-emphasis", {
-				"roseal-disabled": isUpdating || !thumbnailConfigurations,
+				"driftwood-disabled": isUpdating || !thumbnailConfigurations,
 			})}
 		>
 			<div className="top-configurations-container configuration-container">
@@ -182,7 +182,7 @@ export default function ThumbnailsCustomization({
 						</div>
 						<div
 							className={classNames("emote-configuration", {
-								"roseal-disabled": !isEnabled && viewType === "AvatarHeadShot",
+								"driftwood-disabled": !isEnabled && viewType === "AvatarHeadShot",
 							})}
 						>
 							{emoteDetail && (
@@ -209,7 +209,7 @@ export default function ThumbnailsCustomization({
 									</div>
 									<button
 										type="button"
-										className="remove-item-btn roseal-btn"
+										className="remove-item-btn driftwood-btn"
 										onClick={() => {
 											updateThumbnailConfiguration({
 												...thumbnailConfiguration,

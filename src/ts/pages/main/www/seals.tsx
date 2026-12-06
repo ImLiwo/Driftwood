@@ -83,7 +83,7 @@ function SealsPage() {
 		<div className="seals-page">
 			<SealsDND />
 			<MentionLinkify
-				content={`Developer of the RoSeal Roblox extension. 🦭🦭🦭 
+				content={`Developer of the Driftwood Roblox extension. 🦭🦭🦭 
 
 &#115;&#101;&#97;&#108;&#115; @juliaoverflow 
 

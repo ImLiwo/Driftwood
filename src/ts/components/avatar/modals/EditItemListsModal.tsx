@@ -238,7 +238,7 @@ export default function EditItemListsModal({ show }: EditItemListsModalProps) {
 					<Tree
 						classes={{
 							placeholder: "drop-placeholder",
-							root: "item-lists-layout rbx-scrollbar roseal-scrollbar",
+							root: "item-lists-layout rbx-scrollbar driftwood-scrollbar",
 							container: "group-items-container",
 							listItem: "item-container",
 						}}

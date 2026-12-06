@@ -172,10 +172,10 @@ export default function CreateConnectionTypeModal({
 				</div>
 				<div className="edit-color">
 					<span>{getMessage("friends.types.createUpdateModal.color.title")}</span>
-					<div className="roseal-color-group">
+					<div className="driftwood-color-group">
 						<input
 							type="color"
-							className="roseal-color-input circular-input"
+							className="driftwood-color-input circular-input"
 							value={color}
 							onBlur={(e) => {
 								setColor(e.currentTarget.value);

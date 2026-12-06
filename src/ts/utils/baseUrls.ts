@@ -6,16 +6,21 @@ export function getRobloxCDNUrl(service: string, path?: string) {
 	return `${import.meta.env.ROBLOX_CDN_DOMAIN!.replace("{service}", service)}${path || ""}`;
 }
 
-export function getRoSealWebsiteUrl(path?: string) {
-	return `${import.meta.env.ROSEAL_WEBSITE_DOMAIN}${path || ""}`;
+export function getDriftwoodWebsiteUrl(path?: string) {
+	return `${import.meta.env.DRIFTWOOD_WEBSITE_URL}${path || ""}`;
 }
 
-export function getRoSealAPIUrl(path?: string) {
-	return `${import.meta.env.ROSEAL_API_DOMAIN}${path || ""}`;
+// Data files (./data in the GitHub repository), served through jsDelivr
+export function getDriftwoodDataUrl(path?: string) {
+	return `${import.meta.env.DRIFTWOOD_DATA_DOMAIN}${import.meta.env.DRIFTWOOD_DATA_PATH}${path || ""}`;
 }
 
-export function getRoSealUrl(service: string, path?: string) {
-	return `${import.meta.env.ROSEAL_DOMAIN!.replace("{service}", service)}${path || ""}`;
+export function getDriftwoodDataHost() {
+	return import.meta.env.DRIFTWOOD_DATA_DOMAIN!.split(":")[0];
+}
+
+export function getDriftwoodDataPermissionOrigin() {
+	return `*://${getDriftwoodDataHost()}/*`;
 }
 
 export function getRolimonsUrl(service: string, path?: string) {

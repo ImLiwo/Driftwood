@@ -55,7 +55,7 @@ export default function TestPilotProgram({ program, active, setActive }: TestPil
 				"border-bottom": program,
 			})}
 		>
-			<button type="button" className="roseal-btn program-btn" onClick={setActive}>
+			<button type="button" className="driftwood-btn program-btn" onClick={setActive}>
 				<div className="program-name-container text-overflow">
 					{otherData && (
 						<div className="program-platform-icons">
@@ -63,7 +63,7 @@ export default function TestPilotProgram({ program, active, setActive }: TestPil
 								<Tooltip
 									includeContainerClassName={false}
 									containerClassName="program-platform-icon"
-									button={<MdOutlineDns className="roseal-icon" />}
+									button={<MdOutlineDns className="driftwood-icon" />}
 								>
 									{getMessage("testPilotSettings.item.icons.server.tooltip")}
 								</Tooltip>
@@ -72,7 +72,7 @@ export default function TestPilotProgram({ program, active, setActive }: TestPil
 								<Tooltip
 									includeContainerClassName={false}
 									containerClassName="program-platform-icon"
-									button={<MdOutlineSportsEsports className="roseal-icon" />}
+									button={<MdOutlineSportsEsports className="driftwood-icon" />}
 								>
 									{getMessage("testPilotSettings.item.icons.client.tooltip")}
 								</Tooltip>

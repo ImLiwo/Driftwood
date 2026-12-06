@@ -41,7 +41,7 @@ export default function AvatarItemResellerOwned({
 			}}
 		>
 			{contents}
-			<MdOutlineOpenInNewFilled className="roseal-icon" />
+			<MdOutlineOpenInNewFilled className="driftwood-icon" />
 		</a>
 	);
 

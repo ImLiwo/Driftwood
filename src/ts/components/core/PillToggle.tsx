@@ -17,7 +17,7 @@ export default function PillToggle<T extends string | number>({
 	currentId,
 }: PillToggleProps<T>) {
 	return (
-		<div className={classNames("roseal-pill-toggle", className)}>
+		<div className={classNames("driftwood-pill-toggle", className)}>
 			{items.map((item) => (
 				<div key={item.id} className="pill-item">
 					<input

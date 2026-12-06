@@ -29,7 +29,7 @@
     }
 }
 
-.roseal-sort-options {
+.driftwood-sort-options {
     .delete-count-container {
         width: 100%;
         float: left;
@@ -87,7 +87,7 @@
     display: flex;
     flex-direction: row-reverse;
 
-    .roseal-icon {
+    .driftwood-icon {
         background: var(--RS_BACKGROUND-3-COLOR);
         border-radius: 2px;
         height: 40px;
@@ -98,12 +98,12 @@
 
     &:hover {
         opacity: 1;
-        .roseal-icon {
+        .driftwood-icon {
             color: var(--RS_ICON-COLOR);
         }
     }
 
-    .roseal-icon.selected-icon {
+    .driftwood-icon.selected-icon {
         opacity: 1;
         color: var(--RS_SUCCESS-COLOR);
     }

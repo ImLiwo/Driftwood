@@ -10,7 +10,7 @@ export default function ServersPromptGeolocation() {
 	return (
 		<div className="geolocation-permission-prompt prompt-container section-content">
 			<div className="prompt-icon">
-				<MdOutlineGlobe className="roseal-icon" />
+				<MdOutlineGlobe className="driftwood-icon" />
 			</div>
 			<div className="prompt-text">
 				<div className="container-header">

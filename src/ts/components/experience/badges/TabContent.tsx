@@ -92,7 +92,7 @@ function BadgeComparisonUser({
 				{badgeProgressEnabled && (
 					<div
 						className={classNames("progress-bar-container", {
-							"roseal-disabled": !awardedDates,
+							"driftwood-disabled": !awardedDates,
 						})}
 					>
 						<CircularProgressbarWithChildren
@@ -131,7 +131,7 @@ function BadgeComparisonUser({
 							/>
 							<button
 								type="button"
-								className="roseal-btn remove-item-btn"
+								className="driftwood-btn remove-item-btn"
 								onClick={() => {
 									setUser(
 										!isRight &&
@@ -615,11 +615,11 @@ export default function BadgesTabContent({ universeId }: BadgesTabContentProps) 
 	);
 
 	return (
-		<div className="roseal-badges-container">
+		<div className="driftwood-badges-container">
 			{allItems && allItems.length !== 0 && items ? (
 				<div
-					className={classNames("roseal-badges", {
-						"roseal-disabled":
+					className={classNames("driftwood-badges", {
+						"driftwood-disabled":
 							(user1 && user1AwardedDates === undefined) ||
 							(user2 && user2AwardedDates === undefined),
 					})}
@@ -831,7 +831,7 @@ export default function BadgesTabContent({ universeId }: BadgesTabContentProps) 
 											)}
 										</span>
 										<Tooltip
-											button={<MdOutlineInfoIcon className="roseal-icon" />}
+											button={<MdOutlineInfoIcon className="driftwood-icon" />}
 										>
 											{getMessage(
 												"experience.badges.filtering.countAllBadgesProgress.tooltip",

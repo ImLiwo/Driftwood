@@ -6,3 +6,7 @@ root = "./src"
 
 [run]
 bun = true
+
+[install]
+# The build resolves some packages by their node_modules path, so keep a flat layout
+linker = "hoisted"

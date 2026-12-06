@@ -1,6 +1,6 @@
 import type { AlertType } from "src/ts/components/core/Alert";
 import type { ButtonType } from "src/ts/components/core/Button";
-import { getRoSealAPIUrl } from "src/ts/utils/baseUrls";
+import { getDriftwoodDataUrl } from "src/ts/utils/baseUrls";
 import type { AnyFeature } from "../../features/featuresData";
 import type { FlagsData } from "../../flags/flagsData";
 import type { ThumbnailRequest } from "../../processors/thumbnailProcessor";
@@ -40,13 +40,13 @@ export type LaunchDataDisabledFeature = {
 	versions?: string[];
 };
 
-export type RoSealLaunchData = {
+export type DriftwoodLaunchData = {
 	disabledFeaturesV2?: LaunchDataDisabledFeature[];
 	flags?: FlagsData;
 	subscriptionTier?: SubscriptionTier;
 };
 
-export type GetRoSealAlertsResponse = {
+export type GetDriftwoodAlertsResponse = {
 	agreementsUpdated: number;
 	alerts?: Alert[];
 };
@@ -64,7 +64,7 @@ export type ExperienceLinkMetadata = {
 	links: ExperienceLink[];
 };
 
-export type GetRoSealExperienceLinksRequest = {
+export type GetDriftwoodExperienceLinksRequest = {
 	universeId: number;
 };
 
@@ -197,23 +197,23 @@ export type GetRobloxSharedExperiencePassesRequest = {
 export async function getRobloxDataCenters() {
 	return (
 		await httpClient.httpRequest<RobloxGroupedDataCenter[]>({
-			url: getRoSealAPIUrl("/v2/grouped-datacenters.json"),
+			url: getDriftwoodDataUrl("/grouped-datacenters.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})
 	).body;
 }
 
-export async function getRoSealExperienceCountdown({ universeId }: GetExperienceCountdownRequest) {
+export async function getDriftwoodExperienceCountdown({ universeId }: GetExperienceCountdownRequest) {
 	const data = (
 		await httpClient.httpRequest<ExperienceCountdown[]>({
-			url: getRoSealAPIUrl("/v2/experience-countdowns.json"),
+			url: getDriftwoodDataUrl("/experience-countdowns.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})
@@ -226,15 +226,15 @@ export async function getRoSealExperienceCountdown({ universeId }: GetExperience
 	}
 }
 
-export async function getRoSealExperienceLinks({
+export async function getDriftwoodExperienceLinks({
 	universeId,
-}: GetRoSealExperienceLinksRequest): Promise<ExperienceLinkMetadata | undefined> {
+}: GetDriftwoodExperienceLinksRequest): Promise<ExperienceLinkMetadata | undefined> {
 	const data = (
 		await httpClient.httpRequest<ExperienceLinkMetadata[]>({
-			url: getRoSealAPIUrl("/v2/experience-links.json"),
+			url: getDriftwoodDataUrl("/experience-links.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})
@@ -247,26 +247,26 @@ export async function getRoSealExperienceLinks({
 	}
 }
 
-export function getRoSealLaunchData(): Promise<RoSealLaunchData> {
+export function getDriftwoodLaunchData(): Promise<DriftwoodLaunchData> {
 	return httpClient
-		.httpRequest<RoSealLaunchData>({
-			url: getRoSealAPIUrl("/v2/launch-data.json"),
+		.httpRequest<DriftwoodLaunchData>({
+			url: getDriftwoodDataUrl("/launch-data.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})
 		.then((res) => res.body);
 }
 
-export function getRoSealAlerts() {
+export function getDriftwoodAlerts() {
 	return httpClient
-		.httpRequest<GetRoSealAlertsResponse>({
-			url: getRoSealAPIUrl("/v2/alerts.json"),
+		.httpRequest<GetDriftwoodAlertsResponse>({
+			url: getDriftwoodDataUrl("/alerts.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})
@@ -276,10 +276,10 @@ export function getRoSealAlerts() {
 export function getRobloxExperiments(): Promise<RobloxExperimentSection[]> {
 	return httpClient
 		.httpRequest<RobloxExperimentSection[]>({
-			url: getRoSealAPIUrl("/v2/roblox-experiments.json"),
+			url: getDriftwoodDataUrl("/roblox-experiments.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})
@@ -291,10 +291,10 @@ export function getRobloxSharedExperiencePasses(
 ): Promise<RobloxSharedExperiencePass[]> {
 	return httpClient
 		.httpRequest<RobloxSharedExperiencePass[]>({
-			url: getRoSealAPIUrl("/v2/shared-experience-passes.json"),
+			url: getDriftwoodDataUrl("/shared-experience-passes.json"),
 			credentials: {
 				type: "cookies",
-				value: true,
+				value: false,
 			},
 			bypassCORS: true,
 		})

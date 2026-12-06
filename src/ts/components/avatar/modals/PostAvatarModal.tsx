@@ -1,4 +1,4 @@
-import { RESTError } from "@roseal/http-client";
+import { RESTError } from "@driftwood/http-client";
 import { useCallback, useEffect, useState } from "preact/hooks";
 import { SEAL_EMOJI_COMPONENT } from "src/ts/constants/preact";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";

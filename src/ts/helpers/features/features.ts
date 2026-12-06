@@ -172,7 +172,7 @@ effect(() => {
 
 export function _handleFeatureCSS(feature: Feature, value: unknown) {
 	if ("document" in globalThis && feature.hasCSS) {
-		const attributeName = `data-rosealfe-${feature.id.replaceAll(".", "-")}`;
+		const attributeName = `data-driftwoodfe-${feature.id.replaceAll(".", "-")}`;
 
 		if (value && (!Array.isArray(value) || value[0])) {
 			document.documentElement?.setAttribute(attributeName, value.toString());

@@ -103,7 +103,7 @@ import {
 	type MarketplaceItemType,
 	searchItems,
 } from "src/ts/helpers/requests/services/marketplace";
-import { getRoSealAlerts } from "src/ts/helpers/requests/services/roseal";
+import { getDriftwoodAlerts } from "src/ts/helpers/requests/services/driftwood";
 import {
 	getUserInformedOfBan,
 	getUserVoiceSettings,
@@ -129,7 +129,7 @@ import { clearFollowUserJoinData, determineCanJoinUser } from "src/ts/utils/join
 import {
 	getAvatarMarketplaceLink,
 	getListCreationsLink,
-	getRoSealSettingsLink,
+	getDriftwoodSettingsLink,
 	getUserInventoryLink,
 } from "src/ts/utils/links";
 import { camelizeObject } from "src/ts/utils/objects";
@@ -731,7 +731,7 @@ export default {
 			}
 		});
 
-		getRoSealAlerts()
+		getDriftwoodAlerts()
 			.then((alertInfo) => {
 				storage.get(AGREEMENTS_STORAGE_KEY).then((value) => {
 					const data = value[AGREEMENTS_STORAGE_KEY] as number | undefined;
@@ -883,7 +883,7 @@ export default {
 
 		featureValueIs("errorPageMachineId", true, () => {
 			watch(
-				".request-error-page-content:not(.roseal-error-page) .action-buttons",
+				".request-error-page-content:not(.driftwood-error-page) .action-buttons",
 				(actionButtons) => {
 					renderAfter(
 						<div className="machine-id-container text small">
@@ -1403,7 +1403,7 @@ export default {
 				});
 
 				watch(
-					".popover .card-with-game .place-btn.btn-growth-sm, .react-friends-carousel-container:not(.roseal-friends-carousel-container) .in-game-friend-card .btn-growth-sm",
+					".popover .card-with-game .place-btn.btn-growth-sm, .react-friends-carousel-container:not(.driftwood-friends-carousel-container) .in-game-friend-card .btn-growth-sm",
 					(btn) => {
 						const popover = btn.closest('.popover[class*="people-info-"]');
 
@@ -1437,7 +1437,7 @@ export default {
 							return;
 						}
 
-						btn.classList.add("roseal-disabled");
+						btn.classList.add("driftwood-disabled");
 						determineCanJoinUser({
 							userIdToFollow: id,
 							overridePlatformType,
@@ -1453,12 +1453,12 @@ export default {
 									});
 								}*/
 								if (data.disabled) {
-									btn.classList.add("roseal-grayscale");
+									btn.classList.add("driftwood-grayscale");
 								} else {
-									btn.classList.remove("roseal-disabled");
+									btn.classList.remove("driftwood-disabled");
 								}
 							})
-							.catch(() => btn.classList.remove("roseal-disabled"));
+							.catch(() => btn.classList.remove("driftwood-disabled"));
 					},
 				);
 			}),
@@ -1567,7 +1567,7 @@ export default {
 				});
 			},
 		);
-		featureValueIs("rosealSettingsInDropdown", true, () =>
+		featureValueIs("driftwoodSettingsInDropdown", true, () =>
 			watch("#settings-popover-menu", (menu) => {
 				const li = document.createElement("li");
 				const firstSetting = menu.querySelector("li");
@@ -1578,8 +1578,8 @@ export default {
 				}
 
 				render(
-					<a className="rbx-menu-item" href={getRoSealSettingsLink()}>
-						{getMessage("rosealSettings", {
+					<a className="rbx-menu-item" href={getDriftwoodSettingsLink()}>
+						{getMessage("driftwoodSettings", {
 							sealEmoji: SEAL_EMOJI_COMPONENT,
 						})}
 					</a>,

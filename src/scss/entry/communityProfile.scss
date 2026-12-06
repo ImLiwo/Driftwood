@@ -1,4 +1,4 @@
-.roseal-group-stats {
+.driftwood-group-stats {
     > div {
         line-height: 1em !important;
     }
@@ -82,7 +82,7 @@
     float: left !important;
 }
 
-[data-rosealfe-searchgroupstore] {
+[data-driftwoodfe-searchgroupstore] {
     group-store .container-header {
         align-items: center !important;
 
@@ -101,10 +101,10 @@
     margin-bottom: 5px;
     width: 100%;
 
-    .roseal-color-group {
+    .driftwood-color-group {
         display: block;
 
-        .roseal-color-input {
+        .driftwood-color-input {
             width: 100%;
             border-radius: 8px !important;
 
@@ -237,14 +237,14 @@
     }
 }
 
-[data-rosealfe-imageresolutionoverride] {
+[data-driftwoodfe-imageresolutionoverride] {
     .thumbnail-2d-container:not(.group-event-thumbnail-container):not(.announcement-thumbnail) {
         height: 100%;
         aspect-ratio: 1 / 1;
     }
 }
 
-[data-rosealfe-hideemptygroupevents] {
+[data-driftwoodfe-hideemptygroupevents] {
     /*
     $MAX-ITEMS-PER-ROW: 5;
     $TAB-FLEX-BASIS: calc(100% / $MAX-ITEMS-PER-ROW);
@@ -273,11 +273,11 @@
     }
 }
 
-.roseal-community-insight {
+.driftwood-community-insight {
     white-space: pre-wrap;
 }
 
-[data-rosealfe-viewusergroupjoinrequests] {
+[data-driftwoodfe-viewusergroupjoinrequests] {
     .groups-list-sidebar {
         height: calc(100vh - 80px) !important;
     }

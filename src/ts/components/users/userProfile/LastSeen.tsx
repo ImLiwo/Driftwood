@@ -64,7 +64,7 @@ export default function UserLastSeen({ userId, useV2 }: UserLastSeenProps) {
 	if (useV2) {
 		return (
 			<SocialHeaderV2
-				className="roseal-user-last-seen-v2"
+				className="driftwood-user-last-seen-v2"
 				title={
 					!useV2 || isOnline || lastSeenDate
 						? getMessage("user.stats.lastSeen.title")

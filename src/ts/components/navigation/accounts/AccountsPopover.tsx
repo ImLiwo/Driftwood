@@ -132,7 +132,7 @@ function AccountsPopover({ container, button }: AccountsPopoverProps) {
 			<div className="popover-content">
 				<div
 					className={classNames("dropdown-menu accounts-container", {
-						"roseal-disabled": disabled,
+						"driftwood-disabled": disabled,
 						"has-accounts-list": !!accountsData?.length,
 					})}
 				>
@@ -156,7 +156,7 @@ function AccountsPopover({ container, button }: AccountsPopoverProps) {
 											classes={{
 												placeholder: "drop-placeholder",
 												listItem: "account-item-container",
-												root: "accounts-list rbx-scrollbar roseal-scrollbar",
+												root: "accounts-list rbx-scrollbar driftwood-scrollbar",
 											}}
 											sort={false}
 											tree={treeLayout!}
@@ -402,7 +402,7 @@ export default function AccountsPopoverButton() {
 							</a>
 						) : (
 							<span id="nav-accounts-icon" className="rbx-menu-item">
-								<MdOutlineSwitchAccount className="roseal-icon" />
+								<MdOutlineSwitchAccount className="driftwood-icon" />
 							</span>
 						)}
 					</button>

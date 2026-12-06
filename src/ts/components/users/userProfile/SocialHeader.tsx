@@ -25,9 +25,9 @@ export default function SocialHeader({
 		<li className={className}>
 			<Tag
 				className={classNames(
-					"profile-header-social-count roseal-profile-header-social-count",
+					"profile-header-social-count driftwood-profile-header-social-count",
 					{
-						"roseal-btn": onClick,
+						"driftwood-btn": onClick,
 						"clickable-link": onClick,
 					},
 				)}

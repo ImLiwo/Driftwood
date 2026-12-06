@@ -26,7 +26,7 @@ export default function ItemsListContainer({
 	const [collapsed, setCollapsed] = useState(true);
 
 	return (
-		<div className={classNames("roseal-items-container", className)}>
+		<div className={classNames("driftwood-items-container", className)}>
 			<div className="container-header">
 				<div className="container-title-container">
 					<div className="container-title">
@@ -37,7 +37,7 @@ export default function ItemsListContainer({
 						<Tooltip
 							includeContainerClassName={false}
 							containerClassName="container-tooltip-container"
-							button={<MdOutlineInfoIcon className="roseal-icon" />}
+							button={<MdOutlineInfoIcon className="driftwood-icon" />}
 						>
 							{infoText}
 						</Tooltip>

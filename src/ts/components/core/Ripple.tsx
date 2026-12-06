@@ -56,7 +56,7 @@ export default function RippleEffect(props: RippleEffectProps) {
 		ripples.map((ripple, index) => (
 			<span
 				key={ripple.index}
-				className="roseal-ripple-effect"
+				className="driftwood-ripple-effect"
 				style={{
 					height: `${ripple.heightWidth}px`,
 					width: `${ripple.heightWidth}px`,

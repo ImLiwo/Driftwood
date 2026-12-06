@@ -137,7 +137,7 @@ export default function TrustedFriendsTab({ userId, onlineFriends }: TrustedFrie
 			{hasAnyItems && (
 				<AvatarCardList
 					className={classNames({
-						"roseal-disabled": disabled,
+						"driftwood-disabled": disabled,
 					})}
 				>
 					{items?.map((friend) => {

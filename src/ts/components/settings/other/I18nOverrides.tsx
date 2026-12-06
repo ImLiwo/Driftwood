@@ -1,10 +1,10 @@
 import classNames from "classnames";
 import { useState } from "preact/hooks";
 import { CUSTOM_I18N_OVERRIDE_LOCALSESSIONSTORAGE_KEY } from "src/ts/constants/i18n";
-import { CROWDIN_PROJECT_ID } from "src/ts/constants/rosealSettings";
+import { I18N_LOCALES_REPOSITORY_PATH } from "src/ts/constants/driftwoodSettings";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import { setLocalSessionStorage } from "src/ts/helpers/storage";
-import { getCrowdinProjectLink } from "src/ts/utils/links";
+import { getDriftwoodSiteLink } from "src/ts/utils/links";
 import Button from "../../core/Button";
 import FileUpload from "../../core/FileUpload";
 import Icon from "../../core/Icon";
@@ -29,7 +29,7 @@ export default function I18nOverrides() {
 						{getMessage("settings.management.i18nOverrides.description", {
 							crowdinLink: (contents: string) => (
 								<a
-									href={getCrowdinProjectLink(CROWDIN_PROJECT_ID)}
+									href={getDriftwoodSiteLink(I18N_LOCALES_REPOSITORY_PATH)}
 									target="_blank"
 									rel="noreferrer"
 									className="text-link"

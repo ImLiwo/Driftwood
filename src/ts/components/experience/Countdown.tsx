@@ -5,7 +5,7 @@ import { sendMessage } from "src/ts/helpers/communication/dom.ts";
 import { hideEl, watchOnce } from "src/ts/helpers/elements.ts";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import { getAbsoluteTime } from "src/ts/helpers/i18n/intlFormats";
-import { getRoSealExperienceCountdown } from "src/ts/helpers/requests/services/roseal";
+import { getDriftwoodExperienceCountdown } from "src/ts/helpers/requests/services/driftwood";
 import {
 	type ExperienceEvent,
 	listExperienceEvents,
@@ -25,7 +25,7 @@ export type ExperienceCountdownProps = {
 export default function ExperienceCountdown({ universeId }: ExperienceCountdownProps) {
 	const [countdown] = usePromise(
 		() =>
-			getRoSealExperienceCountdown({
+			getDriftwoodExperienceCountdown({
 				universeId,
 			})
 				.then(async (data) => {

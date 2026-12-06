@@ -38,7 +38,7 @@ export default function PlayerBadgesContainer({ userId }: PlayerBadgesContainerP
 	return (
 		badges &&
 		badges.length > 0 && (
-			<div id="roseal-player-badges-container">
+			<div id="driftwood-player-badges-container">
 				<div className="container-header">
 					<h2>{getMessage("user.experienceBadges.title")}</h2>
 					<a

@@ -33,24 +33,24 @@ export function getConnectionTypeIcon(connectionType: ConnectionType, includeHov
 		if (includeHover)
 			return (
 				<>
-					<Icon.regular className="roseal-icon regular-icon" />
-					<Icon.filled className="roseal-icon hover-icon" />
+					<Icon.regular className="driftwood-icon regular-icon" />
+					<Icon.filled className="driftwood-icon hover-icon" />
 				</>
 			);
 
-		return <Icon.regular className="roseal-icon regular-icon" />;
+		return <Icon.regular className="driftwood-icon regular-icon" />;
 	}
 
 	if (connectionType.id === DEFAULT_NONE_CONNECTION_TYPE.id) {
 		if (includeHover)
 			return (
 				<>
-					<MdOutlineNewLabel className="roseal-icon regular-icon" />
-					<MdOutlineNewLabelFilled className="roseal-icon hover-icon" />
+					<MdOutlineNewLabel className="driftwood-icon regular-icon" />
+					<MdOutlineNewLabelFilled className="driftwood-icon hover-icon" />
 				</>
 			);
 
-		return <MdOutlineNewLabel className="roseal-icon regular-icon" />;
+		return <MdOutlineNewLabel className="driftwood-icon regular-icon" />;
 	}
 
 	if (connectionType.emojiText) {

@@ -61,14 +61,14 @@ export default function DNDGroupFolder({
 					<span className="thumbnail-2d-container">
 						{isOpen ? (
 							<MdOutlineFillFolderOpen
-								className="folder-icon roseal-icon"
+								className="folder-icon driftwood-icon"
 								style={{
 									color,
 								}}
 							/>
 						) : (
 							<MdOutlineFillFolder
-								className="folder-icon roseal-icon"
+								className="folder-icon driftwood-icon"
 								style={{
 									color,
 								}}

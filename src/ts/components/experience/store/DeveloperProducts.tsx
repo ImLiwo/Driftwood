@@ -190,7 +190,7 @@ export default function DeveloperProducts({
 	}, [authenticatedUser?.userId, placeId]);
 
 	return (
-		<div id="roseal-developer-products" className="container-list game-dev-store">
+		<div id="driftwood-developer-products" className="container-list game-dev-store">
 			{storeFilteringEnabled && (hasAnyItems || filters.pregameSaleDisabled === false) && (
 				<div className="store-item-filters">
 					<div className="input-group with-search-bar store-search-filter">
@@ -361,8 +361,8 @@ export default function DeveloperProducts({
 				</div>
 			)}
 			<ul
-				className={classNames("hlist store-cards roseal-store-cards", {
-					"roseal-disabled": loading,
+				className={classNames("hlist store-cards driftwood-store-cards", {
+					"driftwood-disabled": loading,
 				})}
 			>
 				{!error &&

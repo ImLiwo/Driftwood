@@ -84,7 +84,7 @@ export default function PreviewFilteredTextWidget() {
 					<div className="btns-container">
 						<button
 							type="button"
-							className="roseal-btn check-filter-btn"
+							className="driftwood-btn check-filter-btn"
 							disabled={!hasInputSinceCheck || !text}
 							onClick={() => {
 								if (!hasInputSinceCheck || !text) {
@@ -109,13 +109,13 @@ export default function PreviewFilteredTextWidget() {
 			)}
 			<button
 				type="button"
-				className={classNames("roseal-btn widget-button", {
+				className={classNames("driftwood-btn widget-button", {
 					"is-entered": enteredArea || showPreview,
 				})}
 				onMouseEnter={() => setEnteredArea(true)}
 				onClick={() => setShowPreview((prev) => !prev)}
 			>
-				<MdOutlineInfo className="roseal-icon" />
+				<MdOutlineInfo className="driftwood-icon" />
 				<span>{getMessage("moderatedTextPreviewWidget.button")}</span>
 			</button>
 		</div>

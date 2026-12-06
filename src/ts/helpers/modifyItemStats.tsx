@@ -46,10 +46,10 @@ export async function modifyItemStats<T extends VNode | (() => VNode)>(
 
 			alreadyHandled.add(title);
 			let groupStatsContainer =
-				title.parentElement?.querySelector<HTMLDivElement>(".roseal-group-stats");
+				title.parentElement?.querySelector<HTMLDivElement>(".driftwood-group-stats");
 			if (!groupStatsContainer) {
 				groupStatsContainer = document.createElement("div");
-				groupStatsContainer.classList.add("roseal-group-stats");
+				groupStatsContainer.classList.add("driftwood-group-stats");
 				title.parentElement?.append(groupStatsContainer);
 			}
 

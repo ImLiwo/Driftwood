@@ -41,7 +41,7 @@ export default function UserProfileLocale({ userId, promise }: UserProfileLocale
 	return (
 		<div className="user-locale-text">
 			<div className="locale-icon-container">
-				<MdOutlineTranslateFill className="roseal-icon" />
+				<MdOutlineTranslateFill className="driftwood-icon" />
 			</div>
 			<div className="locale-name">{displayLanguage}</div>
 		</div>

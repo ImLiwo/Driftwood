@@ -27,29 +27,29 @@
 }
 
 @font-face {
-    font-family: "RoSeal Regular";
+    font-family: "Driftwood Regular";
     font-display: swap;
 
     @if env(TARGET_BASE) == firefox {
-        src: url("moz-extension://__MSG_@@extension_id__/fonts/RoSeal-Regular.woff2");
+        src: url("moz-extension://__MSG_@@extension_id__/fonts/Driftwood-Regular.woff2");
     }
 
     @if env(TARGET_BASE) == chromium {
-        src: url("chrome-extension://__MSG_@@extension_id__/fonts/RoSeal-Regular.woff2");
+        src: url("chrome-extension://__MSG_@@extension_id__/fonts/Driftwood-Regular.woff2");
     }
 }
 
-.roseal-disabled {
+.driftwood-disabled {
     opacity: 0.5 !important;
     cursor: not-allowed;
     pointer-events: none;
 }
 
-.roseal-grayscale {
+.driftwood-grayscale {
     filter: grayscale(1);
 }
 
-.roseal-scrollbar {
+.driftwood-scrollbar {
     overflow: overlay !important;
     scrollbar-width: auto;
     scrollbar-color: rgba(25, 25, 25, 0.3) transparent;
@@ -95,8 +95,8 @@
 
 .transparent-background-menu {
     background-color: revert !important;
-    .menu-option:not(.roseal-menu-secondary-option),
-    .menu-option-content:not(.roseal-menu-secondary-option-content) {
+    .menu-option:not(.driftwood-menu-secondary-option),
+    .menu-option-content:not(.driftwood-menu-secondary-option-content) {
         //box-shadow: none !important;
         background-color: var(--RS_TAB-COLOR) !important;
         .dark-theme &.active {
@@ -126,16 +126,16 @@
     }
 }
 
-.roseal-menu-secondary-container {
+.driftwood-menu-secondary-container {
     padding-left: 6px;
 
     &,
-    .roseal-menu-secondary-option-content {
+    .driftwood-menu-secondary-option-content {
         background-color: var(--RS_BACKGROUND-4-COLOR);
     }
 }
-.roseal-beta-feature-label,
-.roseal-experimental-feature-label {
+.driftwood-beta-feature-label,
+.driftwood-experimental-feature-label {
     border-style: solid;
     border-radius: 8px;
     display: inline-block;
@@ -144,12 +144,12 @@
     padding: 2px;
 }
 
-.roseal-experimental-feature-label {
+.driftwood-experimental-feature-label {
     background-color: #0a941a;
     border-color: #0a941a;
 }
 
-.roseal-beta-feature-label {
+.driftwood-beta-feature-label {
     background-color: #007f9e;
     border-color: #007f9e;
 }
@@ -214,10 +214,10 @@
     }
 }
 
-[data-rosealfe-cssfixes] {
+[data-driftwoodfe-cssfixes] {
     .enable-three-dee,
     .toggle-three-dee,
-    .toggle-thumbnail-type-btn:not(.roseal-user-profile-btn) {
+    .toggle-thumbnail-type-btn:not(.driftwood-user-profile-btn) {
         line-height: 150% !important;
         z-index: 9 !important;
         border-radius: 999px !important;
@@ -255,14 +255,14 @@
     display: none !important;
 }
 
-[data-rosealfe-accountsmanager] {
+[data-driftwoodfe-accountsmanager] {
     .rbx-header .rbx-navbar-right .popover:not(#notification-stream-popover):not(#settings-popover) .popover-content {
         position: revert !important;
         right: revert !important;
     }
 }
 
-[data-rosealfe-accountsmanager-showauthenticateduserpill] {
+[data-driftwoodfe-accountsmanager-showauthenticateduserpill] {
     #right-navigation-header .age-bracket-label,
     #navigation > ul:first-child,
     #left-navigation-container .gap-large ul > li:first-child {
@@ -391,7 +391,7 @@
     text-overflow: clip !important;
 }
 
-[data-rosealfe-chatsorts] {
+[data-driftwoodfe-chatsorts] {
     #chat-container {
         &:not(.collapsed) {
             .chat-main {
@@ -428,7 +428,7 @@
     }
 }
 
-[data-rosealfe-hidewalletinnav] {
+[data-driftwoodfe-hidewalletinnav] {
     .rbx-header {
         .rbx-navbar-icon-group,
         .rbx-navbar-right-nav {
@@ -455,14 +455,14 @@
     }
 }
 
-[data-rosealfe-hidefriendsnotificationscount] {
+[data-driftwoodfe-hidefriendsnotificationscount] {
     #nav-friends .notification,
     #left-navigation-container a[href*="friends"] .foundation-web-badge {
         display: none;
     }
 }
 
-[data-rosealfe-hidemessagesnotificationscount] {
+[data-driftwoodfe-hidemessagesnotificationscount] {
     #left-navigation-container a[href*="messages"] .foundation-web-badge,
     #nav-message .notification {
         display: none;
@@ -474,7 +474,7 @@
     zoom: 50%;
 }
 
-.roseal-robux-view.align-robux {
+.driftwood-robux-view.align-robux {
     display: inline-flex;
     align-items: center;
     vertical-align: middle;
@@ -489,7 +489,7 @@
     margin: 0;
 }
 
-[data-rosealfe-disabledesktopappbanner] {
+[data-driftwoodfe-disabledesktopappbanner] {
     #desktop-app-banner {
         display: none !important;
     }
@@ -570,8 +570,8 @@
     }
 }
 
-.roseal-toggle-target {
-    .roseal-content-height {
+.driftwood-toggle-target {
+    .driftwood-content-height {
         height: 96px;
 
         @media (max-width: 767px) {
@@ -580,11 +580,11 @@
     }
 
     @media (max-width: 767px) {
-        .roseal-toggle-content {
+        .driftwood-toggle-content {
             display: flex;
         }
 
-        .roseal-content-overflow-toggle:after {
+        .driftwood-content-overflow-toggle:after {
             content: "";
         }
     }
@@ -688,7 +688,7 @@
     width: 1000px !important;
 }
 
-#voice-opt-in-switcher.is-banned #nav-voice-opt-in-icon .roseal-icon {
+#voice-opt-in-switcher.is-banned #nav-voice-opt-in-icon .driftwood-icon {
     color: var(--RS_ALERT-COLOR);
 }
 
@@ -733,11 +733,11 @@
         }
     }
 
-    .rbx-menu-item:has(.roseal-icon) {
+    .rbx-menu-item:has(.driftwood-icon) {
         width: 28px;
         height: 28px;
 
-        .roseal-icon {
+        .driftwood-icon {
             width: 28px;
             height: 28px;
 
@@ -838,7 +838,7 @@
         max-width: 300px !important;
         min-width: 240px;
 
-        [data-rosealfe-accountsmanager-biggergap] & {
+        [data-driftwoodfe-accountsmanager-biggergap] & {
             max-width: 500px !important;
             min-width: 350px;
         }
@@ -1119,7 +1119,7 @@
     }
 }
 
-[data-rosealfe-pendingrobuxnav] {
+[data-driftwoodfe-pendingrobuxnav] {
     #nav-robux-amount {
         display: flex;
         align-items: center;
@@ -1127,7 +1127,7 @@
     }
 }
 
-[data-rosealfe-disablefontresizing] {
+[data-driftwoodfe-disablefontresizing] {
     .builder-font div {
         font-size: 16px !important;
         font-weight: 400 !important;
@@ -1261,13 +1261,13 @@
     }
 }
 
-roseal-font {
+driftwood-font {
     font-family:
-        "RoSeal Regular", "Builder Sans", "Helvetica Neue", "Helvetica", "Arial", "Lucida Grande", "sans-serif" !important;
+        "Driftwood Regular", "Builder Sans", "Helvetica Neue", "Helvetica", "Arial", "Lucida Grande", "sans-serif" !important;
     display: contents;
 }
 
-[data-rosealfe-imageresolutionoverride] {
+[data-driftwoodfe-imageresolutionoverride] {
     .list-item.item-card .thumbnail-2d-container {
         width: 100%;
     }
@@ -1278,7 +1278,7 @@ roseal-font {
     }
 }
 
-.roseal-light-theme-only {
+.driftwood-light-theme-only {
     .dark-theme & {
         display: none;
     }
@@ -1288,7 +1288,7 @@ roseal-font {
     }
 }
 
-.roseal-dark-theme-only {
+.driftwood-dark-theme-only {
     .dark-theme & {
         display: block;
     }
@@ -1298,7 +1298,7 @@ roseal-font {
     }
 }
 
-#roseal-onboarding-modal {
+#driftwood-onboarding-modal {
     .onboarding-mockup {
         overflow: hidden;
         margin: 1em 0;
@@ -1351,7 +1351,7 @@ roseal-font {
         top: 38px;
     }
 
-    .roseal-icon {
+    .driftwood-icon {
         width: 16px;
         height: 16px;
         color: var(--RS_ICON-COLOR);
@@ -1397,7 +1397,7 @@ roseal-font {
 
                 .nav-privacy-popover-icon {
                     &,
-                    .roseal-icon {
+                    .driftwood-icon {
                         width: 32px;
                         height: 32px;
                     }
@@ -1407,7 +1407,7 @@ roseal-font {
     }
 }
 
-.roseal-events-nav {
+.driftwood-events-nav {
     width: 155px;
 
     .gap-large & {
@@ -1516,7 +1516,7 @@ roseal-font {
         right: 0;
 
         &,
-        .roseal-icon {
+        .driftwood-icon {
             width: 16px;
             height: 16px;
             color: var(--RS_ALERT-COLOR);
@@ -1524,7 +1524,7 @@ roseal-font {
     }
 }
 
-[data-rosealfe-premiumstatusnavbar] {
+[data-driftwoodfe-premiumstatusnavbar] {
     &:has(#subscription-status-info) {
         .rbx-upgrade-now {
             display: none;
@@ -1532,7 +1532,7 @@ roseal-font {
     }
 }
 
-.foundation-web-menu .roseal-menu-item {
+.foundation-web-menu .driftwood-menu-item {
     outline-offset: 0;
     overflow: hidden;
     display: flex;
@@ -1574,7 +1574,7 @@ roseal-font {
     > span,
     > button,
     > a {
-        @extend %roseal-btn;
+        @extend %driftwood-btn;
         text-overflow: ellipsis;
         overflow: hidden;
         white-space: nowrap;
@@ -1591,7 +1591,7 @@ roseal-font {
 }
 
 .MuiPopover-root {
-    .roseal-menu-item {
+    .driftwood-menu-item {
         margin-right: 16px;
 
         > span,
@@ -1655,7 +1655,7 @@ roseal-font {
     }
 }
 
-.roseal-custom-emoji {
+.driftwood-custom-emoji {
     min-width: 1em !important;
     max-width: 1em !important;
     height: 1em !important;
@@ -1668,7 +1668,7 @@ roseal-font {
 }
 
 .toggle-thumbnail-type-btn {
-    &.roseal-user-profile-btn {
+    &.driftwood-user-profile-btn {
         position: absolute;
         width: fit-content;
         right: 0;
@@ -1676,7 +1676,7 @@ roseal-font {
         text-align: right;
     }
 
-    &:not(.roseal-user-profile-btn) {
+    &:not(.driftwood-user-profile-btn) {
         top: 12px;
         right: 12px;
         user-select: none;
@@ -1701,7 +1701,7 @@ roseal-font {
     }
 }
 
-.download-avatar-file-btn.roseal-user-profile-btn {
+.download-avatar-file-btn.driftwood-user-profile-btn {
     position: absolute;
     width: fit-content;
     right: 0;
@@ -1760,7 +1760,7 @@ roseal-font {
     }
 }
 
-.roseal-offline-icon {
+.driftwood-offline-icon {
     display: inline-block;
     height: 20px;
     width: 20px;
@@ -1780,7 +1780,7 @@ roseal-font {
     }
 }
 
-[data-rosealfe-removewhitebackgroundfriendcarouselsdarktheme]
+[data-driftwoodfe-removewhitebackgroundfriendcarouselsdarktheme]
     .dark-theme
     .react-friends-carousel-container
     .avatar-card-image {
@@ -1791,7 +1791,7 @@ roseal-font {
     pointer-events: all !important;
 }
 
-.roseal-item-card-container {
+.driftwood-item-card-container {
     .value-cost-container {
         .icon-robux-16x16 {
             margin-bottom: 0;
@@ -1816,7 +1816,7 @@ roseal-font {
     }
 }
 
-.roseal-left-nav-item {
+.driftwood-left-nav-item {
     padding-right: var(--padding-xxsmall);
     padding-left: var(--padding-xsmall);
 
@@ -1867,7 +1867,7 @@ roseal-font {
         height: var(--size-1000);
         align-items: center;
 
-        .roseal-icon {
+        .driftwood-icon {
             width: var(--icon-size-large);
             height: var(--icon-size-large);
             flex-basis: auto;

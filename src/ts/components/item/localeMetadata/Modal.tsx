@@ -34,7 +34,7 @@ export function LocalizedMetadataModal({
 			onClose={() => setShow(false)}
 			size={thumbnails ? "xl" : "md"}
 		>
-			<div className="localized-metadata-modal roseal-scrollbar">
+			<div className="localized-metadata-modal driftwood-scrollbar">
 				<table className="table table-striped localized-metadata-table">
 					<thead>
 						<tr>

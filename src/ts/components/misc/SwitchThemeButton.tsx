@@ -24,9 +24,9 @@ export default function SwitchThemeButton() {
 				>
 					<span id="nav-theme-icon" className="rbx-menu-item">
 						{theme === "dark" ? (
-							<MdOutlineDarkMode className="roseal-icon" />
+							<MdOutlineDarkMode className="driftwood-icon" />
 						) : (
-							<MdOutlineLightMode className="roseal-icon" />
+							<MdOutlineLightMode className="driftwood-icon" />
 						)}
 					</span>
 				</button>

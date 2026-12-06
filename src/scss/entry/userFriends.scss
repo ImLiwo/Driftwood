@@ -12,7 +12,7 @@
     pointer-events: all !important;
 }
 
-#roseal-friends-web-app {
+#driftwood-friends-web-app {
     .ignore-button {
         position: inherit;
     }
@@ -94,7 +94,7 @@
 
         .filter-icon-container {
             &,
-            .roseal-icon {
+            .driftwood-icon {
                 width: 30px;
                 height: 30px;
                 color: var(--RS_ICON-COLOR);
@@ -106,7 +106,7 @@
     .sort-order-btn {
         width: 40px;
         height: 40px;
-        .roseal-icon {
+        .driftwood-icon {
             color: var(--RS_ICON-COLOR);
             width: 30px;
             height: 30px;
@@ -170,7 +170,7 @@
                             line-height: 100%;
 
                             &,
-                            .roseal-icon {
+                            .driftwood-icon {
                                 width: 1em;
                                 height: 1em;
                             }
@@ -223,7 +223,7 @@
                         }
                     }
 
-                    .roseal-icon.hover-icon {
+                    .driftwood-icon.hover-icon {
                         display: none;
                         color: var(--type-color);
 
@@ -233,11 +233,11 @@
                     }
 
                     &.active {
-                        .roseal-icon.hover-icon {
+                        .driftwood-icon.hover-icon {
                             display: block;
                         }
 
-                        .roseal-icon.regular-icon {
+                        .driftwood-icon.regular-icon {
                             display: none;
                         }
                     }
@@ -294,16 +294,16 @@
                 }
             }
 
-            .roseal-icon.hover-icon {
+            .driftwood-icon.hover-icon {
                 display: none;
             }
 
             &:hover {
-                .roseal-icon.hover-icon {
+                .driftwood-icon.hover-icon {
                     display: block;
                 }
 
-                .roseal-icon.regular-icon {
+                .driftwood-icon.regular-icon {
                     display: none;
                 }
             }
@@ -312,17 +312,17 @@
                 font-size: 24px;
                 line-height: 100%;
 
-                .roseal-custom-emoji {
+                .driftwood-custom-emoji {
                     margin: 0 !important;
                 }
 
                 &,
-                .roseal-icon {
+                .driftwood-icon {
                     width: 1em;
                     height: 1em;
                 }
 
-                .roseal-icon {
+                .driftwood-icon {
                     color: var(--avatar-card-color);
 
                     .dark-theme & {
@@ -353,10 +353,10 @@
         }
     }
 
-    .roseal-color-group {
+    .driftwood-color-group {
         display: block;
 
-        .roseal-color-input {
+        .driftwood-color-input {
             width: 100%;
             border-radius: 8px !important;
 
@@ -419,7 +419,7 @@
                     flex-wrap: wrap;
 
                     .multi-item-option {
-                        .roseal-btn.option-selected {
+                        .driftwood-btn.option-selected {
                             border-radius: 8px;
                             background: var(--RS_SUCCESS-COLOR);
                         }

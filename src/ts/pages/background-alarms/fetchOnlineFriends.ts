@@ -29,8 +29,8 @@ import {
 	storage,
 } from "src/ts/helpers/storage";
 import {
-	getRoSealNotificationIcon,
-	showRoSealNotification,
+	getDriftwoodNotificationIcon,
+	showDriftwoodNotification,
 } from "src/ts/utils/background/notifications";
 import type { BackgroundAlarmListener } from "src/types/dataTypes";
 
@@ -120,14 +120,14 @@ export async function handleFriendsPresenceNotifications(
 			profileProcessor.request({
 				userId: item.userId,
 			}),
-			getRoSealNotificationIcon({
+			getDriftwoodNotificationIcon({
 				type: "AvatarHeadShot",
 				targetId: item.userId,
 				size: "420x420",
 			}),
 		]);
 
-		await showRoSealNotification(
+		await showDriftwoodNotification(
 			`${FRIENDS_PRESENCE_NOTIFICATIONS_NOTIFICATION_PREFIX}${item.userId}`,
 			{
 				type: "basic",

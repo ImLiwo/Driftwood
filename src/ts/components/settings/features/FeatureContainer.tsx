@@ -114,7 +114,7 @@ export default function FeatureContainer({
 		<div
 			className={classNames("feature-container", {
 				"is-subfeature": feature._isSubOf,
-				"roseal-disabled": featureDisabled,
+				"driftwood-disabled": featureDisabled,
 				"section-content notifications-section": asSection,
 			})}
 		>

@@ -83,7 +83,7 @@ export default function SimpleModal({
 			{...otherProps}
 			show={show}
 			onHide={onClose ?? onNeutral}
-			className={classNames("roseal-modal-container", className)}
+			className={classNames("driftwood-modal-container", className)}
 			dialogClassName={classNames("modal-window", dialogClassName)}
 			keyboard={closeable}
 			backdrop={closeable ? true : "static"}

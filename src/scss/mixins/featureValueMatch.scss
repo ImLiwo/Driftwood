@@ -7,8 +7,8 @@
 
     $selector-1: if(
         $attribute-selector != "",
-        "[data-rosealfe-#{$feature-id-formatted + $attribute-selector}]",
-        "[data-rosealfe-#{$feature-id-formatted}]"
+        "[data-driftwoodfe-#{$feature-id-formatted + $attribute-selector}]",
+        "[data-driftwoodfe-#{$feature-id-formatted}]"
     );
     $selector-2: if($append-selector != "", $selector-1 + $append-selector, $selector-1);
 

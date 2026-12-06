@@ -60,7 +60,7 @@ export default function SaleTimer({ itemType, itemId, refresh }: SaleTimeProps) 
 		<>
 			{deadline && !countdownFinished && (
 				<div
-					id="roseal-sale-timer"
+					id="driftwood-sale-timer"
 					className="text-error"
 					title={getAbsoluteTime(deadline)}
 				>

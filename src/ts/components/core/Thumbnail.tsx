@@ -79,7 +79,7 @@ export default function Thumbnail({
 
 	const containerClass = classNames(
 		"thumbnail-2d-container",
-		"roseal-thumbnail-2d-container",
+		"driftwood-thumbnail-2d-container",
 		containerClassName,
 		placeHolderData?.className,
 		thumbnail && thumbnail.state !== "Completed"

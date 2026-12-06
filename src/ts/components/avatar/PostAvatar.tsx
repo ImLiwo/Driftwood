@@ -1,4 +1,4 @@
-import { RESTError } from "@roseal/http-client";
+import { RESTError } from "@driftwood/http-client";
 import classNames from "classnames";
 import { useCallback, useEffect, useState } from "preact/hooks";
 import { addMessageListener } from "src/ts/helpers/communication/dom";

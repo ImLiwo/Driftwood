@@ -37,13 +37,13 @@ export default function FilteredTextPreview({
 	);
 
 	return (
-		<div className="roseal-filtered-preview">
+		<div className="driftwood-filtered-preview">
 			<span className="text-emphasis">
 				{getMessage(`moderatedTextPreview.level.${moderationLevel}`)}
 			</span>
 			{moderationLevel < 3 && (
 				<>
-					<p className="text-preview roseal-scrollbar input-field">{diffs}</p>
+					<p className="text-preview driftwood-scrollbar input-field">{diffs}</p>
 					<span className="small text">{getMessage("moderatedTextPreview.footer")}</span>
 				</>
 			)}

@@ -693,8 +693,8 @@ const featureKeys = [
 		},
 	},
 	{
-		id: "RoSealSettingDropdown",
-		newId: "rosealSettingsInDropdown",
+		id: "DriftwoodSettingDropdown",
+		newId: "driftwoodSettingsInDropdown",
 		component: {
 			type: "Toggle",
 			defaultValue: true,
@@ -828,6 +828,11 @@ const deleteStorageKeys = [
 	// "Delay_HomeHeaderBirthdayMessage",
 ];
 
+const LEGACY_ROSEAL_FEATURE_IDS: Record<string, string> = {
+	syncRoSealSettings: "syncDriftwoodSettings",
+	rosealSettingsInDropdown: "driftwoodSettingsInDropdown",
+};
+
 export function migrateStorage(
 	// biome-ignore lint/suspicious/noExplicitAny: Fine
 	mergeValue: Record<string, any>,
@@ -835,6 +840,18 @@ export function migrateStorage(
 	currentValue: Record<string, any>,
 ) {
 	const deleteKeys: string[] = [];
+
+	// Settings exported from RoSeal (the project Driftwood is forked from) use a few feature IDs
+	// that were renamed in the fork
+	const importedFeatures = mergeValue[FEATURE_STORAGE_KEY];
+	if (importedFeatures && typeof importedFeatures === "object") {
+		for (const [oldId, newId] of Object.entries(LEGACY_ROSEAL_FEATURE_IDS)) {
+			if (oldId in importedFeatures) {
+				importedFeatures[newId] ??= importedFeatures[oldId];
+				delete importedFeatures[oldId];
+			}
+		}
+	}
 
 	const timeType = mergeValue.feature_CreatedUpdatedItemsTimeType;
 	const tooltipTimeType = mergeValue.feature_TooltipTimeType;

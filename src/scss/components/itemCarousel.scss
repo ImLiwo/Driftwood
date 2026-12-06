@@ -1,7 +1,7 @@
-.roseal-item-carousel {
+.driftwood-item-carousel {
     position: relative;
 
-    .roseal-scroller {
+    .driftwood-scroller {
         display: none;
         position: absolute;
         z-index: 2;
@@ -16,7 +16,7 @@
             opacity: 1;
         }
 
-        .roseal-icon {
+        .driftwood-icon {
             height: 28px;
             width: 28px;
             color: var(--RS_PRIMARY-INVERT-TEXT-COLOR);
@@ -31,7 +31,7 @@
         }
     }
     &:hover {
-        .roseal-scroller {
+        .driftwood-scroller {
             display: flex;
         }
     }

@@ -107,9 +107,9 @@ export default function AvatarItemOwnersList({
 										}}
 									>
 										{sortOrder === "Desc" ? (
-											<MdOutlineArrowDownward className="roseal-icon" />
+											<MdOutlineArrowDownward className="driftwood-icon" />
 										) : (
-											<MdOutlineArrowUpward className="roseal-icon" />
+											<MdOutlineArrowUpward className="driftwood-icon" />
 										)}
 									</button>
 								}

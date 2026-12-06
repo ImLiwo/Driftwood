@@ -23,14 +23,14 @@ function getInitialTabs(
 	isAccountTrackingPreventionEnabled: Signal<boolean | undefined>,
 ): AnyTab[] {
 	const search = new URLSearchParams(location.search);
-	const keyword = signal(search.get("rosealSearch") || "");
+	const keyword = signal(search.get("driftwoodSearch") || "");
 
 	keyword.subscribe(() => {
 		const url = new URL(location.href);
 		if (keyword.value) {
-			url.searchParams.set("rosealSearch", keyword.value);
+			url.searchParams.set("driftwoodSearch", keyword.value);
 		} else {
-			url.searchParams.delete("rosealSearch");
+			url.searchParams.delete("driftwoodSearch");
 		}
 
 		history.replaceState(null, "", url.toString());
@@ -113,16 +113,16 @@ function getInitialTabs(
 	return tabs;
 }
 
-export type RoSealSettingsProps = {
+export type DriftwoodSettingsProps = {
 	initialActiveTabId?: string;
 	returnToRoblox: () => void;
 	children?: ComponentChildren;
 };
 
-export default function RoSealSettings({
+export default function DriftwoodSettings({
 	initialActiveTabId,
 	returnToRoblox,
-}: RoSealSettingsProps) {
+}: DriftwoodSettingsProps) {
 	const [, , isBlockingItemsEnabled] = useFeatureValue("blockedItems", false);
 	const [, , isRobloxExperimentsEnabled] = useFeatureValue("overrideRobloxExperiments", false);
 	const [, , isAccountTrackingPreventionEnabled] = useFeatureValue(
@@ -148,19 +148,19 @@ export default function RoSealSettings({
 
 			const params = new URLSearchParams(location.search);
 
-			params.set("roseal", tabId);
+			params.set("driftwood", tabId);
 			history.replaceState(undefined, "", `?${params.toString()}`);
 		},
 	});
 
 	return (
-		<div className="row page-content" id="roseal-settings-container">
-			<div className="roseal-settings">
+		<div className="row page-content" id="driftwood-settings-container">
+			<div className="driftwood-settings">
 				<Button type="secondary" size="md" onClick={returnToRoblox}>
 					{getMessage("settings.return")}
 				</Button>
 				<h1>
-					{getMessage("rosealSettings", {
+					{getMessage("driftwoodSettings", {
 						sealEmoji: SEAL_EMOJI_COMPONENT,
 					})}
 				</h1>

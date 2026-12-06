@@ -1,11 +1,11 @@
-.roseal-modal-backdrop {
+.driftwood-modal-backdrop {
     &.show {
         opacity: 0.7 !important;
         filter: alpha(opacity=70) !important;
     }
 }
 
-.roseal-modal-container {
+.driftwood-modal-container {
     overflow-y: auto;
     .modal-dialog {
         transition: none !important;
@@ -36,7 +36,7 @@
         border-radius: 12px !important;
     }
 
-    .roseal-modal {
+    .driftwood-modal {
         .modal-header {
             /* rotector fixes */
             display: unset !important;

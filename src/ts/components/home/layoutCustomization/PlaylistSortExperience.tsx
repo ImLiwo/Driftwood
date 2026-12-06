@@ -24,7 +24,7 @@ export default function PlaylistSortExperience({
 				className="btn-generic-more-sm delete-playlist-item-btn"
 				onClick={removeFromPlaylist}
 			>
-				<MdOutlineDelete className="roseal-icon" />
+				<MdOutlineDelete className="driftwood-icon" />
 			</button>
 			<div className="sort-item-text text-overflow">
 				<span className="sort-text text-overflow">{text}</span>

@@ -22,7 +22,7 @@ await updateLog(
 	Promise.all(
 		SUPPORTED_TARGETS.map(async (target) => {
 			const parentFolder = "builds-dist/";
-			const folder = `RoSeal-${target}-${manifest.version}`;
+			const folder = `Driftwood-${target}-${manifest.version}`;
 			const outDir = `${parentFolder}${folder}`;
 
 			await build({
@@ -51,9 +51,9 @@ await updateLog(
 
 			if (import.meta.env.UPLOAD_TO_AMO === "true" && target === "firefox") {
 				try {
-					await $`cd ${outDir}; web-ext sign --channel listed --upload-source-code ../RoSeal-${manifest.version}-src.zip --artifacts-dir artifacts -approval-timeout 0`;
+					await $`cd ${outDir}; web-ext sign --channel listed --upload-source-code ../Driftwood-${manifest.version}-src.zip --artifacts-dir artifacts -approval-timeout 0`;
 					await move(
-						`${outDir}/artifacts/RoSeal-${manifest.store_version}.xpi`,
+						`${outDir}/artifacts/Driftwood-${manifest.store_version}.xpi`,
 						`builds-dist/${folder}.xpi`,
 					);
 				} catch {}

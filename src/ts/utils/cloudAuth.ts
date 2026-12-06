@@ -1,4 +1,4 @@
-import type { HTTPRequestCredentials } from "@roseal/http-client";
+import type { HTTPRequestCredentials } from "@driftwood/http-client";
 import { tryAPIKeyRequest } from "./apiKey";
 import { tryOAuthRequest } from "./oauth";
 
@@ -7,7 +7,9 @@ export function tryOpenCloudAuthRequest<T>(
 	isUserOver13: boolean,
 	fn: (data: HTTPRequestCredentials) => Promise<T>,
 ): Promise<T> {
-	if (isUserOver13) {
+	// OAuth needs a Roblox OAuth app (ROBLOX_OAUTH_CLIENT_ID at build time); without one,
+	// fall back to a user-owned Open Cloud API key, which works at any age
+	if (isUserOver13 && import.meta.env.ROBLOX_OAUTH_CLIENT_ID) {
 		return tryOAuthRequest(userId, (code) =>
 			fn({
 				type: "bearerToken",

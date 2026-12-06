@@ -91,7 +91,7 @@ export default {
 					return createElement(
 						"span",
 						{
-							className: "roseal-devex-transaction-amount",
+							className: "driftwood-devex-transaction-amount",
 							"data-devex-amount": propsType.transaction.currency.amount,
 							"data-created-date": propsType.transaction.created,
 						},

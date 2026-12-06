@@ -1,4 +1,4 @@
-import type { HTTPRequestCredentials } from "@roseal/http-client";
+import type { HTTPRequestCredentials } from "@driftwood/http-client";
 import type { PlatformType } from "scripts/build/constants";
 import { getRobloxUrl } from "src/ts/utils/baseUrls";
 import { getOrSetCache, getOrSetCaches } from "../../cache";

@@ -27,8 +27,8 @@ export default function BaseModal({
 			animation
 			show={show}
 			onHide={onHide}
-			dialogClassName={classNames("roseal-modal modal-modern", dialogClassName)}
-			backdropClassName={classNames("roseal-modal-backdrop", backdropClassName)}
+			dialogClassName={classNames("driftwood-modal modal-modern", dialogClassName)}
+			backdropClassName={classNames("driftwood-modal-backdrop", backdropClassName)}
 		>
 			{children}
 		</Modal>

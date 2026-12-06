@@ -54,7 +54,7 @@ export default function AvatarItemOwnedPopover({
 			button={button ?? <Icon name="down" size="16x16" className="menu-open-btn" />}
 			trigger="click"
 			placement="bottom"
-			className="avatar-item-owned-popover roseal-scrollbar"
+			className="avatar-item-owned-popover driftwood-scrollbar"
 		>
 			{instances ? (
 				<ul className="instance-list">

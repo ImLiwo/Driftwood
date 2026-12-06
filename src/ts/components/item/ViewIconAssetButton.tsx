@@ -176,14 +176,14 @@ export default function ViewIconAssetButton({
 	return (
 		<>
 			{!!iconAssetId && (
-				<li id="view-icon-asset-li" className="roseal-menu-item">
+				<li id="view-icon-asset-li" className="driftwood-menu-item">
 					<a id="view-icon-asset-btn" href={getCreatorStoreAssetLink(iconAssetId)}>
 						{getMessage("item.contextMenu.viewIconAsset")}
 					</a>
 				</li>
 			)}
 			{!!communityCoverPhotoId && (
-				<li id="view-cover-photo-asset-li" className="roseal-menu-item">
+				<li id="view-cover-photo-asset-li" className="driftwood-menu-item">
 					<a
 						id="view-icon-asset-btn"
 						href={getCreatorStoreAssetLink(communityCoverPhotoId)}
@@ -195,7 +195,7 @@ export default function ViewIconAssetButton({
 			{!!icons?.length &&
 				!!nameDescriptions?.length &&
 				(itemType !== "Universe" || !!thumbnails?.length) && (
-					<li id="view-metadata-li" className="roseal-menu-item">
+					<li id="view-metadata-li" className="driftwood-menu-item">
 						<button
 							type="button"
 							id="view-metadata-btn"

@@ -18,7 +18,7 @@
     position: relative;
     z-index: 999;
 
-    [data-rosealfe-customizehomesortslayout-hidebutton] & {
+    [data-driftwoodfe-customizehomesortslayout-hidebutton] & {
         display: none;
     }
 
@@ -109,7 +109,7 @@
             .expand-playlist-btn,
             .delete-playlist-item-btn {
                 &,
-                .roseal-icon {
+                .driftwood-icon {
                     width: 24px;
                     height: 24px;
                     color: var(--RS_ICON-COLOR);
@@ -159,7 +159,7 @@
     }
 }
 
-[data-rosealfe-homefriendsrows] {
+[data-driftwoodfe-homefriendsrows] {
     .react-friends-carousel-container {
         height: fit-content !important;
         min-height: 187px !important;
@@ -184,13 +184,13 @@
     }
 }
 
-[data-rosealfe-hideaddfriendsbutton] {
+[data-driftwoodfe-hideaddfriendsbutton] {
     .friends-carousel-list-container > .friends-carousel-tile:has(#friend-tile-button) {
         display: none;
     }
 }
 
-[data-rosealfe-cssfixes] {
+[data-driftwoodfe-cssfixes] {
     .friends-carousel-tile .friend-tile-game-card {
         width: 100px;
         height: 100px;
@@ -205,7 +205,7 @@
     }
 }
 
-.roseal-friend-tile-dropdown {
+.driftwood-friend-tile-dropdown {
     width: 240px;
     max-width: 240px;
 
@@ -223,7 +223,7 @@
     }
 }
 
-.roseal-friends-carousel-container {
+.driftwood-friends-carousel-container {
     .friend-request-badge {
         background-color: var(--RS_ALERT-COLOR);
         color: var(--RS_ALERT-TEXT-COLOR);
@@ -262,17 +262,17 @@
             font-size: 24px;
             line-height: 100%;
 
-            .roseal-custom-emoji {
+            .driftwood-custom-emoji {
                 margin: 0 !important;
             }
 
             &,
-            .roseal-icon {
+            .driftwood-icon {
                 width: 1em;
                 height: 1em;
             }
 
-            .roseal-icon {
+            .driftwood-icon {
                 color: var(--connection-type-color);
 
                 .dark-theme & {
@@ -310,7 +310,7 @@
         align-items: center;
         justify-content: center;
 
-        .roseal-icon {
+        .driftwood-icon {
             width: 70px;
             height: 70px;
             color: var(--RS_TEXT-SECONDARY-COLOR);

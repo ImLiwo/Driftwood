@@ -1,17 +1,17 @@
 import { LAUNCH_DATA_STORAGE_KEY } from "src/ts/constants/misc";
 import {
-	getRoSealLaunchData,
-	type RoSealLaunchData,
-} from "src/ts/helpers/requests/services/roseal";
+	getDriftwoodLaunchData,
+	type DriftwoodLaunchData,
+} from "src/ts/helpers/requests/services/driftwood";
 import { storage } from "src/ts/helpers/storage";
 import { error } from "src/ts/utils/console";
 import type { BackgroundMessageListener } from "src/types/dataTypes";
 
-let launchData: RoSealLaunchData | undefined;
+let launchData: DriftwoodLaunchData | undefined;
 
 export const launchDataCall =
 	import.meta.env.ENV === "background"
-		? new Promise<RoSealLaunchData>((resolve) => {
+		? new Promise<DriftwoodLaunchData>((resolve) => {
 				Promise.all([
 					storage.get(LAUNCH_DATA_STORAGE_KEY).then((data) => {
 						if (data[LAUNCH_DATA_STORAGE_KEY] && !launchData) {
@@ -21,7 +21,7 @@ export const launchDataCall =
 							return resolve(data[LAUNCH_DATA_STORAGE_KEY]);
 						}
 					}),
-					getRoSealLaunchData()
+					getDriftwoodLaunchData()
 						.then((data) => {
 							if (data) {
 								storage.set({ [LAUNCH_DATA_STORAGE_KEY]: data });

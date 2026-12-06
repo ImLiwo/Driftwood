@@ -789,7 +789,7 @@ export default function UserInventorySortOptions({
 	if (!categoryData?.canView) return null;
 
 	return (
-		<div className="roseal-sort-options">
+		<div className="driftwood-sort-options">
 			{categoryData.hasSortDirection && (
 				<Dropdown
 					selectionItems={sortDirectionOptions}

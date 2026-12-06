@@ -48,7 +48,7 @@ export default function AccountShenanigansContainer() {
 					placeId: TEST_PLACE_ID,
 					channelName: TEST_RCC_CHANNEL_NAME,
 					gameJoinAttemptId: crypto.randomUUID(),
-					joinOrigin: "RoSealFetchInfo",
+					joinOrigin: "DriftwoodFetchInfo",
 				},
 				1,
 			),

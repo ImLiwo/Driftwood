@@ -154,7 +154,7 @@ export default {
 							props !== null &&
 							"carouselName" in props &&
 							props.carouselName === "WebHomeFriendsCarousel" &&
-							!("rosealCheck" in props),
+							!("driftwoodCheck" in props),
 						() => null,
 					),
 				);
@@ -183,7 +183,7 @@ export default {
 								return res;
 							},
 							{
-								rosealCheck: true,
+								driftwoodCheck: true,
 								friendsList: [],
 								carouselName: "WebHomeFriendsCarousel",
 							},
@@ -301,7 +301,7 @@ export default {
 									return;
 								}
 
-								action.classList.add("roseal-disabled");
+								action.classList.add("driftwood-disabled");
 								invokeMessage("determineCanJoinUser", {
 									userIdToFollow,
 								})
@@ -311,12 +311,12 @@ export default {
 										}
 
 										if (data.disabled) {
-											action.classList.add("roseal-grayscale");
+											action.classList.add("driftwood-grayscale");
 										} else {
-											action.classList.remove("roseal-disabled");
+											action.classList.remove("driftwood-disabled");
 										}
 									})
-									.catch(() => action.classList.remove("roseal-disabled"));
+									.catch(() => action.classList.remove("driftwood-disabled"));
 								return;
 							}
 						}

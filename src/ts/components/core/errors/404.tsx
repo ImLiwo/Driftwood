@@ -20,7 +20,7 @@ export default function Page404() {
 				rel="stylesheet"
 				href={`https://${getRobloxCDNUrl("static", "/CSS/Pages/RobloxError/RobloxError.css")}`}
 			/>
-			<div className="request-error-page-content roseal-error-page">
+			<div className="request-error-page-content driftwood-error-page">
 				<div className="default-error-page section-content">
 					<img
 						src={url}

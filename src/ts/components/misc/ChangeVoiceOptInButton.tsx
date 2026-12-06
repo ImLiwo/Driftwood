@@ -48,7 +48,7 @@ export default function ChangeVoiceOptInButton() {
 			as="li"
 			containerId="voice-opt-in-switcher"
 			containerClassName={classNames("navbar-icon-item", {
-				"roseal-disabled": disabled || loading,
+				"driftwood-disabled": disabled || loading,
 				"is-banned": settings?.isBanned,
 			})}
 			includeContainerClassName={false}
@@ -57,9 +57,9 @@ export default function ChangeVoiceOptInButton() {
 				<button type="button" className="btn-generic-navigation" onClick={onToggle}>
 					<span id="nav-voice-opt-in-icon" className="rbx-menu-item">
 						{isUserOptIn ? (
-							<MdOutlineMic className="roseal-icon" />
+							<MdOutlineMic className="driftwood-icon" />
 						) : (
-							<MdOutlineMicOff className="roseal-icon" />
+							<MdOutlineMicOff className="driftwood-icon" />
 						)}
 					</span>
 				</button>

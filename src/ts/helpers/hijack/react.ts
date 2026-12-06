@@ -335,7 +335,7 @@ export function setupHijackCreateElement(react: typeof window.React, prop: "crea
 	// @ts-expect-error: Frankly, I do not care.
 	const createElement: typeof react.createElement = (type, props, ...args) => {
 		if (props) {
-			props.fromRoSeal = true;
+			props.fromDriftwood = true;
 		}
 
 		return _createElement(type, props!, ...args);
@@ -344,7 +344,7 @@ export function setupHijackCreateElement(react: typeof window.React, prop: "crea
 	const _createElement = hijackFunction(
 		react,
 		(target, thisArg, args) => {
-			if (args[1] && "fromRoSeal" in args[1]) {
+			if (args[1] && "fromDriftwood" in args[1]) {
 				return target.apply(thisArg, args);
 			}
 
@@ -388,7 +388,7 @@ export function hijackCreateElement<T extends HTMLElement>(
 if (import.meta.env.ENV === "inject" && !currentUrl.value.siteType?.isNextJS) {
 	if (window.React) {
 		error(
-			"React shouldn't exist yet. RoSeal requires the content script to be run first. This will cause issues.",
+			"React shouldn't exist yet. Driftwood requires the content script to be run first. This will cause issues.",
 		);
 	} else {
 		onSet(window, "React").then((react) => {

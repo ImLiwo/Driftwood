@@ -57,7 +57,7 @@ export default function UserRAPHeader({
 					count: fullCount,
 				})}
 				value={countDisplay}
-				className="roseal-rap-value"
+				className="driftwood-rap-value"
 				onClick={
 					alllCollectibles?.length ? () => setShowCollectiblesModal(true) : undefined
 				}
@@ -71,10 +71,10 @@ export default function UserRAPHeader({
 					countNum: alllCollectibles?.length ?? 0,
 					sealEmoji: SEAL_EMOJI_COMPONENT,
 				})}
-				className="roseal-user-collectibles-list-modal"
+				className="driftwood-user-collectibles-list-modal"
 				onClose={() => setShowCollectiblesModal(false)}
 			>
-				<ul className="hlist item-cards roseal-scrollbar">
+				<ul className="hlist item-cards driftwood-scrollbar">
 					{alllCollectibles?.map((item) => (
 						<UserRAPItem key={item.collectibleItemInstanceId} item={item} />
 					))}

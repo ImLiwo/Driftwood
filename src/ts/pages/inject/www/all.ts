@@ -170,7 +170,7 @@ export default {
 								for (let i = 0; i < classList.length; i++) {
 									const item = classList[i];
 									if (item === "icon-") {
-										classList[i] = "roseal-offline-icon";
+										classList[i] = "driftwood-offline-icon";
 										res.props.className = classList.join(" ");
 
 										if (res.props.title) delete res.props.title;

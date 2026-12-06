@@ -51,10 +51,10 @@ export default function InExperienceOnlyUniversesField({
 				className={classNames("item-first-line", {
 					"has-experiences": experiences,
 				})}
-				id="roseal-sale-universes-text"
+				id="driftwood-sale-universes-text"
 			>
 				{experiences ? (
-					<button type="button" className="roseal-btn" onClick={() => setIsOpen(!isOpen)}>
+					<button type="button" className="driftwood-btn" onClick={() => setIsOpen(!isOpen)}>
 						{getMessage("avatarItem.experienceOnlySales", {
 							arrowIcon: <Icon name={isOpen ? "up" : "down"} size="16x16" />,
 						})}
@@ -65,8 +65,8 @@ export default function InExperienceOnlyUniversesField({
 			</div>
 			{isOpen && experiences && (
 				<ul
-					id="roseal-sale-universes"
-					className="game-carousel game-cards roseal-game-cards"
+					id="driftwood-sale-universes"
+					className="game-carousel game-cards driftwood-game-cards"
 				>
 					{experiences.map((experience) => (
 						<SlimExperienceCard

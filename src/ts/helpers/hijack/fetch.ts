@@ -1,4 +1,4 @@
-import { ROSEAL_TRACKING_HEADER_NAME } from "scripts/build/constants.ts";
+import { DRIFTWOOD_TRACKING_HEADER_NAME } from "scripts/build/constants.ts";
 import { hijackFunction } from "./utils.ts";
 import { setupHijackXhr } from "./xhr.ts";
 
@@ -17,7 +17,7 @@ function setupHijackFetch() {
 		globalThis,
 		async (target, thisArg, argArray) => {
 			let request: Request | false = new Request(...argArray);
-			if (request.url.includes(ROSEAL_TRACKING_HEADER_NAME))
+			if (request.url.includes(DRIFTWOOD_TRACKING_HEADER_NAME))
 				return target.apply(thisArg, [request]);
 
 			for (const fn of _hijackRequests) {

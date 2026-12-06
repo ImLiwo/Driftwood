@@ -552,7 +552,7 @@ export default function FriendRequestsTab({
 			{hasAnyItems && (
 				<AvatarCardList
 					className={classNames({
-						"roseal-disabled": shouldBeDisabled,
+						"driftwood-disabled": shouldBeDisabled,
 					})}
 				>
 					{items.map((item) => (

@@ -4,16 +4,16 @@
     display: flex;
     align-items: center;
 
-    [data-rosealfe-experienceplaytime-hideifotherextensions]:has(
+    [data-driftwoodfe-experienceplaytime-hideifotherextensions]:has(
             .game-title-container > div:not([class]) #playTimeText:not([title=""])
         )
         &,
-    [data-rosealfe-experienceplaytime-hideifotherextensions]:has(.game-creator[style] .info-icon-playtime) & {
+    [data-driftwoodfe-experienceplaytime-hideifotherextensions]:has(.game-creator[style] .info-icon-playtime) & {
         display: none;
     }
 }
 
-[data-rosealfe-cssfixes] {
+[data-driftwoodfe-cssfixes] {
     .game-follow-button-container .tooltip-inner {
         white-space: break-spaces;
     }
@@ -31,13 +31,13 @@
     }
 }
 
-[data-rosealfe-movereportabuse] {
+[data-driftwoodfe-movereportabuse] {
     .game-description-footer .text-report {
         display: none;
     }
 }
 
-[data-rosealfe-hideprivateserversinabout] {
+[data-driftwoodfe-hideprivateserversinabout] {
     #about #rbx-private-servers {
         display: none;
     }
@@ -164,21 +164,21 @@
     }
 }
 
-.roseal-events-container {
+.driftwood-events-container {
     .wide-game-tile-metadata {
         .rsvps-count {
             font-weight: bold;
             margin-top: 4px;
         }
     }
-    #roseal-current-events-container .container-header {
+    #driftwood-current-events-container .container-header {
         display: none;
     }
 }
 
-[data-rosealfe-improvedexperiencebadges],
-[data-rosealfe-moveexperienceevents],
-[data-rosealfe-viewexperienceplaces] {
+[data-driftwoodfe-improvedexperiencebadges],
+[data-driftwoodfe-moveexperienceevents],
+[data-driftwoodfe-viewexperienceplaces] {
     $MAX-ITEMS-PER-ROW: 6;
     $TAB-FLEX-BASIS: calc(100% / $MAX-ITEMS-PER-ROW);
     $CHILD-NUMBER: calc($MAX-ITEMS-PER-ROW + 1);
@@ -307,7 +307,7 @@
     }
 }
 
-.roseal-store-cards {
+.driftwood-store-cards {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -392,7 +392,7 @@ legacy code left here for the "Count All Badges in Progress" button, not sure ho
             .tooltip-container {
                 height: 1em;
             }
-            .roseal-icon {
+            .driftwood-icon {
                 width: 1em;
                 height: 1em;
             }
@@ -434,7 +434,7 @@ end of legacy code
     gap: 3px;
 
     .playable-device-item {
-        .roseal-icon,
+        .driftwood-icon,
         & {
             width: 27.99px;
             height: 27.99px;
@@ -453,7 +453,7 @@ end of legacy code
         display: flex;
         align-items: center;
         gap: 6px;
-        .roseal-icon {
+        .driftwood-icon {
             width: 32px;
             height: 32px;
 
@@ -501,13 +501,13 @@ end of legacy code
 
     .notice-icon-container {
         &,
-        .roseal-icon {
+        .driftwood-icon {
             width: 50px;
             height: 50px;
         }
     }
 
-    .roseal-icon {
+    .driftwood-icon {
         color: var(--RS_ICON-COLOR);
     }
 }
@@ -567,7 +567,7 @@ end of legacy code
         flex-wrap: wrap;
     }
 
-    .roseal-game-card-container {
+    .driftwood-game-card-container {
         width: 120px !important;
         margin: 0;
 
@@ -599,7 +599,7 @@ end of legacy code
 }
 
 #store {
-    #roseal-developer-products {
+    #driftwood-developer-products {
         display: none;
 
         .store-item-filters {
@@ -625,19 +625,19 @@ end of legacy code
 }
 
 #store.show-developerproducts {
-    #roseal-game-passes,
+    #driftwood-game-passes,
     #rbx-subscriptions-container,
     #rbx-game-passes,
     #rbx-developer-products {
         display: none;
     }
 
-    #roseal-developer-products {
+    #driftwood-developer-products {
         display: block;
     }
 }
 
-#roseal-running-game-instances-container,
+#driftwood-running-game-instances-container,
 #rbx-private-server-links-list {
     .server-list-container-header {
         .collapse-servers-btn {
@@ -723,7 +723,7 @@ end of legacy code
         margin-bottom: 10px;
     }
 
-    .roseal-file-upload-container {
+    .driftwood-file-upload-container {
         float: none;
         justify-content: center;
         display: flex;
@@ -797,10 +797,10 @@ end of legacy code
     }
 }
 
-.roseal-badges-container {
+.driftwood-badges-container {
     padding-top: 12px;
 
-    .roseal-badges {
+    .driftwood-badges {
         .store-item-filters {
             margin-bottom: 15px;
         }
@@ -1089,14 +1089,14 @@ end of legacy code
     }
 }
 
-[data-rosealfe-imageresolutionoverride] {
+[data-driftwoodfe-imageresolutionoverride] {
     .game-badges-list .badge-row .badge-image .badge-image-container > img {
         width: 100%;
         max-width: 150px;
     }
 }
 
-[data-rosealfe-experienceverticalstats] {
+[data-driftwoodfe-experienceverticalstats] {
     @media (min-width: 768px) {
         .game-stat-container {
             display: block !important;
@@ -1127,7 +1127,7 @@ end of legacy code
     top: -25px;
 }
 
-[data-rosealfe-experiencerecentvotes] {
+[data-driftwoodfe-experiencerecentvotes] {
     .voting-details {
         .upvote,
         .downvote {
@@ -1147,7 +1147,7 @@ end of legacy code
     position: relative;
     gap: 0.1em;
     align-items: center;
-    .roseal-icon,
+    .driftwood-icon,
     > span {
         width: 16px;
         height: 16px;
@@ -1162,7 +1162,7 @@ end of legacy code
     }
 }
 
-.roseal-purchase-private-server-modal {
+.driftwood-purchase-private-server-modal {
     .private-server-unsubscribe-automatically-input {
         display: flex;
     }
@@ -1217,7 +1217,7 @@ end of legacy code
     }
 }
 
-#roseal-running-game-instances-container {
+#driftwood-running-game-instances-container {
     .server-list-options {
         .region-selector-btn {
             display: flex;
@@ -1228,7 +1228,7 @@ end of legacy code
 
             .region-icon-container {
                 &,
-                .roseal-icon {
+                .driftwood-icon {
                     color: var(--RS_ICON-COLOR);
                     height: 28px;
                     width: 28px;
@@ -1237,7 +1237,7 @@ end of legacy code
 
             .remove-region-container {
                 &,
-                .roseal-icon {
+                .driftwood-icon {
                     height: 24px;
                     width: 24px;
                 }
@@ -1245,8 +1245,8 @@ end of legacy code
         }
     }
     .private-server-price {
-        .roseal-robux-view-free,
-        .roseal-robux-view {
+        .driftwood-robux-view-free,
+        .driftwood-robux-view {
             margin-left: 5px;
         }
     }
@@ -1289,7 +1289,7 @@ end of legacy code
         padding: 1em 2em !important;
 
         .prompt-icon {
-            .roseal-icon,
+            .driftwood-icon,
             & {
                 width: 50px;
                 height: 50px;
@@ -1362,7 +1362,7 @@ end of legacy code
         justify-content: center;
 
         .info-icon {
-            .roseal-icon,
+            .driftwood-icon,
             & {
                 width: 24px;
                 height: 24px;
@@ -1377,11 +1377,11 @@ end of legacy code
         margin-bottom: 2px;
 
         &.text {
-            .roseal-icon {
+            .driftwood-icon {
                 color: var(--RS_ICON-COLOR);
             }
         }
-        .roseal-icon {
+        .driftwood-icon {
             width: 24px;
             height: 24px;
         }
@@ -1524,7 +1524,7 @@ end of legacy code
                 }
 
                 .rbx-buttons-section,
-                .roseal-status-alert:not(.rbx-private-server-alert) {
+                .driftwood-status-alert:not(.rbx-private-server-alert) {
                     margin-top: auto;
                 }
             }
@@ -1595,12 +1595,12 @@ end of legacy code
 
     #rbx-private-running-games {
         // allow some overflow
-        .roseal-server-info {
+        .driftwood-server-info {
             width: 105%;
         }
     }
 
-    .roseal-server-info {
+    .driftwood-server-info {
         display: flex;
         flex-direction: column;
         gap: 0.2em;
@@ -1629,14 +1629,14 @@ end of legacy code
 
             .info-icon {
                 &,
-                .roseal-icon {
+                .driftwood-icon {
                     width: 20px;
                     height: 20px;
                 }
             }
 
             &.red-warning {
-                .info-icon .roseal-icon,
+                .info-icon .driftwood-icon,
                 .info-text {
                     color: var(--RS_ALERT-COLOR);
                 }
@@ -1658,7 +1658,7 @@ end of legacy code
     }
 }
 
-[data-rosealfe-customizehomesortslayout-playlists] {
+[data-driftwoodfe-customizehomesortslayout-playlists] {
     @media (min-width: 991px) {
         // rogold support... ugh
         .favorite-follow-vote-share:not(:has(.game-pin-button-container)) {
@@ -1695,7 +1695,7 @@ end of legacy code
                     margin-bottom: 4px;
                     height: 28px;
 
-                    .roseal-icon {
+                    .driftwood-icon {
                         width: 28px;
                         height: 28px;
                         color: var(--RS_ICON-UNHOVER-COLOR);
@@ -1774,15 +1774,15 @@ end of legacy code
 
                 .playlist-add-icon {
                     &,
-                    .roseal-icon {
+                    .driftwood-icon {
                         height: 24px;
                         width: 24px;
                     }
-                    .roseal-icon {
+                    .driftwood-icon {
                         color: var(--RS_ICON-COLOR);
                     }
 
-                    &.is-added .roseal-icon {
+                    &.is-added .driftwood-icon {
                         color: var(--RS_SUCCESS-COLOR);
                     }
                 }
@@ -1805,14 +1805,14 @@ end of legacy code
             display: flex;
             flex-wrap: wrap;
 
-            .roseal-game-card {
+            .driftwood-game-card {
                 max-width: 100px !important;
             }
         }
     }
 }
 
-[data-rosealfe-improvedexperiencebadges-hiderobloxbadges] {
+[data-driftwoodfe-improvedexperiencebadges-hiderobloxbadges] {
     .game-about-tab-container .game-badges-list {
         display: none;
     }
@@ -1954,7 +1954,7 @@ end of legacy code
     }
 }
 
-[data-rosealfe-customemojis] {
+[data-driftwoodfe-customemojis] {
     .game-name:has(.rg-copy-button) {
         display: revert !important;
     }
@@ -1976,7 +1976,7 @@ end of legacy code
         padding: 0;
         min-width: 70px;
 
-        .roseal-icon {
+        .driftwood-icon {
             width: 36px;
             height: 36px;
 
@@ -1984,7 +1984,7 @@ end of legacy code
         }
 
         &.selected {
-            .roseal-icon {
+            .driftwood-icon {
                 color: var(--RS_SUCCESS-TEXT-COLOR);
             }
         }
@@ -2019,7 +2019,7 @@ end of legacy code
                             height: 28px;
                             .program-platform-icon {
                                 &,
-                                .roseal-icon {
+                                .driftwood-icon {
                                     width: 28px;
                                     height: 28px;
                                 }
@@ -2077,11 +2077,11 @@ end of legacy code
     }
 }
 
-.preferred-region-btn.searching .roseal-icon {
+.preferred-region-btn.searching .driftwood-icon {
     animation: region-spin 2s infinite;
 }
 
-[data-rosealfe-viewgamefriendsplayed] {
+[data-driftwoodfe-viewgamefriendsplayed] {
     #btr-description-wrapper .game-description-container {
         position: relative;
     }

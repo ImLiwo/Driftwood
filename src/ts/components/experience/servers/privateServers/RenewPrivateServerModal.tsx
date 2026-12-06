@@ -26,7 +26,7 @@ export default function RenewPrivateServerModal({
 	return (
 		<SimpleModal
 			show={show}
-			className="roseal-renew-private-server-modal"
+			className="driftwood-renew-private-server-modal"
 			title={getMessage("experience.servers.renewPrivateServerModal.title", {
 				sealEmoji: SEAL_EMOJI_COMPONENT,
 			})}

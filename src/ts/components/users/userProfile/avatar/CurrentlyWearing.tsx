@@ -292,7 +292,7 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 		<>
 			{tabs.length > 1 && (
 				<PillToggle
-					className="roseal-accoutrements-pill"
+					className="driftwood-accoutrements-pill"
 					items={tabs}
 					onClick={(id) => setActiveTab(id as ActiveTab)}
 					currentId={activeTab}
@@ -300,7 +300,7 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 			)}
 			{activeTab === "assets" && (
 				<ItemCarousel
-					className="roseal-assets-container carousel-container"
+					className="driftwood-assets-container carousel-container"
 					innerClassName="carousel"
 					onlyXScroll
 				>
@@ -309,7 +309,7 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 			)}
 			{activeTab === "animations" && separateAnimations && (
 				<ItemCarousel
-					className="roseal-animations-container carousel-container"
+					className="driftwood-animations-container carousel-container"
 					innerClassName="carousel"
 					onlyXScroll
 				>
@@ -318,7 +318,7 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 			)}
 			{activeTab === "bodyParts" && separateBodyParts && (
 				<ItemCarousel
-					className="roseal-body-parts-container carousel-container"
+					className="driftwood-body-parts-container carousel-container"
 					innerClassName="carousel"
 					onlyXScroll
 				>
@@ -327,7 +327,7 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 			)}
 			{activeTab === "makeup" && separateMakeup && (
 				<ItemCarousel
-					className="roseal-body-parts-container carousel-container"
+					className="driftwood-body-parts-container carousel-container"
 					innerClassName="carousel"
 					onlyXScroll
 				>
@@ -336,7 +336,7 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 			)}
 			{activeTab === "emotes" && showEmotes && (
 				<ItemCarousel
-					className="roseal-emotes-container carousel-container"
+					className="driftwood-emotes-container carousel-container"
 					innerClassName="carousel"
 					onlyXScroll
 				>
@@ -377,13 +377,13 @@ export default function UserProfileCurrentlyWearing({ userId }: UserProfileCurre
 	);
 
 	return (
-		<div className="profile-currently-wearing roseal-currently-wearing">
-			<div className="profile-carousel roseal-profile-carousel">
+		<div className="profile-currently-wearing driftwood-currently-wearing">
+			<div className="profile-carousel driftwood-profile-carousel">
 				<div className="collection-carousel-container">
 					<h2 className="collection-carousel-title">
 						{getMessage("user.avatar.currentlyWearing", {
 							totalValue: showTotalValue && (
-								<span className="roseal-total-value">
+								<span className="driftwood-total-value">
 									{getMessage("user.avatar.totalValue", {
 										value: (
 											<RobuxView

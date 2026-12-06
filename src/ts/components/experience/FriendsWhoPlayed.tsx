@@ -32,7 +32,7 @@ export default function FriendsWhoPlayedGame({ universeId }: FriendsWhoPlayedGam
 		<div id="friends-who-played-container">
 			<button
 				type="button"
-				className="game-friends-social-count roseal-btn"
+				className="game-friends-social-count driftwood-btn"
 				onClick={() => {
 					setShowModal(true);
 					setModalShownOnce(true);
@@ -52,7 +52,7 @@ export default function FriendsWhoPlayedGame({ universeId }: FriendsWhoPlayedGam
 					countNum: friendsWhoPlayed.data.length,
 				})}
 				onClose={() => setShowModal(false)}
-				className="friends-played-modal roseal-scrollbar"
+				className="friends-played-modal driftwood-scrollbar"
 				size="sm"
 				show={showModal}
 			>

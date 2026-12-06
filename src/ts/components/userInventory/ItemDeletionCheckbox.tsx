@@ -57,14 +57,14 @@ export default function ItemDeletionCheckbox({
 	return (
 		<button
 			type="button"
-			className="roseal-btn multi-delete-item-btn"
+			className="driftwood-btn multi-delete-item-btn"
 			onClick={toggleItem}
 			disabled={startedDeleting.value}
 		>
 			{isIncluded ? (
-				<MdOutlineCheckBox className="roseal-icon selected-icon" />
+				<MdOutlineCheckBox className="driftwood-icon selected-icon" />
 			) : (
-				<MdOutlineCheckBoxOutlineBlank className="roseal-icon" />
+				<MdOutlineCheckBoxOutlineBlank className="driftwood-icon" />
 			)}
 		</button>
 	);

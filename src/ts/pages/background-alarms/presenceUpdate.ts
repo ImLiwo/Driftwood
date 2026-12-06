@@ -54,7 +54,7 @@ export default {
 								},
 							},
 				sessionInfo: {
-					sessionId: `roseal_${crypto.randomUUID()}`,
+					sessionId: `driftwood_${crypto.randomUUID()}`,
 				},
 			});
 		} catch {}

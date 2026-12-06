@@ -43,7 +43,7 @@ export default function ChangeAvatarChatOptIn() {
 			as="li"
 			containerId="avatar-chat-opt-in-switcher"
 			containerClassName={classNames("navbar-icon-item", {
-				"roseal-disabled": disabled || loading,
+				"driftwood-disabled": disabled || loading,
 			})}
 			includeContainerClassName={false}
 			className="avatar-chat-opt-in-switcher-tooltip"
@@ -51,9 +51,9 @@ export default function ChangeAvatarChatOptIn() {
 				<button type="button" className="btn-generic-navigation" onClick={onToggle}>
 					<span id="nav-avatar-chat-opt-in-icon" className="rbx-menu-item">
 						{isUserOptIn ? (
-							<MdOutlineVideocam className="roseal-icon" />
+							<MdOutlineVideocam className="driftwood-icon" />
 						) : (
-							<MdOutlineVideocamOff className="roseal-icon" />
+							<MdOutlineVideocamOff className="driftwood-icon" />
 						)}
 					</span>
 				</button>

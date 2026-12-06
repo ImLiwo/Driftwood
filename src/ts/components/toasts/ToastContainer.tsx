@@ -11,8 +11,8 @@ import {
 
 function CloseToastButton({ closeToast }: CloseButtonProps) {
 	return (
-		<button type="button" className="close-toast-btn roseal-btn">
-			<MdOutlineClose className="roseal-icon" onClick={closeToast} />
+		<button type="button" className="close-toast-btn driftwood-btn">
+			<MdOutlineClose className="driftwood-icon" onClick={closeToast} />
 		</button>
 	);
 }
@@ -20,25 +20,25 @@ function CloseToastButton({ closeToast }: CloseButtonProps) {
 export default function ToastContainer() {
 	return (
 		<ToastifyContainer
-			toastClassName="roseal-toast"
+			toastClassName="driftwood-toast"
 			position="bottom-left"
 			icon={({ type }) => {
 				switch (type) {
 					case "info":
 						return (
-							<MdOutlineInfo className="roseal-icon roseal-info-icon toast-icon" />
+							<MdOutlineInfo className="driftwood-icon driftwood-info-icon toast-icon" />
 						);
 					case "error":
 						return (
-							<MdOutlineError className="roseal-icon roseal-error-icon toast-icon" />
+							<MdOutlineError className="driftwood-icon driftwood-error-icon toast-icon" />
 						);
 					case "success":
 						return (
-							<MdOutlineCheck className="roseal-icon roseal-success-icon toast-icon" />
+							<MdOutlineCheck className="driftwood-icon driftwood-success-icon toast-icon" />
 						);
 					case "warning":
 						return (
-							<MdOutlineWarning className="roseal-icon roseal-warning-icon toast-icon" />
+							<MdOutlineWarning className="driftwood-icon driftwood-warning-icon toast-icon" />
 						);
 					default:
 						return null;

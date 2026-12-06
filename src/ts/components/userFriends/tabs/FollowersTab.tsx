@@ -91,7 +91,7 @@ export default function FollowersTab({ userId, isMyProfile }: FriendsTabProps) {
 			{hasAnyItems && (
 				<AvatarCardList
 					className={classNames({
-						"roseal-disabled": loading,
+						"driftwood-disabled": loading,
 					})}
 				>
 					{items.map((item) => (

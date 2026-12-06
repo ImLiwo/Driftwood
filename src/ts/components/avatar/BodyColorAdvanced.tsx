@@ -17,9 +17,9 @@ export function BodyColorAdvanced({ color, setColor }: BodyColorAdvancedProps) {
 				</span>
 			</div>
 			<div className="bodycolors-list-v2-section">
-				<div className="roseal-color-group body-color-input">
+				<div className="driftwood-color-group body-color-input">
 					<input
-						className="roseal-color-input"
+						className="driftwood-color-input"
 						type="color"
 						value={color}
 						onBlur={(e) => {

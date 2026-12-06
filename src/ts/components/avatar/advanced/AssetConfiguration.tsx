@@ -153,7 +153,7 @@ export default function AssetConfiguration({
 			<div className="asset-configuration">
 				<div
 					className={classNames("layered-asset-configuration configuration-container", {
-						"roseal-disabled": !assetType?.isLayered || loading,
+						"driftwood-disabled": !assetType?.isLayered || loading,
 					})}
 				>
 					<div className="config-section font-bold text-emphasis order-section">
@@ -163,7 +163,7 @@ export default function AssetConfiguration({
 									{getMessage("avatar.advanced.asset.order")}
 								</span>
 								<Tooltip
-									button={<MdOutlineInfo className="more-info-btn roseal-icon" />}
+									button={<MdOutlineInfo className="more-info-btn driftwood-icon" />}
 									placement="top"
 								>
 									{getMessage("avatar.advanced.asset.order.tooltip")}
@@ -196,7 +196,7 @@ export default function AssetConfiguration({
 				</div>
 				<div
 					className={classNames("refinement-asset-configuration-container", {
-						"roseal-disabled": !canBeRefined || loading,
+						"driftwood-disabled": !canBeRefined || loading,
 					})}
 				>
 					<div className="refinement-title">

@@ -37,7 +37,7 @@ export default function AvatarAdvancedLimitView({ limit }: AvatarAdvancedLimitVi
 			button={
 				<div className="item-limit">
 					<div className="item-icon">
-						<Icon className="roseal-icon" />
+						<Icon className="driftwood-icon" />
 					</div>
 					<div className="item-count">
 						{getMessage("avatar.advanced.limits.item.used", {

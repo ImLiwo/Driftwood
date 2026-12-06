@@ -56,7 +56,7 @@ import {
 import { tryGetServerJoinData } from "src/ts/utils/joinData";
 import {
 	getConfigurePrivateServerLink,
-	getRoSealServerJoinLink,
+	getDriftwoodServerJoinLink,
 	getUserProfileLink,
 } from "src/ts/utils/links";
 import AgentMentionContainer from "../../core/items/AgentMentionContainer";
@@ -355,13 +355,13 @@ export default function Server({
 
 				linkToCopy = joinLink;
 			} else {
-				linkToCopy = getRoSealServerJoinLink({
+				linkToCopy = getDriftwoodServerJoinLink({
 					placeId: placeId.toString(),
 					accessCode: item.accessCode,
 				});
 			}
 		} else {
-			linkToCopy = getRoSealServerJoinLink({
+			linkToCopy = getDriftwoodServerJoinLink({
 				placeId: placeId.toString(),
 				gameInstanceId: item.id,
 			});
@@ -577,11 +577,11 @@ export default function Server({
 		);
 
 	const serverStats = isServerOnline && (
-		<div className="roseal-server-info">
+		<div className="driftwood-server-info">
 			{item.ping !== undefined && showServerUpdateDelayEnabled && (
 				<div className="server-ping-info server-info">
 					<span className="info-icon">
-						<MdOutlineCloudSync className="roseal-icon" />
+						<MdOutlineCloudSync className="driftwood-icon" />
 					</span>
 					<span className="info-text">
 						{getMessage(
@@ -600,7 +600,7 @@ export default function Server({
 					})}
 				>
 					<span className="info-icon">
-						<MdOutlineDns className="roseal-icon" />
+						<MdOutlineDns className="driftwood-icon" />
 					</span>
 					<span className="info-text">
 						{getMessage("experience.servers.server.stats.serverPerformance", {
@@ -620,7 +620,7 @@ export default function Server({
 				simpleUserLocale && (
 					<div className="server-ping-info server-info">
 						<span className="info-icon">
-							<MdOutlineLanguage className="roseal-icon" />
+							<MdOutlineLanguage className="driftwood-icon" />
 						</span>
 						<span className="info-text">
 							{getMessage("experience.servers.server.stats.languageMatches", {
@@ -634,7 +634,7 @@ export default function Server({
 			{startTime !== undefined && showServerUptimeEnabled && (
 				<div className="server-uptime-info server-info">
 					<span className="info-icon">
-						<MdOutlineTimer className="roseal-icon" />
+						<MdOutlineTimer className="driftwood-icon" />
 					</span>
 					<Tooltip
 						button={
@@ -654,7 +654,7 @@ export default function Server({
 			{placeVersion !== undefined && showServerPlaceVersionEnabled && (
 				<div className="server-version-info server-info">
 					<span className="info-icon">
-						<MdOutlineHistory className="roseal-icon" />
+						<MdOutlineHistory className="driftwood-icon" />
 					</span>
 					<span className="info-text">
 						{latestPlaceVersion === placeVersion
@@ -676,7 +676,7 @@ export default function Server({
 			{showServerDistance && dataCenter?.distance !== undefined && (
 				<div className="server-distance-info server-info">
 					<span className="info-icon">
-						<MdOutlinePolyline className="roseal-icon" />
+						<MdOutlinePolyline className="driftwood-icon" />
 					</span>
 					<span className="info-text">
 						{getMessage("experience.servers.server.stats.distance", {
@@ -692,7 +692,7 @@ export default function Server({
 		<>
 			{showExperienceUnderLoad && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-under-load`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-under-load`}
 				>
 					<Icon name="remove" />
 					<span className="alert-text">
@@ -702,7 +702,7 @@ export default function Server({
 			)}
 			{privateServerRenewalData?.isRenewalActive === false && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-renewal-cancelled rbx-private-server-subscription-alert`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-renewal-cancelled rbx-private-server-subscription-alert`}
 				>
 					<span className="alert-text rbx-private-server-subscription-alert-text">
 						{getMessage("experience.servers.server.status.renewCancelled")}
@@ -711,7 +711,7 @@ export default function Server({
 			)}
 			{isChannelMismatch && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-channel-mismatch`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-channel-mismatch`}
 				>
 					<Icon name="remove" />
 					<span className="alert-text">
@@ -723,7 +723,7 @@ export default function Server({
 			)}
 			{isSecretlyPrivateServer && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-private-server`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-private-server`}
 				>
 					<Icon name="remove" />
 					<span className="alert-text">
@@ -733,7 +733,7 @@ export default function Server({
 			)}
 			{isSecretlyReservedServer && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-reserved-server`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-reserved-server`}
 				>
 					<Icon name="remove" />
 					<span className="alert-text">
@@ -743,7 +743,7 @@ export default function Server({
 			)}
 			{isExpiredDueToInsufficientFunds && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-insufficient-funds rbx-private-server-insufficient-funds`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-insufficient-funds rbx-private-server-insufficient-funds`}
 				>
 					<Icon name="remove" />
 					<span className="alert-text">
@@ -755,7 +755,7 @@ export default function Server({
 			)}
 			{isExpiredDueToPriceChange && (
 				<div
-					className={`${cssKey}-server-alert text-alert roseal-status-alert alert-price-changed`}
+					className={`${cssKey}-server-alert text-alert driftwood-status-alert alert-price-changed`}
 				>
 					<Icon name="remove" />
 					<span className="alert-text">
@@ -772,13 +772,13 @@ export default function Server({
 							: "alert-expiration-upcoming",
 						{
 							text: !privateServerRenewalData?.isExpiringSoon,
-							"text-alert roseal-status-alert alert-expiring-soon":
+							"text-alert driftwood-status-alert alert-expiring-soon":
 								privateServerRenewalData?.isExpiringSoon &&
 								(!!ownerDetails || !privateServerRenewalData.isRenewalActive),
 						},
 					)}
 				>
-					<MdOutlineSchedule className="roseal-icon" />
+					<MdOutlineSchedule className="driftwood-icon" />
 					<span className="alert-text">
 						{getMessage(
 							`experience.servers.server.status.${privateServerRenewalData.isRenewalActive ? "renewing" : "expiring"}`,
@@ -793,7 +793,7 @@ export default function Server({
 			)}
 			{isInactive && !isExpiredDueToInsufficientFunds && !isExpiredDueToPriceChange && (
 				<div
-					className={`${cssKey}-server-alert roseal-status-alert alert-inactive-server rbx-private-server-inactive`}
+					className={`${cssKey}-server-alert driftwood-status-alert alert-inactive-server rbx-private-server-inactive`}
 				>
 					<Icon name="turn-off" />
 					<span className="alert-text">
@@ -965,7 +965,7 @@ export default function Server({
 			{isLikelyBotted && (
 				<div className="botted-indicator">
 					<span className="info-icon">
-						<MdOutlineRobot className="roseal-icon" />
+						<MdOutlineRobot className="driftwood-icon" />
 					</span>
 					<span className="info-text">
 						{getMessage("experience.servers.server.likelyBotted")}

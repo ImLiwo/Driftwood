@@ -662,7 +662,7 @@ export default function FriendsTab({
 			>
 				<div
 					className={classNames("friends-filter", {
-						"roseal-disabled": disabled,
+						"driftwood-disabled": disabled,
 					})}
 				>
 					{onlineFriendsMemoized && (
@@ -722,7 +722,7 @@ export default function FriendsTab({
 			{hasAnyItems && (onlineFriendsFetched || !isMyProfile) && (
 				<AvatarCardList
 					className={classNames({
-						"roseal-disabled": disabled,
+						"driftwood-disabled": disabled,
 					})}
 				>
 					{items?.map((friend) => {

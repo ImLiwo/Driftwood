@@ -41,7 +41,7 @@ export function LocalizedMetadataCarousel({ thumbnails }: LocalizedMetadataCarou
 	}, [emblaMainApi, emblaThumbsApi, setSelectedIndex]);
 
 	return (
-		<div className="roseal-embla-carousel localized-thumbnails-carousel">
+		<div className="driftwood-embla-carousel localized-thumbnails-carousel">
 			<div className="carousel-main-viewport" ref={emblaMainRef}>
 				<div className="carousel-main-container">
 					{thumbnails.map((thumbnail) => {

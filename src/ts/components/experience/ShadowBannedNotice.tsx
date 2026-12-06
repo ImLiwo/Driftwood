@@ -5,7 +5,7 @@ export default function ExperienceShadowBannedNotice() {
 	return (
 		<div className="experience-shadow-banned-notice">
 			<div className="notice-icon-container">
-				<MdOutlineSearchOff className="roseal-icon" />
+				<MdOutlineSearchOff className="driftwood-icon" />
 			</div>
 			<div className="notice-text-container">
 				<div className="container-header">

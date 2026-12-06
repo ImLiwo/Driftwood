@@ -1,12 +1,12 @@
 {
   "$schema": "../../../../src/types/schemas/i18nFile.json",
   "manifest": {
-    "$context": "RoSeal extension manifest file",
+    "$context": "Driftwood extension manifest file",
     "$types": [
       "manifest"
     ],
     "name": {
-      "$message": "RoSeal – Išplėstinė Roblox Patirtis",
+      "$message": "Driftwood – Išplėstinė Roblox Patirtis",
       "$context": "The name of the extension as shown in chrome://extensions, or about:addons"
     },
     "description": {
@@ -15,7 +15,7 @@
     },
     "action": {
       "title": {
-        "$message": "Atidarykite „RoSeal“ Nustatymus",
+        "$message": "Atidarykite „Driftwood“ Nustatymus",
         "$context": "The title of the extension action button"
       }
     }
@@ -28,10 +28,10 @@
     "$context": "Notification strings",
     "startup": {
       "context": {
-        "$message": "RoSeal Startup Notifier"
+        "$message": "Driftwood Startup Notifier"
       },
       "title": {
-        "$message": "RoSeal Started"
+        "$message": "Driftwood Started"
       },
       "message": {
         "$message": "Sveiki, {displayName}",
@@ -42,7 +42,7 @@
     },
     "trades": {
       "context": {
-        "$message": "RoSeal Trade Notifier"
+        "$message": "Driftwood Trade Notifier"
       },
       "title": {
         "Open": {
@@ -99,7 +99,7 @@
     },
     "connnectionActivity": {
       "context": {
-        "$message": "RoSeal Friend Activity Notifier"
+        "$message": "Driftwood Friend Activity Notifier"
       },
       "message": {
         "InGame": {
@@ -220,9 +220,9 @@
         }
       }
     },
-    "rosealSettings": {
-      "$message": "{sealEmoji} \"RoSeal\" Nustatymai",
-      "$context": "The option to option RoSeal settings in the Roblox settings page navigation"
+    "driftwoodSettings": {
+      "$message": "{sealEmoji} \"Driftwood\" Nustatymai",
+      "$context": "The option to option Driftwood settings in the Roblox settings page navigation"
     },
     "voiceSuspensionDate": {
       "$message": "Jūsų prieiga bus atkurta {date}",
@@ -279,9 +279,9 @@
       }
     }
   },
-  "rosealSettings": {
-    "$message": "{sealEmoji} \"RoSeal\" Nustatymai",
-    "$context": "The title of the RoSeal settings page"
+  "driftwoodSettings": {
+    "$message": "{sealEmoji} \"Driftwood\" Nustatymai",
+    "$context": "The title of the Driftwood settings page"
   },
   "experience.playtime": {
     "times": {
@@ -1110,22 +1110,22 @@
       "$context": "Modal title",
       "install": {
         "$context": "From install",
-        "$message": "Sveiki atvykę į {sealEmoji} RoSeal!"
+        "$message": "Sveiki atvykę į {sealEmoji} Driftwood!"
       },
       "update": {
         "$context": "From update",
-        "$message": "{sealEmoji} RoSeal Atnaujinta"
+        "$message": "{sealEmoji} Driftwood Atnaujinta"
       }
     },
     "body": {
       "$context": "Modal body, rating section has 3 different variants for each web store",
       "install": {
         "$context": "From install",
-        "$message": "Dėkojame, kad įdiegėte RoSeal plėtinį! Galite peržiūrėti visas RoSeal funkcijas ir tinkinti jas kaip norite RoSeal nustatymuose: {image}Peržiūrėję RoSeal funkcijas, apsvarstykite galimybę palikti atsiliepimą <webStoreLink>{target, select, edge {Microsoft Edge Priedų parduotuvė} firefox {Firefox Priedų parduotuvė} other {Chrome internetinė parduotuvė} }</webStoreLink>."
+        "$message": "Dėkojame, kad įdiegėte Driftwood plėtinį! Galite peržiūrėti visas Driftwood funkcijas ir tinkinti jas kaip norite Driftwood nustatymuose: {image}Peržiūrėję Driftwood funkcijas, apsvarstykite galimybę palikti atsiliepimą <webStoreLink>{target, select, edge {Microsoft Edge Priedų parduotuvė} firefox {Firefox Priedų parduotuvė} other {Chrome internetinė parduotuvė} }</webStoreLink>."
       },
       "update": {
         "$context": "From update",
-        "$message": "RoSeal buvo atnaujintas į 2.0! Galite peržiūrėti visas naujas RoSeal funkcijas ir tinkinti jas kaip norite RoSeal nustatymuose: {image}<changelogLink>Spustelėkite čia, kad pamatytumėte 2.0 pakeitimų žurnalą</changelogLink>\nIšnagrinėję „RoSeal“ funkcijas, apsvarstykite galimybę palikti atsiliepimą <webStoreLink>{target, select, edge {„Microsoft Edge“ priedų parduotuvė} firefox {„Firefox“ Priedų Parduotuvė} other {„Chrome“ Internetinė Parduotuvė} }</webStoreLink >."
+        "$message": "Driftwood buvo atnaujintas į 2.0! Galite peržiūrėti visas naujas Driftwood funkcijas ir tinkinti jas kaip norite Driftwood nustatymuose: {image}<changelogLink>Spustelėkite čia, kad pamatytumėte 2.0 pakeitimų žurnalą</changelogLink>\nIšnagrinėję „Driftwood“ funkcijas, apsvarstykite galimybę palikti atsiliepimą <webStoreLink>{target, select, edge {„Microsoft Edge“ priedų parduotuvė} firefox {„Firefox“ Priedų Parduotuvė} other {„Chrome“ Internetinė Parduotuvė} }</webStoreLink >."
       }
     },
     "action": {
@@ -1133,7 +1133,7 @@
       "$context": "Modal action button"
     },
     "neutral": {
-      "$message": "Atidarykite „RoSeal“ Nustatymus",
+      "$message": "Atidarykite „Driftwood“ Nustatymus",
       "$context": "Modal neutral button, goes to the settings page"
     }
   },
@@ -1152,7 +1152,7 @@
     },
     "messages": {
       "nonEnglish": {
-        "$message": "It looks like RoSeal isn't localized in your language :(",
+        "$message": "It looks like Driftwood isn't localized in your language :(",
         "$context": "You can set this to whatever you want, but this shows on the home user header"
       },
       "default": {
@@ -1213,7 +1213,7 @@
           "$context": "Home user header message"
         },
         "15": {
-          "$message": "Tikiuosi, kad jums patinka \"RoSeal\".",
+          "$message": "Tikiuosi, kad jums patinka \"Driftwood\".",
           "$context": "Home user header message"
         },
         "16": {
@@ -1401,7 +1401,7 @@
           "$context": "Home user header message"
         },
         "62": {
-          "$message": "Pasiruošę naujam \"RoSeal\" atnaujinimui?",
+          "$message": "Pasiruošę naujam \"Driftwood\" atnaujinimui?",
           "$context": "Home user header message"
         },
         "63": {
@@ -1902,7 +1902,7 @@
     }
   },
   "settings": {
-    "$context": "RoSeal Settings pages",
+    "$context": "Driftwood Settings pages",
     "alerts": {
       "storageUnavailable": {
         "$context": "Storage unavailable thing",
@@ -1910,16 +1910,16 @@
           "$message": "Critical: Storage unavailable"
         },
         "message": {
-          "$message": "A fatal error caused by your browser has disabled RoSeal's storage functionality. We are not sure why this happens and we recommend you to reinstall RoSeal if reloading the page does not work."
+          "$message": "A fatal error caused by your browser has disabled Driftwood's storage functionality. We are not sure why this happens and we recommend you to reinstall Driftwood if reloading the page does not work."
         }
       },
-      "rosealPermissionRequired": {
-        "$context": "Roseal.live no permission",
+      "driftwoodPermissionRequired": {
+        "$context": "Data host (cdn.jsdelivr.net) no permission",
         "title": {
-          "$message": "Warning: RoSeal website permission denied"
+          "$message": "Warning: Driftwood website permission denied"
         },
         "message": {
-          "$message": "You have denied RoSeal permission to the roseal.live domain. RoSeal requires this for basic functionality. Please allow it in your browser's extensions permissions page for RoSeal."
+          "$message": "You have denied Driftwood permission to the cdn.jsdelivr.net domain. Driftwood requires this for basic functionality. Please allow it in your browser's extensions permissions page for Driftwood."
         }
       },
       "otherReason": {
@@ -1928,7 +1928,7 @@
           "$message": "Critical: Features failed to load"
         },
         "message": {
-          "$message": "Due to an unknown reason, the initial RoSeal launch data call has failed. This is most definitely a bug."
+          "$message": "Due to an unknown reason, the initial Driftwood launch data call has failed. This is most definitely a bug."
         }
       }
     },
@@ -1936,7 +1936,7 @@
       "$context": "Management",
       "support": {
         "message": {
-          "$message": "Jei reikia pagalbos, susisiekite su \"RoSeal\" kūrėjais vienu iš šių būdų:",
+          "$message": "Jei reikia pagalbos, susisiekite su \"Driftwood\" kūrėjais vienu iš šių būdų:",
           "$context": "Support message"
         },
         "links": {
@@ -1945,8 +1945,8 @@
             "$context": "Discord server link"
           },
           "website": {
-            "$message": "\"RoSeal\" svetainė",
-            "$context": "RoSeal website link"
+            "$message": "\"Driftwood\" svetainė",
+            "$context": "Driftwood website link"
           },
           "robloxGroup": {
             "$message": "Roblox Bendruomenė",
@@ -1967,9 +1967,9 @@
         }
       },
       "languageSwitcher": {
-        "$context": "RoSeal language switcher",
+        "$context": "Driftwood language switcher",
         "title": {
-          "$message": "RoSeal kalba",
+          "$message": "Driftwood kalba",
           "$context": "Title of switcher"
         },
         "list": {
@@ -2027,7 +2027,7 @@
           "$context": "Title"
         },
         "description": {
-          "$message": "Čia galite eksportuoti ir importuoti \"RoSeal\" naudojamus duomenis. Atminkite, kad paskyrų tvarkytuvės paskyrų perkelti negalima.",
+          "$message": "Čia galite eksportuoti ir importuoti \"Driftwood\" naudojamus duomenis. Atminkite, kad paskyrų tvarkytuvės paskyrų perkelti negalima.",
           "$context": "Description"
         },
         "import": {
@@ -2067,7 +2067,7 @@
       }
     },
     "tabs": {
-      "$context": "RoSeal Settings tabs",
+      "$context": "Driftwood Settings tabs",
       "features": {
         "$message": "Funkcijos",
         "$context": "Features tab"
@@ -2103,7 +2103,7 @@
     },
     "return": {
       "$message": "Grįžkite į \"Roblox\" nustatymus",
-      "$context": "Return to Roblox Settings button at the top of RoSeal settings"
+      "$context": "Return to Roblox Settings button at the top of Driftwood settings"
     },
     "features": {
       "$context": "Features section",
@@ -2124,11 +2124,11 @@
         }
       },
       "defaultDeprecationNote": {
-        "$message": "Ši funkcija <bold>nebenaudojama</bold>. Vietoj to naudokite alternatyvias \"Roblox\" arba \"RoSeal\" funkcijas.",
+        "$message": "Ši funkcija <bold>nebenaudojama</bold>. Vietoj to naudokite alternatyvias \"Roblox\" arba \"Driftwood\" funkcijas.",
         "$context": "The default deprecation note for features"
       },
       "defaultDisabledNote": {
-        "$message": "Šią funkciją išjungė \"RoSeal\".",
+        "$message": "Šią funkciją išjungė \"Driftwood\".",
         "$context": "Feature was disabled globally"
       },
       "supportedTargets": {
@@ -2170,7 +2170,7 @@
       "$context": "i.e. host access for https://www.roblox.com, this is not used at the moment, but may be used in the future"
     },
     "options": {
-      "$context": "RoSeal options page, only used on Firefox",
+      "$context": "Driftwood options page, only used on Firefox",
       "default": {
         "$message": "Šis puslapis skirtas paraginti suteikti papildomų teisių.",
         "$context": "Placeholder text for the options page"
@@ -2699,11 +2699,11 @@
         "$message": "Improved server join modal"
       },
       "description": {
-        "$message": "When enabled, overrides Roblox's join modal, server join, and authentication logic with ones made by RoSeal. This allows RoSeal to show the owner of private server links and the server's region."
+        "$message": "When enabled, overrides Roblox's join modal, server join, and authentication logic with ones made by Driftwood. This allows Driftwood to show the owner of private server links and the server's region."
       },
       "tryGetMatchmadeServer": {
         "name": {
-          "$message": "Try to resolve a match-made server for RoSeal to show before sending it to the client"
+          "$message": "Try to resolve a match-made server for Driftwood to show before sending it to the client"
         }
       },
       "delayServerJoin": {
@@ -2774,7 +2774,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "When enabled, adds a new tab to RoSeal settings that allows you to show as online for as long as the browser is open, and prevent server sniping."
+        "$message": "When enabled, adds a new tab to Driftwood settings that allows you to show as online for as long as the browser is open, and prevent server sniping."
       }
     },
     "viewAvatarItemHeldPeriod": {
@@ -3215,7 +3215,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Kai įjungta, į patirties išsamios informacijos puslapį įtraukiamas atgalinis skaičiavimas, kada patirtis išleidžiama, atnaujinama arba įvyksta įvykis. Jei potyrio šiuo metu negalima paleisti ir yra bent vienas įvykis, anksčiausias įvykis bus rodomas kaip atgalinis skaičiavimas. Kai kurioms populiarioms funkcijoms bus taikomas atgalinis skaičiavimas, kurį rankiniu būdu nustatys \"RoSeal\" kūrėjas.",
+        "$message": "Kai įjungta, į patirties išsamios informacijos puslapį įtraukiamas atgalinis skaičiavimas, kada patirtis išleidžiama, atnaujinama arba įvyksta įvykis. Jei potyrio šiuo metu negalima paleisti ir yra bent vienas įvykis, anksčiausias įvykis bus rodomas kaip atgalinis skaičiavimas. Kai kurioms populiarioms funkcijoms bus taikomas atgalinis skaičiavimas, kurį rankiniu būdu nustatys \"Driftwood\" kūrėjas.",
         "$context": ""
       }
     },
@@ -3835,7 +3835,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Kai įjungta, \"RoSeal\" automatiškai išvalys \"Roblox\" vietinę talpyklą, kai saugykla prisipildys. Tai taikoma, kai tam tikrų puslapių nepavyksta įkelti dėl to, kad talpykla yra pilna.",
+        "$message": "Kai įjungta, \"Driftwood\" automatiškai išvalys \"Roblox\" vietinę talpyklą, kai saugykla prisipildys. Tai taikoma, kai tam tikrų puslapių nepavyksta įkelti dėl to, kad talpykla yra pilna.",
         "$context": ""
       }
     },
@@ -4205,7 +4205,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "When enabled, replaces the entire Servers tab content with a version made for and optimized by RoSeal. This allows for much more customization options and features. It may conflict with other extensions.",
+        "$message": "When enabled, replaces the entire Servers tab content with a version made for and optimized by Driftwood. This allows for much more customization options and features. It may conflict with other extensions.",
         "$context": ""
       },
       "excludeFullServersDefault": {
@@ -4420,7 +4420,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "When enabled, replaces the entire user friends page with a version made for and optimized by RoSeal. This allows for much more customization options and features. It may conflict with other extensions.",
+        "$message": "When enabled, replaces the entire user friends page with a version made for and optimized by Driftwood. This allows for much more customization options and features. It may conflict with other extensions.",
         "$context": ""
       },
       "peopleYouMayKnow": {
@@ -5114,13 +5114,13 @@
     },
     "sealsPages": {
       "name": {
-        "$message": "„RoSeal“ bandomieji puslapiai (/seals, /no-seals)",
+        "$message": "„Driftwood“ bandomieji puslapiai (/seals, /no-seals)",
         "$context": ""
       }
     },
     "referencePages": {
       "name": {
-        "$message": "„RoSeal“ nuorodų puslapiai (/reference/icons)",
+        "$message": "„Driftwood“ nuorodų puslapiai (/reference/icons)",
         "$context": ""
       }
     },
@@ -5146,9 +5146,9 @@
         "$context": ""
       }
     },
-    "rosealSettingsInDropdown": {
+    "driftwoodSettingsInDropdown": {
       "name": {
-        "$message": "Rodyti RoSeal nustatymus išskleidžiamajame nustatymų meniu",
+        "$message": "Rodyti Driftwood nustatymus išskleidžiamajame nustatymų meniu",
         "$context": ""
       }
     },
@@ -5493,7 +5493,7 @@
         "$message": "Improved friends carousel"
       },
       "description": {
-        "$message": "When enabled, RoSeal overrides Roblox's friends carousel with one that is more performant and can have more features."
+        "$message": "When enabled, Driftwood overrides Roblox's friends carousel with one that is more performant and can have more features."
       },
       "showCardUsername": {
         "name": {
@@ -6195,11 +6195,11 @@
     "text": {
       "$context": "The state of text that appears on the page",
       "moderated": {
-        "$message": "Šis paketas yra moderuojamas, todėl šį puslapį gali matyti tik RoSeal vartotojai.",
+        "$message": "Šis paketas yra moderuojamas, todėl šį puslapį gali matyti tik Driftwood vartotojai.",
         "$context": "The bundle was moderated by Roblox"
       },
       "hidden": {
-        "$message": "Šis paketas yra paslėptas svetainėje, todėl šį puslapį gali peržiūrėti tik RoSeal vartotojai. Galbūt kūrėjas suarchyvavo arba paslėpė šį rinkinį.",
+        "$message": "Šis paketas yra paslėptas svetainėje, todėl šį puslapį gali peržiūrėti tik Driftwood vartotojai. Galbūt kūrėjas suarchyvavo arba paslėpė šį rinkinį.",
         "$context": "The bundle is hidden from public view"
       }
     },
@@ -6273,7 +6273,7 @@
           "$message": "Owned since {date}{showRolimonsLink, select, true {{separator}<rolimonsLink>View on Rolimon's</rolimonsLink>} other{}}"
         },
         "viewOnRolimons": {
-          "$context": "Button to view on rolimons when roseal can not fetch when the user got the item (bundles)",
+          "$context": "Button to view on rolimons when driftwood can not fetch when the user got the item (bundles)",
           "$message": "View on Rolimon's"
         },
         "offer": {
@@ -6380,16 +6380,16 @@
       "body": {
         "$context": "Body variants of the banner",
         "moderated": {
-          "$message": "Šis elementas yra moderuojamas, todėl šį puslapį gali peržiūrėti tik RoSeal vartotojai.",
+          "$message": "Šis elementas yra moderuojamas, todėl šį puslapį gali peržiūrėti tik Driftwood vartotojai.",
           "$context": "The item was moderated by Roblox"
         },
         "unreleased": {
-          "$message": "Šis elementas svetainėje paslėptas, todėl šį puslapį gali peržiūrėti tik RoSeal vartotojai. Galbūt kūrėjas suarchyvavo arba paslėpė šį elementą.",
+          "$message": "Šis elementas svetainėje paslėptas, todėl šį puslapį gali peržiūrėti tik Driftwood vartotojai. Galbūt kūrėjas suarchyvavo arba paslėpė šį elementą.",
           "$context": "The item is hidden from public view"
         }
       },
       "footer": {
-        "$message": "Roblox vartotojai, neįdiegę RoSeal, gali peržiūrėti šį elementą <rolimonsLink>„Rolimon's“</rolimonsLink>.",
+        "$message": "Roblox vartotojai, neįdiegę Driftwood, gali peržiūrėti šį elementą <rolimonsLink>„Rolimon's“</rolimonsLink>.",
         "$context": "Text below the body of the banner"
       }
     },
@@ -6723,37 +6723,37 @@
         "$context": "Footer variants",
         "experience": {
           "Explicit": {
-            "$message": "Užblokavote šią patirtį. Užblokuotas funkcijas galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Užblokavote šią patirtį. Užblokuotas funkcijas galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Explicitly blocked this experience"
           },
           "Creator": {
-            "$message": "Užblokavote šios patirties kūrėją. Užblokuotus kūrėjus galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Užblokavote šios patirties kūrėją. Užblokuotus kūrėjus galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Blocked because creator is blocked"
           },
           "Name": {
-            "$message": "Šios funkcijos pavadinime yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Šios funkcijos pavadinime yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Blocked because of the name keyword"
           },
           "Description": {
-            "$message": "Šios funkcijos apraše yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Šios funkcijos apraše yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Blocked because of the description keyword"
           }
         },
         "item": {
           "Explicit": {
-            "$message": "Užblokavote šį elementą. Užblokuotus elementus galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Užblokavote šį elementą. Užblokuotus elementus galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Explicitly blocked this item"
           },
           "Creator": {
-            "$message": "Užblokavote šio elemento kūrėją. Užblokuotus kūrėjus galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Užblokavote šio elemento kūrėją. Užblokuotus kūrėjus galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Blocked because creator is blocked"
           },
           "Name": {
-            "$message": "Šio elemento pavadinime yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Šio elemento pavadinime yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Blocked because of the name keyword"
           },
           "Description": {
-            "$message": "Šio elemento pavadinime yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>RoSeal nustatymuose</settingsLink>.",
+            "$message": "Šio elemento pavadinime yra užblokuotas raktinis žodis: {keyword}. Užblokuotus raktinius žodžius galite konfigūruoti <settingsLink>Driftwood nustatymuose</settingsLink>.",
             "$context": "Blocked because of the description keyword"
           }
         }
@@ -7015,9 +7015,9 @@
     }
   },
   "auModal": {
-    "$context": "RoSeal agreements update modal",
+    "$context": "Driftwood agreements update modal",
     "title": {
-      "$message": "{sealEmoji} Atnaujinti „RoSeal“ susitarimai",
+      "$message": "{sealEmoji} Atnaujinti „Driftwood“ susitarimai",
       "$context": "Title"
     },
     "action": {
@@ -7025,7 +7025,7 @@
       "$context": "Accept button"
     },
     "body": {
-      "$message": "Nuo tada, kai paskutinį kartą lankėtės, atnaujinome RoSeal privatumo politiką ir paslaugų teikimo sąlygas.\n\n<privacyPolicyLink>Norėdami tęsti, perskaitykite privatumo politiką ir paslaugų teikimo sąlygas.</privacyPolicyLink>",
+      "$message": "Nuo tada, kai paskutinį kartą lankėtės, atnaujinome Driftwood privatumo politiką ir paslaugų teikimo sąlygas.\n\n<privacyPolicyLink>Norėdami tęsti, perskaitykite privatumo politiką ir paslaugų teikimo sąlygas.</privacyPolicyLink>",
       "$context": "Body content"
     }
   },
@@ -9131,7 +9131,7 @@
           "$context": "Location permission prompt title"
         },
         "message": {
-          "$message": "RoSeal can use this information to more accurately display servers with good connection to you.",
+          "$message": "Driftwood can use this information to more accurately display servers with good connection to you.",
           "$context": "Location permission prompt message"
         },
         "buttons": {
@@ -10863,7 +10863,7 @@
     }
   },
   "accountTrackingPrevention": {
-    "$context": "Account tracking prevention section in RoSeal settings",
+    "$context": "Account tracking prevention section in Driftwood settings",
     "onlineStatus": {
       "$context": "Online status section",
       "title": {
@@ -10871,7 +10871,7 @@
         "$context": "Title"
       },
       "description": {
-        "$message": "You can enable this feature to prevent people from knowing when you are actually online, or to show yourself as in studio editing an experience. This only works while the browser is open and RoSeal is enabled. This does not bypass Roblox's in-experience presence status.",
+        "$message": "You can enable this feature to prevent people from knowing when you are actually online, or to show yourself as in studio editing an experience. This only works while the browser is open and Driftwood is enabled. This does not bypass Roblox's in-experience presence status.",
         "$context": "Description"
       },
       "statuses": {
@@ -10930,13 +10930,13 @@
         "$context": "Title"
       },
       "description": {
-        "$message": "You can enable this feature to mostly prevent your avatar from loading anywhere. This works by constantly changing your avatar thumbnail in the background. This may sometimes conflict with Accounts Manager when changing accounts. This only works while the browser is open and RoSeal is enabled.{lineBreak}{lineBreak}If you intend for no one to join you, including friends, please set your Join Privacy to No One in your <privacySettingsLink>Privacy Settings</privacySettingsLink>. It will also stop server snipers from joining your experience.{lineBreak}{lineBreak}Server sniping is the act of bypasing privacy restrictions to find and join someone else's server.",
+        "$message": "You can enable this feature to mostly prevent your avatar from loading anywhere. This works by constantly changing your avatar thumbnail in the background. This may sometimes conflict with Accounts Manager when changing accounts. This only works while the browser is open and Driftwood is enabled.{lineBreak}{lineBreak}If you intend for no one to join you, including friends, please set your Join Privacy to No One in your <privacySettingsLink>Privacy Settings</privacySettingsLink>. It will also stop server snipers from joining your experience.{lineBreak}{lineBreak}Server sniping is the act of bypasing privacy restrictions to find and join someone else's server.",
         "$context": "Description"
       }
     }
   },
   "allowedItems": {
-    "$context": "Allowed Items section under Blocked Items in RoSeal settings",
+    "$context": "Allowed Items section under Blocked Items in Driftwood settings",
     "limitText": {
       "$message": "{count}/{limit}",
       "$context": "Limit text"
@@ -11012,7 +11012,7 @@
     }
   },
   "blockedItems": {
-    "$context": "Blocked items section in RoSeal settings",
+    "$context": "Blocked items section in Driftwood settings",
     "limitText": {
       "$message": "{count}/{limit}",
       "$context": "Limit text"
@@ -11134,7 +11134,7 @@
     }
   },
   "robloxExperiments": {
-    "$context": "Roblox Experiments section in RoSeal settings",
+    "$context": "Roblox Experiments section in Driftwood settings",
     "warning": {
       "$context": "Warning shown before entering the experiments page",
       "title": {
@@ -11165,7 +11165,7 @@
         "$context": ""
       },
       "description": {
-        "$message": "Vidiniai Roblox eksperimentai, kuriuos atrado šis RoSeal įrenginys.",
+        "$message": "Vidiniai Roblox eksperimentai, kuriuos atrado šis Driftwood įrenginys.",
         "$context": ""
       },
       "ixp": {
@@ -11356,7 +11356,7 @@
       "$context": ""
     },
     "body": {
-      "$message": "Having at least one allowed creator has some performance impact on loading experiences on the Home and Charts page.\n\nYou can always unallow creators later in <settingsLink>RoSeal Settings</settingsLink>.",
+      "$message": "Having at least one allowed creator has some performance impact on loading experiences on the Home and Charts page.\n\nYou can always unallow creators later in <settingsLink>Driftwood Settings</settingsLink>.",
       "$context": ""
     },
     "action": {
@@ -11375,7 +11375,7 @@
       "$context": ""
     },
     "body": {
-      "$message": "Bent vienas užblokuotas kūrėjas turi tam tikrą poveikį našumui įkeliant puslapį Pagrindinis ir diagramos.\n\nVėliau visada galėsite atblokuoti kūrėjus <settingsLink>RoSeal nustatymuose</settingsLink>.",
+      "$message": "Bent vienas užblokuotas kūrėjas turi tam tikrą poveikį našumui įkeliant puslapį Pagrindinis ir diagramos.\n\nVėliau visada galėsite atblokuoti kūrėjus <settingsLink>Driftwood nustatymuose</settingsLink>.",
       "$context": ""
     },
     "action": {

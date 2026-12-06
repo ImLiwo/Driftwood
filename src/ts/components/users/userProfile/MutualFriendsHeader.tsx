@@ -36,7 +36,7 @@ export default function MutualFriendsHeader({ userId, useV2 }: MutualFriendsHead
 					? getUserFriendsLink(userId, "mutuals")
 					: undefined
 			}
-			className="roseal-mutual-friends-count"
+			className="driftwood-mutual-friends-count"
 		/>
 	);
 }

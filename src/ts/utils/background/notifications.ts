@@ -6,7 +6,7 @@ import {
 import { httpClient } from "src/ts/helpers/requests/main";
 import { arrayBufferToDataURL } from "../base64";
 
-export async function showRoSealNotification(
+export async function showDriftwoodNotification(
 	id: string,
 	data: chrome.notifications.NotificationCreateOptions,
 ) {
@@ -20,7 +20,7 @@ export async function showRoSealNotification(
 	}
 }
 
-export async function getRoSealNotificationIcon(request: ThumbnailRequest) {
+export async function getDriftwoodNotificationIcon(request: ThumbnailRequest) {
 	const thumbnail = await thumbnailProcessor.request(request);
 
 	let dataUrl: string | undefined;

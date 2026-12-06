@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+	<!-- Driftwood icon. {{BG_TOP}} / {{BG_BOTTOM}} are filled in by scripts/genIcons.ts -->
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="{{BG_TOP}}" />
+			<stop offset="1" stop-color="{{BG_BOTTOM}}" />
+		</linearGradient>
+		<linearGradient id="bark" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#e2c08d" />
+			<stop offset="1" stop-color="#b8895a" />
+		</linearGradient>
+		<clipPath id="tile">
+			<rect width="512" height="512" rx="112" />
+		</clipPath>
+	</defs>
+
+	<g clip-path="url(#tile)">
+		<rect width="512" height="512" fill="url(#bg)" />
+
+		<!-- back wave -->
+		<path d="M0 318 C 60 288, 110 288, 170 318 S 280 348, 340 318 S 450 288, 512 318 V512 H0 Z"
+			fill="#ffffff" opacity="0.16" />
+
+		<!-- log -->
+		<g transform="rotate(-14 256 262)">
+			<!-- branch stub -->
+			<path d="M206 214 L178 146 Q 174 134 186 132 L 200 130 Q 210 130 212 142 L 236 214 Z" fill="url(#bark)" />
+			<!-- trunk -->
+			<rect x="92" y="200" width="324" height="124" rx="62" fill="url(#bark)" />
+			<!-- grain -->
+			<g stroke="#8c6239" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.55">
+				<path d="M140 236 H 300" />
+				<path d="M120 270 H 250" />
+				<path d="M190 300 H 330" />
+			</g>
+			<!-- cut end with rings -->
+			<ellipse cx="378" cy="262" rx="44" ry="62" fill="#f1dcb3" />
+			<ellipse cx="378" cy="262" rx="27" ry="40" fill="none" stroke="#b8895a" stroke-width="9" />
+			<ellipse cx="378" cy="262" rx="10" ry="15" fill="#b8895a" />
+		</g>
+
+		<!-- front wave, overlapping the bottom of the log -->
+		<path d="M0 352 C 64 322, 120 322, 184 352 S 300 382, 364 352 S 456 322, 512 346 V512 H0 Z"
+			fill="#ffffff" opacity="0.92" />
+		<path d="M0 418 C 64 392, 120 392, 184 418 S 300 444, 364 418 S 456 392, 512 414"
+			fill="none" stroke="{{BG_BOTTOM}}" stroke-width="14" stroke-linecap="round" opacity="0.35" />
+	</g>
+</svg>

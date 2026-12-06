@@ -64,23 +64,23 @@ export default function ItemCarousel({
 	);
 
 	return (
-		<div className={classNames("roseal-item-carousel", className)}>
+		<div className={classNames("driftwood-item-carousel", className)}>
 			{currentScrollLeft > 0 && (
 				<button
 					type="button"
-					className="roseal-btn roseal-scroller previous"
+					className="driftwood-btn driftwood-scroller previous"
 					onClick={() => onChevronClick(true)}
 				>
-					<MdOutlineChevronLeft className="roseal-icon" />
+					<MdOutlineChevronLeft className="driftwood-icon" />
 				</button>
 			)}
 			{maxScrollLeft > currentScrollLeft && (
 				<button
 					type="button"
-					className="roseal-btn roseal-scroller next"
+					className="driftwood-btn driftwood-scroller next"
 					onClick={() => onChevronClick(false)}
 				>
-					<MdOutlineChevronRight className="roseal-icon" />
+					<MdOutlineChevronRight className="driftwood-icon" />
 				</button>
 			)}
 			<div

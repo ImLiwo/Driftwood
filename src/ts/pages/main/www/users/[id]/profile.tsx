@@ -396,8 +396,8 @@ export default {
 
 						const mobile = document.querySelector(".mobile-action .btn-join-game");
 
-						desktop.classList.add("roseal-disabled");
-						mobile?.classList.add("roseal-disabled");
+						desktop.classList.add("driftwood-disabled");
+						mobile?.classList.add("driftwood-disabled");
 
 						determineCanJoinUser({
 							userIdToFollow: profileUserId,
@@ -405,11 +405,11 @@ export default {
 						})
 							.then((data) => {
 								if (data.disabled) {
-									desktop.classList.add("roseal-grayscale");
-									mobile?.classList.add("roseal-grayscale");
+									desktop.classList.add("driftwood-grayscale");
+									mobile?.classList.add("driftwood-grayscale");
 								} else {
-									desktop.classList.remove("roseal-disabled");
-									mobile?.classList.remove("roseal-disabled");
+									desktop.classList.remove("driftwood-disabled");
+									mobile?.classList.remove("driftwood-disabled");
 								}
 								if (data.message) {
 									desktop.querySelector("button, span")!.textContent =
@@ -424,8 +424,8 @@ export default {
 							}*/
 							})
 							.catch(() => {
-								desktop.classList.remove("roseal-disabled");
-								mobile?.classList.remove("roseal-disabled");
+								desktop.classList.remove("driftwood-disabled");
+								mobile?.classList.remove("driftwood-disabled");
 							});
 					},
 				);
@@ -464,7 +464,7 @@ export default {
 					watchOnce(".profile-platform-container").then((content) => {
 						renderAfter(
 							<Thumbnail
-								containerClassName="roseal-valra"
+								containerClassName="driftwood-valra"
 								request={{
 									type: "Asset",
 									targetId: ROBLOX_IMAGE_ASSETS.gilbertDecal,

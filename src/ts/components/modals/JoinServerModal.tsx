@@ -18,7 +18,7 @@ import {
 	getServerInstanceData,
 } from "src/ts/helpers/requests/services/join";
 import { multigetPlacesByIds } from "src/ts/helpers/requests/services/places";
-import { getRobloxDataCenters } from "src/ts/helpers/requests/services/roseal";
+import { getRobloxDataCenters } from "src/ts/helpers/requests/services/driftwood";
 import { getRobloxCDNUrl } from "src/ts/utils/baseUrls";
 import { getDeviceMeta, getPlaceLauncherData } from "src/ts/utils/context";
 import {
@@ -94,7 +94,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 				return getFollowUserJoinData({
 					userIdToFollow: data.value.userId,
 					gameJoinAttemptId: crypto.randomUUID(),
-					joinOrigin: "RoSealFetchInfo",
+					joinOrigin: "DriftwoodFetchInfo",
 					overridePlatformType: deviceMeta?.platformType,
 				});
 			}
@@ -104,7 +104,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 					linkCode: data.value.linkCode,
 					accessCode: data.value.accessCode,
 					gameJoinAttemptId: crypto.randomUUID(),
-					joinOrigin: "RoSealFetchInfo",
+					joinOrigin: "DriftwoodFetchInfo",
 					overridePlatformType: deviceMeta.platformType,
 				});
 			}
@@ -113,7 +113,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 					placeId: data.value.placeId,
 					gameId: data.value.gameId,
 					gameJoinAttemptId: crypto.randomUUID(),
-					joinOrigin: "RoSealFetchInfo",
+					joinOrigin: "DriftwoodFetchInfo",
 					overridePlatformType: deviceMeta.platformType,
 				});
 			}
@@ -122,7 +122,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 					return tryGetServerJoinData(getMatchmadeServerData, {
 						placeId: data.value.placeId,
 						gameJoinAttemptId: crypto.randomUUID(),
-						joinOrigin: "RoSealFetchInfo",
+						joinOrigin: "DriftwoodFetchInfo",
 						overridePlatformType: deviceMeta.platformType,
 					});
 			}
@@ -423,7 +423,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 			})}
 		>
 			{shouldShowCard && (
-				<div className="game-card-container roseal-game-card-container">
+				<div className="game-card-container driftwood-game-card-container">
 					<a
 						className="game-card-link"
 						href={
@@ -459,7 +459,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 				<ul className="server-info-stats">
 					<li className="stat-item">
 						<span className="stat-icon">
-							<MdOutlineCloud className="roseal-icon" />
+							<MdOutlineCloud className="driftwood-icon" />
 						</span>
 						<span className="stat-text">
 							{getMessage(`joinModal.serverInfo.title.${joinedServerType}`)}
@@ -483,7 +483,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 							<span className="stat-icon">
 								<CountryFlag
 									code={dataCenter.location.country}
-									className="roseal-icon"
+									className="driftwood-icon"
 								/>
 							</span>
 							<span className="stat-text">
@@ -494,7 +494,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 					{startTime !== undefined && (
 						<li className="stat-item">
 							<span className="stat-icon">
-								<MdOutlineTimer className="roseal-icon" />
+								<MdOutlineTimer className="driftwood-icon" />
 							</span>
 							<Tooltip
 								includeContainerClassName={false}
@@ -514,7 +514,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 					{placeVersion !== undefined && (
 						<li className="stat-item">
 							<span className="stat-icon">
-								<MdOutlineHistory className="roseal-icon" />
+								<MdOutlineHistory className="driftwood-icon" />
 							</span>
 							<span className="stat-text">
 								{getMessage("joinModal.serverInfo.placeVersion.text", {
@@ -528,7 +528,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 						shouldShowRCCServerInfo && (
 							<li className="stat-item">
 								<span className="stat-icon">
-									<MdOutlineTVRemote className="roseal-icon" />
+									<MdOutlineTVRemote className="driftwood-icon" />
 								</span>
 								<span className="stat-text">
 									{getMessage("joinModal.serverInfo.rccChannel.text", {
@@ -541,7 +541,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 						<li className="stat-item">
 							<li className="stat-item">
 								<span className="stat-icon">
-									<MdOutlineComputer className="roseal-icon" />
+									<MdOutlineComputer className="driftwood-icon" />
 								</span>
 								<span className="stat-text">
 									{getMessage("joinModal.serverInfo.rccVersion.text", {
@@ -560,7 +560,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 		<SimpleModal
 			show={showModal.value}
 			size={showDownloadInstructions ? "lg" : "sm"}
-			className={classNames("roseal-join-modal", {
+			className={classNames("driftwood-join-modal", {
 				"is-instructions": showDownloadInstructions,
 			})}
 			data-join-type={data.value?.type}
@@ -614,7 +614,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 										joinButtonText: (contents: string) => (
 											<button
 												type="button"
-												className="roseal-btn text-underline"
+												className="driftwood-btn text-underline"
 												onClick={onRetryJoinBtnClick}
 											>
 												{contents}
@@ -681,7 +681,7 @@ export default function JoinServerModal({ data, resolveOnJoin }: JoinServerModal
 									{showDownload ? (
 										getMessage("joinModal.startup.button.download")
 									) : (
-										<MdOutlineProgressActivity className="roseal-icon" />
+										<MdOutlineProgressActivity className="driftwood-icon" />
 									)}
 								</Button>
 							</div>

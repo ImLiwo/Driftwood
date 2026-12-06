@@ -59,7 +59,7 @@ export function insertCSS(url: string) {
 	style.type = "text/css";
 	style.rel = "stylesheet";
 	if (import.meta.env.IS_DEV_WS_ACCESSIBLE) {
-		style.dataset.rosealdevRefresh = "CSS";
+		style.dataset.driftwooddevRefresh = "CSS";
 	}
 
 	if (document.body) {

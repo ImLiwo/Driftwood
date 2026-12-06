@@ -19,10 +19,10 @@ export function buildPagesPlugin(_requests: BuildPagesPluginArgs[], isDev?: bool
 	}));
 
 	return {
-		name: "roseal-build-pages",
+		name: "driftwood-build-pages",
 		setup: (build) => {
 			for (const request of requests) {
-				const namespace = `roseal-pages-replace-${request.importName}`;
+				const namespace = `driftwood-pages-replace-${request.importName}`;
 
 				build.onResolve(
 					{ filter: new RegExp(`^#pages/${request.importName}$`) },
@@ -47,7 +47,7 @@ export function buildPagesPlugin(_requests: BuildPagesPluginArgs[], isDev?: bool
 	};
 }
 
-export type RoSealPluginArgs = {
+export type DriftwoodPluginArgs = {
 	target: Target;
 	targetBase: TargetBase;
 	isDev: boolean;
@@ -55,10 +55,10 @@ export type RoSealPluginArgs = {
 	entrypoint: Env;
 };
 
-export default function rosealPlugins({ entrypoint }: RoSealPluginArgs): BunPlugin[] {
+export default function driftwoodPlugins({ entrypoint }: DriftwoodPluginArgs): BunPlugin[] {
 	return [
 		{
-			name: "roseal-plugin",
+			name: "driftwood-plugin",
 			setup: (build) => {
 				// replace @preact/signals with @preact/signals-core if it's not in main script
 				// because signals are cool, but we don't need preact in the background script/inject script
@@ -73,13 +73,13 @@ export default function rosealPlugins({ entrypoint }: RoSealPluginArgs): BunPlug
 
 				build.onResolve({ filter: /#i18n/ }, (args) => ({
 					path: args.path,
-					namespace: "roseal-i18n-replace",
+					namespace: "driftwood-i18n-replace",
 				}));
 
 				build.onLoad(
 					{
 						filter: /.*/,
-						namespace: "roseal-i18n-replace",
+						namespace: "driftwood-i18n-replace",
 					},
 					() =>
 						getI18nExport([entrypoint]).then((data) => ({

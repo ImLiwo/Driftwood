@@ -54,7 +54,7 @@ export default function Tooltip({
 		<BSTooltip
 			id={id!}
 			className={classNames(
-				"roseal-tooltip",
+				"driftwood-tooltip",
 				className,
 				state ? "in" : "out",
 				placement,

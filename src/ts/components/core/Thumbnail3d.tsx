@@ -40,7 +40,7 @@ export type Thumbnail3dProps = {
 export default function Thumbnail3d({
 	data,
 	containerClassName,
-	id = "roseal-thumbnail-3d-container",
+	id = "driftwood-thumbnail-3d-container",
 }: Thumbnail3dProps) {
 	const ref = useRef<HTMLSpanElement>(null);
 	const [thumbnail] = usePromise(async () => {
@@ -102,7 +102,7 @@ export default function Thumbnail3d({
 	return (
 		<span
 			id={id}
-			className={classNames(containerClassName, "roseal-thumbnail-3d-container", {
+			className={classNames(containerClassName, "driftwood-thumbnail-3d-container", {
 				shimmer: !thumbnail,
 			})}
 			ref={(el) => {

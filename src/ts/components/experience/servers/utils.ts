@@ -1,5 +1,5 @@
 import { regionNamesFormat, unitListFormat } from "src/ts/helpers/i18n/intlFormats";
-import type { RobloxDataCenterLocation } from "src/ts/helpers/requests/services/roseal";
+import type { RobloxDataCenterLocation } from "src/ts/helpers/requests/services/driftwood";
 
 export function getLocalizedRegionName(
 	location: RobloxDataCenterLocation,

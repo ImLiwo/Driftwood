@@ -138,14 +138,14 @@ export default function ChangeJoinPrivacyButton({ settings }: ChangeJoinPrivacyB
 				<li
 					id="join-privacy-switcher"
 					className={classNames("navbar-icon-item", {
-						"roseal-disabled": !settingValue || disabled,
+						"driftwood-disabled": !settingValue || disabled,
 					})}
 				>
 					<button type="button" className="btn-generic-navigation">
 						<span id="nav-join-privacy-icon" className="rbx-menu-item">
-							<type.icon className="roseal-icon" />
+							<type.icon className="driftwood-icon" />
 						</span>
-						<MdOutlinePlayArrow className="rbx-menu-item-corner roseal-icon" />
+						<MdOutlinePlayArrow className="rbx-menu-item-corner driftwood-icon" />
 					</button>
 				</li>
 			}
@@ -157,20 +157,20 @@ export default function ChangeJoinPrivacyButton({ settings }: ChangeJoinPrivacyB
 				</div>
 				<ul
 					className={classNames("nav-privacy-option-list", {
-						"roseal-disabled": loading,
+						"driftwood-disabled": loading,
 					})}
 				>
 					{applicableLevels.map((level) => (
 						<li key={level.type} className="privacy-option">
 							<button
-								className={classNames("roseal-btn privacy-option-btn", {
+								className={classNames("driftwood-btn privacy-option-btn", {
 									selected: settingValue === level.type,
 								})}
 								type="button"
 								onClick={() => onClick(level.type)}
 							>
 								<span className="nav-privacy-popover-icon">
-									<level.icon className="roseal-icon" />
+									<level.icon className="driftwood-icon" />
 								</span>
 								<span className="nav-privacy-popover-label">
 									{getMessage(

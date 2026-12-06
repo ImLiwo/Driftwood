@@ -51,7 +51,7 @@ export default function FriendCardTypes({
 			trigger="click"
 			placement="auto"
 			button={
-				<button type="button" className="card-connection-type roseal-btn">
+				<button type="button" className="card-connection-type driftwood-btn">
 					{icon && (
 						<div className="connection-type-icon-container" key={connectionType.id}>
 							{icon}
@@ -69,7 +69,7 @@ export default function FriendCardTypes({
 					<Tree
 						classes={{
 							placeholder: "drop-placeholder",
-							root: "types-selection rbx-scrollbar roseal-scrollbar",
+							root: "types-selection rbx-scrollbar driftwood-scrollbar",
 						}}
 						sort={false}
 						rootId={0}

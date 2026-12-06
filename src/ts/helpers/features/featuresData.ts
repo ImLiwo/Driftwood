@@ -49,11 +49,11 @@ import {
 	TRADING_NOTIFICATIONS_FEATURE_ID,
 	TRADING_NOTIFICATIONS_STORAGE_KEY,
 } from "src/ts/constants/trades";
-import { getRolimonsUrl, getRoSealUrl } from "src/ts/utils/baseUrls";
+import { getRolimonsUrl, getDriftwoodDataPermissionOrigin } from "src/ts/utils/baseUrls";
 import { getHomePageUrl } from "src/ts/utils/links";
 import { getDelayKey } from "src/ts/utils/misc";
 import type { FlagCall } from "../flags/flags";
-import type { SubscriptionTier } from "../requests/services/roseal";
+import type { SubscriptionTier } from "../requests/services/driftwood";
 
 export type FeatureType = "Regular" | "Beta" | "Experimental";
 
@@ -1139,7 +1139,7 @@ export const sections = [
 						},
 						permissions: {
 							required: {
-								origins: [`*://${getRoSealUrl("*", "/*")}`],
+								origins: [getDriftwoodDataPermissionOrigin()],
 							},
 						},
 					},
@@ -1180,7 +1180,7 @@ export const sections = [
 						},
 						permissions: {
 							required: {
-								origins: [`*://${getRoSealUrl("*", "/*")}`],
+								origins: [getDriftwoodDataPermissionOrigin()],
 							},
 						},
 						subfeatures: {
@@ -1338,7 +1338,7 @@ export const sections = [
 												},
 												permissions: {
 													required: {
-														origins: [`*://${getRoSealUrl("*", "/*")}`],
+														origins: [getDriftwoodDataPermissionOrigin()],
 													},
 												},
 											},
@@ -1351,7 +1351,7 @@ export const sections = [
 												},
 												permissions: {
 													required: {
-														origins: [`*://${getRoSealUrl("*", "/*")}`],
+														origins: [getDriftwoodDataPermissionOrigin()],
 													},
 												},
 											},
@@ -1364,7 +1364,7 @@ export const sections = [
 												},
 												permissions: {
 													required: {
-														origins: [`*://${getRoSealUrl("*", "/*")}`],
+														origins: [getDriftwoodDataPermissionOrigin()],
 													},
 												},
 											},
@@ -1421,7 +1421,7 @@ export const sections = [
 															permissions: {
 																required: {
 																	origins: [
-																		`*://${getRoSealUrl("*", "/*")}`,
+																		getDriftwoodDataPermissionOrigin(),
 																	],
 																},
 															},
@@ -3216,7 +3216,7 @@ export const sections = [
 					},
 					{
 						type: "Regular",
-						id: "rosealSettingsInDropdown",
+						id: "driftwoodSettingsInDropdown",
 						component: {
 							type: "Toggle",
 							defaultValue: true,
@@ -3418,7 +3418,7 @@ export const sections = [
 					disabled due to constraints
 					{
 						type: "Regular",
-						id: SYNC_ROSEAL_SETTINGS_FEATURE_ID,
+						id: SYNC_DRIFTWOOD_SETTINGS_FEATURE_ID,
 						component: {
 							type: "Toggle",
 							defaultValue: false,
@@ -4180,7 +4180,7 @@ for (const section of sections) {
 export { features };
 
 /*
-FOR ROSEAL WEBSITE
+FOR DRIFTWOOD WEBSITE
 const featureSections: {
 	id: string;
 	name: string;

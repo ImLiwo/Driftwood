@@ -69,7 +69,7 @@ export default function EventsContentTab({ universeId, pastEvents, count }: Even
 	}, [width]);
 
 	return (
-		<div className="roseal-events-container" ref={ref}>
+		<div className="driftwood-events-container" ref={ref}>
 			{hasAnyItems && (
 				<PillToggle
 					className="event-tabs-toggle"
@@ -86,7 +86,7 @@ export default function EventsContentTab({ universeId, pastEvents, count }: Even
 					className={classNames("virtual-event-game-details-container", {
 						hide: activeTab !== "current",
 					})}
-					id="roseal-current-events-container"
+					id="driftwood-current-events-container"
 				>
 					{count.value === 0 && (
 						<div className="section-content-off">
@@ -98,9 +98,9 @@ export default function EventsContentTab({ universeId, pastEvents, count }: Even
 					<div
 						className={classNames("virtual-event-game-details-container", {
 							hide: activeTab !== "past",
-							"roseal-disabled": loading,
+							"driftwood-disabled": loading,
 						})}
-						id="roseal-past-events-container"
+						id="driftwood-past-events-container"
 					>
 						<div className="stack">
 							<ul className="game-grid wide-game-tile-game-grid game-details-page-events-grid">

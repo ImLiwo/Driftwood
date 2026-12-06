@@ -34,7 +34,7 @@ export default function ItemConnectionsOwned({ itemType, itemId }: ItemConnectio
 		<>
 			<button
 				type="button"
-				className="item-connections-social-count roseal-btn"
+				className="item-connections-social-count driftwood-btn"
 				onClick={() => {
 					setShowModal(true);
 					setShownModalOnce(true);
@@ -54,7 +54,7 @@ export default function ItemConnectionsOwned({ itemType, itemId }: ItemConnectio
 					countNum: data.totalCount,
 				})}
 				onClose={() => setShowModal(false)}
-				className="connections-owned-modal roseal-scrollbar"
+				className="connections-owned-modal driftwood-scrollbar"
 				size="sm"
 				show={showModal}
 			>

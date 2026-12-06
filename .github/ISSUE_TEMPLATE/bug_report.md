@@ -3,7 +3,7 @@ name: Bug report
 about: Create a report to help us improve
 title: ''
 labels: 'bug'
-assignees: juliaoverflow
+assignees: ImLiwo
 
 ---
 
@@ -27,7 +27,7 @@ If applicable, add screenshots to help explain your problem.
  - OS: [e.g. Windows 11]
  - Browser: [e.g. chrome, firefox]
  - Browser version: [e.g. 134.0.1]
- - RoSeal Version: [e.g. 2.0.0]
+ - Driftwood Version: [e.g. 3.0.0]
  - Extension store you installed from: [e.g. chrome, firefox, edge]
 
 **Additional context**

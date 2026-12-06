@@ -45,7 +45,7 @@ export default function RobuxView({
 	return priceInRobux || isForSale ? (
 		priceInRobux || showZero ? (
 			<span
-				className={classNames("roseal-robux-view", containerClassName, {
+				className={classNames("driftwood-robux-view", containerClassName, {
 					"align-robux": alignCenter,
 				})}
 			>
@@ -69,7 +69,7 @@ export default function RobuxView({
 			</span>
 		) : (
 			<span
-				className={classNames("roseal-robux-view-free", containerClassName, {
+				className={classNames("driftwood-robux-view-free", containerClassName, {
 					text: largeText,
 					"text-free": !useTextRobuxForFree,
 					"text-robux": useTextRobuxForFree && !largeText,
@@ -79,7 +79,7 @@ export default function RobuxView({
 			</span>
 		)
 	) : (
-		<span className={classNames("text-label roseal-robux-view-offsale", containerClassName)}>
+		<span className={classNames("text-label driftwood-robux-view-offsale", containerClassName)}>
 			<span className="text-overflow font-caption-body">
 				{getMessage(`saleStatus.offsale.${short ? "short" : "long"}`)}
 			</span>

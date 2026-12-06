@@ -108,7 +108,7 @@
     }
 }
 
-[data-rosealfe-cssfixes] {
+[data-driftwoodfe-cssfixes] {
     .bundle-items ul {
         display: flex;
         flex-wrap: wrap;
@@ -209,7 +209,7 @@
     }
 }
 
-#roseal-sale-timer {
+#driftwood-sale-timer {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -222,26 +222,26 @@
 }
 
 .dropdown-menu:has(#delete-item) {
-    #roseal-delete-item-li {
+    #driftwood-delete-item-li {
         display: none;
     }
 }
 
 .dynamic-floor-info-text {
-    .roseal-icon {
+    .driftwood-icon {
         width: 16px;
         height: 16px;
         color: var(--RS_ICON-COLOR);
     }
 }
 
-[data-rosealfe-imageresolutionoverride] {
+[data-driftwoodfe-imageresolutionoverride] {
     .thumbnail-2d-container {
         height: 100%;
         aspect-ratio: 1 / 1;
     }
 }
-.roseal-item-owned {
+.driftwood-item-owned {
     cursor: pointer;
     .menu-open-btn {
         margin-left: 0.4em;
@@ -270,16 +270,16 @@
 }
 
 #offsale-since-date {
-    .roseal-robux-view {
+    .driftwood-robux-view {
         vertical-align: bottom;
     }
 }
 
-#roseal-sale-universes-text.has-experiences {
+#driftwood-sale-universes-text.has-experiences {
     cursor: pointer;
 }
 
-#roseal-sale-universes {
+#driftwood-sale-universes {
     display: flex;
     row-gap: 10px;
     column-gap: 8px;
@@ -336,7 +336,7 @@
         float: right;
         width: 40px;
         height: 40px;
-        .roseal-icon {
+        .driftwood-icon {
             color: var(--RS_ICON-COLOR);
             width: 30px;
             height: 30px;
@@ -417,7 +417,7 @@
         display: inline-flex;
         gap: 2px;
 
-        .roseal-icon {
+        .driftwood-icon {
             width: 1em;
             height: 1em;
         }

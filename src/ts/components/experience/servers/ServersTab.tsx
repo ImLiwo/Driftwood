@@ -12,7 +12,7 @@ import {
 	getUserRobuxAmount,
 } from "src/ts/helpers/requests/services/account";
 import { multigetLatestAssetsVersions } from "src/ts/helpers/requests/services/assets";
-import { getRobloxDataCenters } from "src/ts/helpers/requests/services/roseal";
+import { getRobloxDataCenters } from "src/ts/helpers/requests/services/driftwood";
 import {
 	getClientVersion,
 	getUserEnrollmentChannel,
@@ -396,7 +396,7 @@ export default function ServersTabContent(data: ServersTabContentProps) {
 			}}
 		>
 			{hasSeenTab && (
-				<div id="roseal-running-game-instances-container">
+				<div id="driftwood-running-game-instances-container">
 					{authenticatedUser ? (
 						<>
 							<ChannelVersionWarning />

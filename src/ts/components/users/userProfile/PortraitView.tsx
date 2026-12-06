@@ -30,7 +30,7 @@ export default function UserPortraitView({ userId, buttons }: UserPortraitViewPr
 			{createPortal(
 				<button
 					type="button"
-					className="toggle-thumbnail-type-btn roseal-user-profile-btn foundation-web-button"
+					className="toggle-thumbnail-type-btn driftwood-user-profile-btn foundation-web-button"
 					onClick={() => {
 						setShowPortrait(!showPortrait);
 					}}

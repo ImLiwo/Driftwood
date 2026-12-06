@@ -449,7 +449,7 @@ export default {
 					url.searchParams.get("privateServersTab") === "SharedPrivateServers"
 				) {
 					url.searchParams.set("privateServersTab", "OtherPrivateServers");
-					url.searchParams.set("rosealPrivateServersTab", "SharedPrivateServers");
+					url.searchParams.set("driftwoodPrivateServersTab", "SharedPrivateServers");
 					if (!url.searchParams.get("cursor")) {
 						url.searchParams.set("cursor", `1_${targetUserId}_0`);
 					}
@@ -465,7 +465,7 @@ export default {
 				if (
 					url.hostname === getRobloxUrl("games") &&
 					url.pathname === "/v1/private-servers/my-private-servers" &&
-					url.searchParams.get("rosealPrivateServersTab") === "SharedPrivateServers"
+					url.searchParams.get("driftwoodPrivateServersTab") === "SharedPrivateServers"
 				) {
 					const data = (await res.json()) as ListUserPrivateServersResponse;
 					let shouldEndCursor = false;

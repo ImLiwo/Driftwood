@@ -181,9 +181,9 @@ export default {
 		checks.push(
 			featureValueIs("viewInventoryItemObtainedDate", true, () =>
 				watch(
-					".item-details-info-header .item-owned:not(.roseal-item-owned)",
+					".item-details-info-header .item-owned:not(.driftwood-item-owned)",
 					(ownedBtn) => {
-						ownedBtn.classList.add("roseal-item-owned");
+						ownedBtn.classList.add("driftwood-item-owned");
 						ownedBtn.addEventListener("click", (e) => {
 							if (
 								!e.isTrusted ||
@@ -514,7 +514,7 @@ export default {
 		checks.push(
 			featureValueIs("viewOwnedAvatarItemPrice", true, () => {
 				watch(".item-details-creator-container .item-owned", (owned) => {
-					if (owned.getAttribute("data-has-roseal-price")) return;
+					if (owned.getAttribute("data-has-driftwood-price")) return;
 
 					const container = owned
 						.closest("#item-details-container")
@@ -524,7 +524,7 @@ export default {
 					}
 
 					const priceId = crypto.randomUUID();
-					owned.setAttribute("data-has-roseal-price", priceId);
+					owned.setAttribute("data-has-driftwood-price", priceId);
 
 					const firstLine = container.querySelector<HTMLElement>(".item-first-line");
 					if (!firstLine) {
@@ -696,10 +696,10 @@ export default {
 				const _signal = signal(false);
 
 				return watch("#favorites-button .tooltip-container", (el) => {
-					if (el.hasAttribute("roseal-item-favorited-date-container")) {
+					if (el.hasAttribute("driftwood-item-favorited-date-container")) {
 						return;
 					}
-					el.setAttribute("roseal-item-favorited-date-container", "");
+					el.setAttribute("driftwood-item-favorited-date-container", "");
 
 					const icon = el.querySelector<HTMLElement>("#favorite-icon");
 					if (!icon) return;
@@ -845,7 +845,7 @@ export default {
 				getLangNamespace("Feature.ItemModel").then((itemModel) => {
 					const message = itemModel["Label.InExperienceOnly"];
 					return watch(
-						".item-first-line:not(#roseal-sale-universes-text)",
+						".item-first-line:not(#driftwood-sale-universes-text)",
 						(firstLine) => {
 							if (firstLine.textContent === message) {
 								renderAsContainer(

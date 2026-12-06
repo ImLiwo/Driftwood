@@ -33,6 +33,7 @@ export const REFERENCE_ICONS_REGEX = /^\/reference\/icons$/i;
 export const MARKETPLACE_ITEM_PRICING_REGEX = /^\/marketplace-item-pricing$/i;
 export const TRENDING_SEARCHES_REGEX = /^\/trending-searches$/i;
 export const ACCOUNT_SHENANIGANS_REGEX = /^\/account-shenanigans$/i;
+export const DRIFTWOOD_JOIN_REGEX = /^\/driftwood\/join\/?$/i;
 export const NO_SEALS_REGEX = /^\/no-seals$/i;
 export const SEALS_REGEX = /^\/seals$/i;
 export const BUY_ROBUX_REGEX = /^\/upgrades\/robux$/i;

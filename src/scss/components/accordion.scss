@@ -1,4 +1,4 @@
-.roseal-accordion .card {
+.driftwood-accordion .card {
     &:has(.show) .card-header .accordion-arrow,
     &:has(.collapsing[style*="height"]) .card-header .accordion-arrow {
         transform: rotate(180deg);

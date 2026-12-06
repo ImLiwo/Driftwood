@@ -14,7 +14,7 @@ import { getAssetTypeData } from "src/ts/utils/itemTypes";
 import {
 	getGeneralReportAbuseLink,
 	getGeneralReportAbuseLinkV2,
-	getRoSealSettingsLink,
+	getDriftwoodSettingsLink,
 } from "src/ts/utils/links";
 import Button from "../core/Button";
 import AgentMentionContainer from "../core/items/AgentMentionContainer";
@@ -341,9 +341,9 @@ export default function ItemBlockedScreen({
 							type="button"
 							onMouseLeave={() => setUseHoverEffect(false)}
 							onClick={() => setUseHoverEffect(true)}
-							className="hide-preview-image-btn roseal-btn"
+							className="hide-preview-image-btn driftwood-btn"
 						>
-							<MdOutlineVisibility className="roseal-icon" />
+							<MdOutlineVisibility className="driftwood-icon" />
 						</button>
 					</Thumbnail>
 					<div className="blocked-preview-names">
@@ -394,7 +394,7 @@ export default function ItemBlockedScreen({
 					{getMessage(`item.viewBlocked.footer.${translationPrefix}.${blockedType}`, {
 						keyword: <span className="blocked-keyword">{keywords[0]}</span>,
 						settingsLink: (contents: string) => (
-							<a href={getRoSealSettingsLink("blocked_items")} className="text-link">
+							<a href={getDriftwoodSettingsLink("blocked_items")} className="text-link">
 								{contents}
 							</a>
 						),

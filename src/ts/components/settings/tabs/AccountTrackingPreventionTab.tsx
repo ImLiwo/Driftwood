@@ -295,7 +295,7 @@ export default function AccountTrackingPreventionTab() {
 											)}
 										</p>
 									)}
-									<ul className="experiences-list roseal-scrollbar">
+									<ul className="experiences-list driftwood-scrollbar">
 										{studioPlaces?.map((place) => (
 											<li key={place.placeId} className="experience-item">
 												<div className="experience-container dynamic-overflow-container">

@@ -20,7 +20,7 @@ import {
 	type Target,
 	type TargetBase,
 } from "./constants.ts";
-import rosealPlugins from "./plugins/rosealPlugins.ts";
+import driftwoodPlugins from "./plugins/driftwoodPlugins.ts";
 
 export const CONTENT_SECURITY_POLICY_HEADER_NAME = "content-security-policy";
 
@@ -143,8 +143,8 @@ export function transformManifest({
 	}
 
 	if (manifest.beta && !isDev) {
-		manifest.short_name = "RoSeal BETA";
-		manifest.name = "RoSeal BETA";
+		manifest.short_name = "Driftwood BETA";
+		manifest.name = "Driftwood BETA";
 	}
 
 	if (targetBase !== "firefox") {
@@ -211,7 +211,7 @@ export function transformManifest({
 				if (!isDev) {
 					if (manifest.beta) {
 						id = manifest.browser_specific_settings.firefox?.beta_id;
-						updateUrl = manifest.browser_specific_settings.firefox?.beta_id;
+						updateUrl = manifest.browser_specific_settings.firefox?.beta_update_url;
 					} else {
 						id = manifest.browser_specific_settings.firefox?.id;
 					}
@@ -334,7 +334,7 @@ export function getBuildOptions({
 		entrypoints: [entrypoint],
 		banner: isDev ? undefined : banner,
 		plugins: [
-			...rosealPlugins({
+			...driftwoodPlugins({
 				target,
 				targetBase,
 				isDev,
@@ -348,7 +348,7 @@ export function getBuildOptions({
 		format: getEntrypointName(entrypoint) === "inject" ? "iife" : "esm",
 		// DEV BUG: setting minify to false will use development packages...
 		// there's a bug with react-bootstrap v1 that will cause animations from Modals and Tooltips to
-		// stack overflow with getComputedStyles. RoSeal v1 did not have this bug because it always used
+		// stack overflow with getComputedStyles. Driftwood v1 did not have this bug because it always used
 		// production packages with esm.sh.
 		minify: true,
 		// Bun sourcemaps are currently garbage. References the incorrect lines and columns

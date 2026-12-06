@@ -32,7 +32,7 @@ export default function JoinServerDebugPanel() {
 			channelName: TEST_RCC_CHANNEL_NAME,
 			overridePlatformType: deviceMeta.platformType,
 			gameJoinAttemptId: crypto.randomUUID(),
-			joinOrigin: "RoSealFetchInfo",
+			joinOrigin: "DriftwoodFetchInfo",
 		}).then((data) => {
 			return data.statusCode === JoinServerStatusCode.ChannelMismatch;
 		});
@@ -230,7 +230,7 @@ export default function JoinServerDebugPanel() {
 									placeId,
 									gameId: serverId,
 									overridePlatformType: deviceMeta?.platformType,
-									joinOrigin: "RoSealFetchInfo",
+									joinOrigin: "DriftwoodFetchInfo",
 									gameJoinAttemptId: crypto.randomUUID(),
 								},
 								100,
@@ -246,7 +246,7 @@ export default function JoinServerDebugPanel() {
 									placeId,
 									channelName,
 									overridePlatformType: deviceMeta?.platformType,
-									joinOrigin: "RoSealFetchInfo",
+									joinOrigin: "DriftwoodFetchInfo",
 									gameJoinAttemptId: crypto.randomUUID(),
 								},
 								100,
@@ -281,7 +281,7 @@ export default function JoinServerDebugPanel() {
 						<h3>{getMessage("experience.servers.joinDebug.data.title")}</h3>
 					</div>
 					{serverData?.data && (
-						<ul className="roseal-server-info">
+						<ul className="driftwood-server-info">
 							<li className="server-id-info server-info">
 								<span className="info-label">
 									{getMessage("experience.servers.joinDebug.data.serverId")}

@@ -65,7 +65,7 @@ export default function MutualsTab({ userId }: MutualsTabProps) {
 			{hasAnyItems && (
 				<AvatarCardList
 					className={classNames({
-						"roseal-disabled": loading,
+						"driftwood-disabled": loading,
 					})}
 				>
 					{items.map((item) => (

@@ -46,9 +46,9 @@ export default function ExperienceTestPilotSettings({
 					type={selectedProgram ? "growth" : "control"}
 				>
 					{selectedProgram ? (
-						<MdOutlineExperiment className="roseal-icon" />
+						<MdOutlineExperiment className="driftwood-icon" />
 					) : (
-						<MdOutlineScienceOff className="roseal-icon" />
+						<MdOutlineScienceOff className="driftwood-icon" />
 					)}
 				</Button>
 			}

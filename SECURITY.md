@@ -2,4 +2,4 @@
 
 ## Reporting a Vulnerability
 
-Please report vulnerabilties through the email address mailto:security@roseal.live
+Please report vulnerabilities privately through GitHub: open the [Security tab](https://github.com/ImLiwo/Driftwood/security) of this repository and choose **Report a vulnerability**.

@@ -36,7 +36,7 @@
             transform: translateY(0);
         }
 
-        .roseal-icon {
+        .driftwood-icon {
             width: 30px;
             height: 30px;
             color: var(--RS_ICON-COLOR);
@@ -116,7 +116,7 @@
     }
 }
 
-@keyframes roseal-ripple-effect {
+@keyframes driftwood-ripple-effect {
     from {
         transform: scale(0);
         opacity: 0.4;
@@ -126,16 +126,16 @@
         opacity: 0;
     }
 }
-.roseal-ripple-container {
+.driftwood-ripple-container {
     position: relative;
     overflow: hidden;
 }
 
-.roseal-ripple-effect {
+.driftwood-ripple-effect {
     position: absolute;
     border-radius: 50%;
     transform: scale(0);
-    animation: roseal-ripple-effect 600ms cubic-bezier(0.4, 0, 0.2, 1);
+    animation: driftwood-ripple-effect 600ms cubic-bezier(0.4, 0, 0.2, 1);
     background-color: rgba(255, 255, 255, 0.6);
     pointer-events: none;
 }

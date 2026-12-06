@@ -10,7 +10,7 @@ import {
 import { SEAL_EMOJI_COMPONENT } from "src/ts/constants/preact";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import type { Agent } from "src/ts/helpers/requests/services/assets";
-import { getRoSealSettingsLink } from "src/ts/utils/links";
+import { getDriftwoodSettingsLink } from "src/ts/utils/links";
 import SimpleModal from "../core/modal/SimpleModal";
 import useStorage from "../hooks/useStorage";
 
@@ -107,7 +107,7 @@ export default function BlockCreatorButton({ type, id }: BlockCreatorButtonProps
 				{getMessage(`${translationPrefix}.body`, {
 					settingsLink: (contents: string) => (
 						<a
-							href={getRoSealSettingsLink(`blocked_items_${showWarning}ed`)}
+							href={getDriftwoodSettingsLink(`blocked_items_${showWarning}ed`)}
 							target="_blank"
 							rel="noreferrer"
 							className="text-link"
@@ -118,7 +118,7 @@ export default function BlockCreatorButton({ type, id }: BlockCreatorButtonProps
 				})}
 			</SimpleModal>
 			{!isCreatorAllowed && (
-				<li id="block-item-creator-btn" className="roseal-menu-item">
+				<li id="block-item-creator-btn" className="driftwood-menu-item">
 					<button
 						id="block-creator-btn"
 						type="button"
@@ -137,7 +137,7 @@ export default function BlockCreatorButton({ type, id }: BlockCreatorButtonProps
 				</li>
 			)}
 			{!isCreatorBlocked && (
-				<li id="allow-item-creator-btn" className="roseal-menu-item">
+				<li id="allow-item-creator-btn" className="driftwood-menu-item">
 					<button
 						id="allow-creator-btn"
 						type="button"

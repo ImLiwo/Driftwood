@@ -2,7 +2,30 @@ import { error } from "../utils/console";
 import { invokeMessage } from "./communication/background";
 
 export const storage = browser?.storage?.[import.meta.env.BASE_STORAGE_TYPE];
-export const LOCALSTORAGE_PREFIX = "roseal.";
+export const LOCALSTORAGE_PREFIX = "driftwood.";
+
+const LEGACY_LOCALSTORAGE_PREFIX = "roseal.";
+
+// Copies values RoSeal stored in the page's localStorage over to Driftwood's prefix, once
+export function migrateLegacyLocalStorage() {
+	try {
+		const ls = globalThis.localStorage;
+		const legacyKeys: string[] = [];
+		for (let i = 0; i < ls.length; i++) {
+			const key = ls.key(i);
+			if (key?.startsWith(LEGACY_LOCALSTORAGE_PREFIX)) legacyKeys.push(key);
+		}
+
+		for (const key of legacyKeys) {
+			const newKey = `${LOCALSTORAGE_PREFIX}${key.slice(LEGACY_LOCALSTORAGE_PREFIX.length)}`;
+			const value = ls.getItem(key);
+			if (value !== null && ls.getItem(newKey) === null) {
+				ls.setItem(newKey, value);
+			}
+			ls.removeItem(key);
+		}
+	} catch {}
+}
 
 export function getLocalStorageKey(key: string) {
 	return `${LOCALSTORAGE_PREFIX}${key}`;

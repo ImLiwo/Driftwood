@@ -32,7 +32,7 @@ export default function OptionContent({
 	return (
 		<a
 			className={classNames("menu-option-content", active, className, {
-				"roseal-menu-secondary-option-content": isSecondary,
+				"driftwood-menu-secondary-option-content": isSecondary,
 				active,
 			})}
 			href={useHash && id ? `#${id}` : undefined}

@@ -115,7 +115,7 @@ export default {
 					<>
 						{roles?.data.find((role) => role.group.id === groupId.value)?.role.rank ===
 							255 && (
-							<li id="create-event-li" className="roseal-menu-item">
+							<li id="create-event-li" className="driftwood-menu-item">
 								<a
 									id="create-event-btn"
 									href={getListCreationsLink(undefined, groupId.value)}
@@ -276,7 +276,7 @@ export default {
 			});
 
 			watch<HTMLAnchorElement>(
-				".groups-list .group-cards:not(.roseal-scrollbar) li a, group-card .card-item, [group-react-groups-list] .groups-list-item",
+				".groups-list .group-cards:not(.driftwood-scrollbar) li a, group-card .card-item, [group-react-groups-list] .groups-list-item",
 				(group) => {
 					group.addEventListener(
 						"click",
@@ -320,7 +320,7 @@ export default {
 
 				const userId = Number.parseInt(parsedUserId, 10);
 
-				btn.classList.add("roseal-disabled");
+				btn.classList.add("driftwood-disabled");
 				getDeviceMeta().then((data) =>
 					determineCanJoinUser({
 						userIdToFollow: userId,
@@ -332,12 +332,12 @@ export default {
 							}
 
 							if (data.disabled) {
-								btn.classList.add("roseal-grayscale");
+								btn.classList.add("driftwood-grayscale");
 							} else {
-								btn.classList.remove("roseal-disabled");
+								btn.classList.remove("driftwood-disabled");
 							}
 						})
-						.catch(() => btn.classList.remove("roseal-disabled")),
+						.catch(() => btn.classList.remove("driftwood-disabled")),
 				);
 			});
 		});

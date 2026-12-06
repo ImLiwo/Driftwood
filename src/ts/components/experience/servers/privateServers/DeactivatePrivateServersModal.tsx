@@ -14,7 +14,7 @@ export default function DeactivatePrivateServersModal({
 }: DeactivatePrivateServersModalProps) {
 	return (
 		<SimpleModal
-			className="roseal-deactivate-private-servers-modal"
+			className="driftwood-deactivate-private-servers-modal"
 			title={getMessage("experience.servers.deactivatePrivateServersModal.title", {
 				sealEmoji: SEAL_EMOJI_COMPONENT,
 			})}

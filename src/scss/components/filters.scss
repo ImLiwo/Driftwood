@@ -1,38 +1,38 @@
-.roseal-filters-container,
+.driftwood-filters-container,
 #games-carousel-page .filters-container,
 #game-carousel-web-app .filters-container,
 .catalog-search-options-top-bar {
     .filter-color-options-container {
-        .roseal-icon {
+        .driftwood-icon {
             color: var(--RS_SUCCESS-COLOR);
             width: 32px;
             height: 32px;
         }
 
-        .filter-option > div:not(.roseal-color-group) {
+        .filter-option > div:not(.driftwood-color-group) {
             flex-grow: 1;
         }
     }
     .filter-multi-options-container {
-        .filter-option.selected-option .roseal-icon {
+        .filter-option.selected-option .driftwood-icon {
             color: var(--RS_SUCCESS-COLOR);
         }
-        .roseal-icon {
+        .driftwood-icon {
             height: 24px;
             width: 24px;
         }
     }
 
-    .has-roseal-btn {
+    .has-driftwood-btn {
         flex-direction: column !important;
 
-        .roseal-btn {
+        .driftwood-btn {
             margin-left: auto;
             font-size: 12px;
         }
     }
 }
-.roseal-filters-container {
+.driftwood-filters-container {
     display: flex;
     flex-direction: column;
     gap: 4px;
@@ -260,7 +260,7 @@
     }
 }
 
-.roseal-filter-item {
+.driftwood-filter-item {
     .filter-display-text {
         max-width: 200px;
     }

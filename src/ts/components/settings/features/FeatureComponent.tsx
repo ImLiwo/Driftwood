@@ -27,7 +27,7 @@ export function FeatureComponent({
 	const className = classNames("feature-component", {
 		"with-toggle":
 			component.type === "DropdownWithToggle" || component.type === "InputWithToggle",
-		"roseal-disabled": featureValueEnabled === undefined,
+		"driftwood-disabled": featureValueEnabled === undefined,
 	});
 
 	return (

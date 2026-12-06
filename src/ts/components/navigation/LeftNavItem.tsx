@@ -28,7 +28,7 @@ export default function LeftNavItem({
 	return (
 		<li
 			key={id}
-			className={classNames("roseal-left-nav-item", {
+			className={classNames("driftwood-left-nav-item", {
 				active: isActive,
 			})}
 		>

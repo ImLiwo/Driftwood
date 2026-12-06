@@ -36,7 +36,7 @@ export default function AvatarItemListedList({
 		<li className="list-item-container">
 			<button
 				type="button"
-				className={classNames("roseal-btn list-item", {
+				className={classNames("driftwood-btn list-item", {
 					"is-added": isAdded,
 				})}
 				onClick={() => {
@@ -84,9 +84,9 @@ export default function AvatarItemListedList({
 					})}
 				>
 					{isAdded ? (
-						<MdOutlineCheckBox className="roseal-icon" />
+						<MdOutlineCheckBox className="driftwood-icon" />
 					) : (
-						<MdOutlineCheckBoxOutlineBlank className="roseal-icon" />
+						<MdOutlineCheckBoxOutlineBlank className="driftwood-icon" />
 					)}
 				</div>
 			</button>

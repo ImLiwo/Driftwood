@@ -357,11 +357,11 @@ export default {
 				if (
 					url.hostname === getRobloxUrl("avatar") &&
 					url.pathname.match(/^\/v1\/avatar-inventory$/) &&
-					url.searchParams.get("sortOption")?.startsWith("rosealAssetType_")
+					url.searchParams.get("sortOption")?.startsWith("driftwoodAssetType_")
 				) {
 					const assetTypeIdStr = url.searchParams
 						.get("sortOption")
-						?.split("rosealAssetType_")?.[1];
+						?.split("driftwoodAssetType_")?.[1];
 
 					if (!assetTypeIdStr) return;
 
@@ -438,13 +438,13 @@ export default {
 			]);
 
 			overrideRobloxMessages("Feature.Avatar", {
-				"RoSeal.Eyebrows": eyeBrowsMessage,
-				"RoSeal.Eyelashes": eyeLashesMessage,
-				"RoSeal.MoodAnimation": moodAnimationMessage,
-				"RoSeal.DynamicHeads": dynamicHeadsMessage,
-				"RoSeal.Body": bodyMessage,
-				"RoSeal.BodyParts": bodyPartsMessage,
-				"RoSeal.Head": headMessage,
+				"Driftwood.Eyebrows": eyeBrowsMessage,
+				"Driftwood.Eyelashes": eyeLashesMessage,
+				"Driftwood.MoodAnimation": moodAnimationMessage,
+				"Driftwood.DynamicHeads": dynamicHeadsMessage,
+				"Driftwood.Body": bodyMessage,
+				"Driftwood.BodyParts": bodyPartsMessage,
+				"Driftwood.Head": headMessage,
 			});
 
 			const handleTabs = (tabs: (Category | CategoryRow)[]) => {
@@ -507,43 +507,43 @@ export default {
 							menuType: "Nested",
 							categoryRows: [
 								{
-									title: "RoSeal.Head",
+									title: "Driftwood.Head",
 									name: "Head",
 									subCategoryMenu: [
 										dynamicHeads,
 										hairAccessory,
 										{
 											name: "Eyebrows",
-											label: "RoSeal.Eyebrows",
+											label: "Driftwood.Eyebrows",
 											avatarInventoryRequest: {
-												sortOption: `rosealAssetType_${eyeBrowsType?.assetTypeId}`,
+												sortOption: `driftwoodAssetType_${eyeBrowsType?.assetTypeId}`,
 											},
 										},
 										{
 											name: "Eyelashes",
-											label: "RoSeal.Eyelashes",
+											label: "Driftwood.Eyelashes",
 											avatarInventoryRequest: {
-												sortOption: `rosealAssetType_${eyeLashesType?.assetTypeId}`,
+												sortOption: `driftwoodAssetType_${eyeLashesType?.assetTypeId}`,
 											},
 										},
 										{
 											name: "MoodAnimation",
-											label: "RoSeal.MoodAnimation",
+											label: "Driftwood.MoodAnimation",
 											avatarInventoryRequest: {
-												sortOption: `rosealAssetType_${moodAnimationType?.assetTypeId}`,
+												sortOption: `driftwoodAssetType_${moodAnimationType?.assetTypeId}`,
 											},
 										},
 										{
 											name: "DynamicHeadsAsset",
-											label: "RoSeal.DynamicHeads",
+											label: "Driftwood.DynamicHeads",
 											avatarInventoryRequest: {
-												sortOption: `rosealAssetType_${dynamicHeadsType?.assetTypeId}`,
+												sortOption: `driftwoodAssetType_${dynamicHeadsType?.assetTypeId}`,
 											},
 										},
 									],
 								},
 								{
-									title: "RoSeal.BodyParts",
+									title: "Driftwood.BodyParts",
 									name: "BodyParts",
 									subCategoryMenu: [
 										leftArms,
@@ -554,9 +554,9 @@ export default {
 									],
 								},
 								{
-									title: "RoSeal.Body",
+									title: "Driftwood.Body",
 									name: "Body",
-									label: "RoSeal.Body",
+									label: "Driftwood.Body",
 									subCategoryMenu: [scales, skinColor],
 								},
 							],
@@ -642,9 +642,9 @@ export default {
 			]);
 
 			overrideRobloxMessages("Feature.Avatar", {
-				"RoSeal.Lists": listsMessage,
-				"RoSeal.Unsorted": unsortedMessage,
-				"RoSeal.Unnamed": unnamedMessage,
+				"Driftwood.Lists": listsMessage,
+				"Driftwood.Unsorted": unsortedMessage,
+				"Driftwood.Unnamed": unnamedMessage,
 			});
 
 			let categoryToSet: CategoryRow | Category | undefined;
@@ -748,23 +748,23 @@ export default {
 
 				const categoryObj: Category = {
 					active: false,
-					label: "RoSeal.Lists",
+					label: "Driftwood.Lists",
 					name: "Lists",
 					tabType: "Assets",
 					menuType: "Nested",
 					categoryRows: [],
 					avatarInventoryRequest: {
-						sortOption: "rosealLists_allLists",
+						sortOption: "driftwoodLists_allLists",
 					},
 				};
 
 				const categoryRowObj: CategoryRow = {
-					title: "RoSeal.Lists",
+					title: "Driftwood.Lists",
 					name: "Lists",
 					tabType: "Assets",
 					subCategoryMenu: [],
 					avatarInventoryRequest: {
-						sortOption: "rosealLists_allLists",
+						sortOption: "driftwoodLists_allLists",
 					},
 				};
 
@@ -773,7 +773,7 @@ export default {
 				let shouldUseCategory = false;
 
 				for (const list of newData.lists) {
-					const id = list.name ? `RoSeal.Lists.${list.id}` : "RoSeal.Unnamed";
+					const id = list.name ? `Driftwood.Lists.${list.id}` : "Driftwood.Unnamed";
 					if (list.name) overrideObj[id] = list.name;
 
 					if (list.type === "Group") {
@@ -781,24 +781,24 @@ export default {
 
 						const subCategoryMenus: SubcategoryMenu[] = [];
 						for (const item of list.items) {
-							const id = `RoSeal.Lists.${item.id}`;
+							const id = `Driftwood.Lists.${item.id}`;
 							overrideObj[id] = item.name;
 
 							subCategoryMenus.push({
 								label: id,
 								name: item.id,
 								avatarInventoryRequest: {
-									sortOption: `rosealList_${item.id}`,
+									sortOption: `driftwoodList_${item.id}`,
 								},
 							});
 						}
 
 						categoryObj.categoryRows.push({
-							title: list.isDefault ? "RoSeal.Unsorted" : id,
+							title: list.isDefault ? "Driftwood.Unsorted" : id,
 							name: list.id,
 							subCategoryMenu: subCategoryMenus,
 							avatarInventoryRequest: {
-								sortOption: `rosealList_${list.id}`,
+								sortOption: `driftwoodList_${list.id}`,
 							},
 						});
 					} else {
@@ -806,14 +806,14 @@ export default {
 							label: id,
 							name: list.id,
 							avatarInventoryRequest: {
-								sortOption: `rosealList_${list.id}`,
+								sortOption: `driftwoodList_${list.id}`,
 							},
 						});
 					}
 				}
 
 				if (!shouldUseCategory) {
-					categoryRowObj.label = "RoSeal.Lists";
+					categoryRowObj.label = "Driftwood.Lists";
 					delete categoryRowObj.title;
 				}
 
@@ -839,9 +839,9 @@ export default {
 				if (
 					url.hostname === getRobloxUrl("avatar") &&
 					url.pathname.match(/^\/v1\/avatar-inventory$/) &&
-					url.searchParams.get("sortOption")?.startsWith("rosealList_")
+					url.searchParams.get("sortOption")?.startsWith("driftwoodList_")
 				) {
-					const listId = url.searchParams.get("sortOption")?.split("rosealList_")?.[1];
+					const listId = url.searchParams.get("sortOption")?.split("driftwoodList_")?.[1];
 					if (!listId) return;
 
 					const pageTokenStr = url.searchParams.get("pageToken") ?? undefined;

@@ -15,7 +15,7 @@ import { getRobloxUrl } from "src/ts/utils/baseUrls";
 import { assetTypes } from "src/ts/utils/itemTypes";
 import { AVATAR_MARKETPLACE_REGEX } from "src/ts/utils/regex";
 
-const ROSEAL_CUSTOM_CATEGORY_ID = 12252022;
+const DRIFTWOOD_CUSTOM_CATEGORY_ID = 12252022;
 
 export default {
 	id: "marketplace",
@@ -65,7 +65,7 @@ export default {
 						const messagesData = await getMessagesInject(messages);
 
 						const category: SearchNavigationMenuCategory = {
-							categoryId: ROSEAL_CUSTOM_CATEGORY_ID,
+							categoryId: DRIFTWOOD_CUSTOM_CATEGORY_ID,
 							assetTypeIds: [],
 							bundleTypeIds: [],
 							name: messagesData[0],
@@ -120,7 +120,7 @@ export default {
 							"includeNotForSale",
 						);
 
-						if (value.current.category.categoryId === ROSEAL_CUSTOM_CATEGORY_ID) {
+						if (value.current.category.categoryId === DRIFTWOOD_CUSTOM_CATEGORY_ID) {
 							if (!currentDescriptor?.get) {
 								Object.defineProperty(value.current, "includeNotForSale", {
 									get: () => true,

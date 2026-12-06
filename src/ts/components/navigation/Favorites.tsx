@@ -25,7 +25,7 @@ export default function NavigationFavorites({ useNewNav }: NavigationFavoritesPr
 						? getUserFavoritesLink(authenticatedUser.userId, featureData?.[1])
 						: undefined
 				}
-				iconComponent={<MdOutlineBookmarkOutlined className="roseal-icon" />}
+				iconComponent={<MdOutlineBookmarkOutlined className="driftwood-icon" />}
 				regex={USER_FAVORITES_REGEX}
 			>
 				{getMessage("navigation.favorites")}

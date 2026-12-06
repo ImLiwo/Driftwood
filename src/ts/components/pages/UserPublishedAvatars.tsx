@@ -1,4 +1,4 @@
-import { RESTError } from "@roseal/http-client";
+import { RESTError } from "@driftwood/http-client";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import {
@@ -151,7 +151,7 @@ export default function UserPublishedAvatars({ userId }: UserPublishedAvatarsPro
 									<ItemContextMenu containerClassName="look-context-menu">
 										<button
 											type="button"
-											className="roseal-btn"
+											className="driftwood-btn"
 											onClick={() => {
 												deleteUserLook({
 													lookId: look.id,

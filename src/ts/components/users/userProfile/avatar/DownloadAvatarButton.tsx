@@ -26,7 +26,7 @@ export default function Download3DAvatarButton({ userId }: Download3DAvatarButto
 		<a
 			href={downloadUrl}
 			download={`${profileData?.names.username ?? userId} avatar.zip`}
-			className="download-avatar-file-btn roseal-user-profile-btn foundation-web-button"
+			className="download-avatar-file-btn driftwood-user-profile-btn foundation-web-button"
 		>
 			<span>{getMessage("user.avatar.download3DAvatar")}</span>
 		</a>

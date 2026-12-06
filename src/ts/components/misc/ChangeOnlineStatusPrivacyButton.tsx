@@ -106,14 +106,14 @@ export default function ChangeOnlineStatusPrivacyButton({
 				<li
 					id="online-status-privacy-switcher"
 					className={classNames("navbar-icon-item", {
-						"roseal-disabled": !settingValue,
+						"driftwood-disabled": !settingValue,
 					})}
 				>
 					<button type="button" className="btn-generic-navigation">
 						<span id="nav-online-status-privacy-icon" className="rbx-menu-item">
-							<type.icon className="roseal-icon" />
+							<type.icon className="driftwood-icon" />
 						</span>
-						<MdOutlineVisibility className="rbx-menu-item-corner roseal-icon" />
+						<MdOutlineVisibility className="rbx-menu-item-corner driftwood-icon" />
 					</button>
 				</li>
 			}
@@ -125,20 +125,20 @@ export default function ChangeOnlineStatusPrivacyButton({
 				</div>
 				<ul
 					className={classNames("nav-privacy-option-list", {
-						"roseal-disabled": loading,
+						"driftwood-disabled": loading,
 					})}
 				>
 					{PRIVACY_LEVELS.map((level) => (
 						<li key={level.type} className="privacy-option">
 							<button
-								className={classNames("roseal-btn privacy-option-btn", {
+								className={classNames("driftwood-btn privacy-option-btn", {
 									selected: settingValue === level.type,
 								})}
 								type="button"
 								onClick={() => onClick(level.type)}
 							>
 								<span className="nav-privacy-popover-icon">
-									<level.icon className="roseal-icon" />
+									<level.icon className="driftwood-icon" />
 								</span>
 								<span className="nav-privacy-popover-label">
 									{getMessage(

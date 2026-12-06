@@ -54,7 +54,7 @@ export default function CopyShareLinkButton({ type, id }: CopyShareLinkButtonPro
 	}, [type, id]);
 
 	return (
-		<li id="copy-share-link-li" data-share-link-type={type} className="roseal-menu-item">
+		<li id="copy-share-link-li" data-share-link-type={type} className="driftwood-menu-item">
 			<button
 				type="button"
 				className="copy-share-link-btn"

@@ -59,7 +59,7 @@ export default function PresenceStatusIcon({
 	}
 
 	const statusClassName = classNames("presence-status-label", linkClassName, {
-		"roseal-offline-icon": presenceType.type === "Offline",
+		"driftwood-offline-icon": presenceType.type === "Offline",
 	});
 	const statusTitle = presenceType.type !== "Offline" ? presence.lastLocation : undefined;
 

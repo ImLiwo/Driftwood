@@ -141,7 +141,7 @@ export default function FriendsListCard({
 								show={showPopover ? true : undefined}
 								placement="bottom"
 								container={ref}
-								className={classNames("roseal-friend-tile-dropdown", {
+								className={classNames("driftwood-friend-tile-dropdown", {
 									"in-game": isInGame,
 								})}
 								rootClose={false}
@@ -253,7 +253,7 @@ export default function FriendsListCard({
 										<div className="in-game-friend-card">
 											<div className="friend-tile-game-card-container">
 												<div className="friend-tile-game-card">
-													<MdOutlineBlock className="roseal-icon game-card-thumb" />
+													<MdOutlineBlock className="driftwood-icon game-card-thumb" />
 												</div>
 											</div>
 											<div className="friend-presence-info">
@@ -302,7 +302,7 @@ export default function FriendsListCard({
 														joinStatus?.disabled !== false
 													}
 													className={classNames({
-														"roseal-grayscale":
+														"driftwood-grayscale":
 															joinStatus?.disabled === true,
 													})}
 													onClick={joinUser}

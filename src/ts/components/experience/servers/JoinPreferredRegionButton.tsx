@@ -27,7 +27,7 @@ export default function JoinPreferredRegionButton({ active }: JoinPreferredRegio
 					type="growth"
 					onClick={toggleActive}
 				>
-					<MdOutlineMapSearchFilled className="roseal-icon" />
+					<MdOutlineMapSearchFilled className="driftwood-icon" />
 				</Button>
 			}
 		>

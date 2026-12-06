@@ -86,9 +86,9 @@ export function FolderCustomizationModal({
 				</div>
 				<div className="edit-color">
 					<span>{getMessage("group.list.customizeFolderModal.color")}</span>
-					<div className="roseal-color-group">
+					<div className="driftwood-color-group">
 						<input
-							className="roseal-color-input circular-input"
+							className="driftwood-color-input circular-input"
 							type="color"
 							value={newColor}
 							onBlur={(e) => {

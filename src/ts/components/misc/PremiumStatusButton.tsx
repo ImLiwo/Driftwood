@@ -189,14 +189,14 @@ export default function PremiumStatusButton() {
 					>
 						<span id="nav-subscription-status-icon" className="rbx-menu-item">
 							{isPlus ? (
-								<span className="icon-regular-roblox-plus icon roseal-icon" />
+								<span className="icon-regular-roblox-plus icon driftwood-icon" />
 							) : (
 								<Icon name="premium" size="medium" />
 							)}
 						</span>
 						{showAlertCircle && !alertCircleDismissed && (
 							<span id="nav-subscription-status-icon-dot" className="rbx-menu-item">
-								<MdOutlineCircle className="roseal-icon" />
+								<MdOutlineCircle className="driftwood-icon" />
 							</span>
 						)}
 					</button>

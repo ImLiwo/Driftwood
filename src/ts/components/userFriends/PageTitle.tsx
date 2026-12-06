@@ -47,7 +47,7 @@ export default function FriendsPageTitle({
 								})}
 								onClick={onRefresh}
 							>
-								<MdOutlineRefresh className="roseal-icon" />
+								<MdOutlineRefresh className="driftwood-icon" />
 							</button>
 						}
 					>
@@ -68,9 +68,9 @@ export default function FriendsPageTitle({
 								}}
 							>
 								{sortOrder === "Desc" ? (
-									<MdOutlineArrowDownward className="roseal-icon" />
+									<MdOutlineArrowDownward className="driftwood-icon" />
 								) : (
-									<MdOutlineArrowUpward className="roseal-icon" />
+									<MdOutlineArrowUpward className="driftwood-icon" />
 								)}
 							</button>
 						}

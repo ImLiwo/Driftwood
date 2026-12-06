@@ -1,7 +1,7 @@
 import { useState } from "preact/hooks";
 import { SEAL_EMOJI_COMPONENT } from "src/ts/constants/preact";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
-import { getRoSealSiteLink } from "src/ts/utils/links";
+import { getDriftwoodPrivacyPolicyLink } from "src/ts/utils/links";
 import SimpleModal from "../core/modal/SimpleModal";
 
 export type AgreementsUpdatedModalProps = {
@@ -14,7 +14,7 @@ export default function AgreementsUpdatedModal({ accept }: AgreementsUpdatedModa
 
 	return (
 		<SimpleModal
-			id="roseal-agreements-updated-modal"
+			id="driftwood-agreements-updated-modal"
 			size="sm"
 			title={getMessage("auModal.title", {
 				sealEmoji: SEAL_EMOJI_COMPONENT,
@@ -40,7 +40,7 @@ export default function AgreementsUpdatedModal({ accept }: AgreementsUpdatedModa
 						className="text-link"
 						target="_blank"
 						rel="noreferrer"
-						href={getRoSealSiteLink("privacy-policy")}
+						href={getDriftwoodPrivacyPolicyLink()}
 						onClick={() => {
 							setClickedLink(true);
 						}}

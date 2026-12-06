@@ -74,7 +74,7 @@ export default function GroupCard({
 				)}
 			</div>
 			{leaveGroup && (
-				<button type="button" className="roseal-btn leave-group-btn">
+				<button type="button" className="driftwood-btn leave-group-btn">
 					<Icon
 						name="close"
 						size="16x16"

@@ -244,7 +244,7 @@ export default function ItemSales({ itemId, itemType, isAvatarItem, universeId }
 						</span>
 						{(data.hasMoreRevenue || itemType === "GamePass") && (
 							<Tooltip
-								button={<MdOutlineInfo className="more-info-btn roseal-icon" />}
+								button={<MdOutlineInfo className="more-info-btn driftwood-icon" />}
 								placement="top"
 							>
 								{getMessage(

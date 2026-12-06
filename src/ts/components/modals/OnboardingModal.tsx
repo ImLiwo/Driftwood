@@ -2,7 +2,7 @@ import { useState } from "preact/hooks";
 import { SEAL_EMOJI_COMPONENT } from "src/ts/constants/preact";
 import { getLangNamespace } from "src/ts/helpers/domInvokes";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
-import { getRoSealChangelogLink, getRoSealSettingsLink } from "src/ts/utils/links";
+import { getDriftwoodChangelogLink, getDriftwoodSettingsLink } from "src/ts/utils/links";
 import Icon from "../core/Icon";
 import SimpleModal from "../core/modal/SimpleModal";
 import usePromise from "../hooks/usePromise";
@@ -19,7 +19,7 @@ export default function OnboardingModal({ type, accept }: OnboardingModalProps) 
 
 	return (
 		<SimpleModal
-			id="roseal-onboarding-modal"
+			id="driftwood-onboarding-modal"
 			size="sm"
 			title={getMessage(`onboardingModal.title.${type}`, {
 				sealEmoji: SEAL_EMOJI_COMPONENT,
@@ -32,7 +32,7 @@ export default function OnboardingModal({ type, accept }: OnboardingModalProps) 
 					type: "neutral",
 					text: getMessage("onboardingModal.neutral"),
 					onClick: () => {
-						accept().finally(() => globalThis.open(getRoSealSettingsLink()));
+						accept().finally(() => globalThis.open(getDriftwoodSettingsLink()));
 					},
 				},
 				{
@@ -47,7 +47,7 @@ export default function OnboardingModal({ type, accept }: OnboardingModalProps) 
 			{getMessage(`onboardingModal.body.${type}`, {
 				changelogLink: (contents: string) => (
 					<a
-						href={getRoSealChangelogLink("2.0.0")}
+						href={getDriftwoodChangelogLink()}
 						className="text-link"
 						target="_blank"
 						rel="noreferrer"
@@ -77,7 +77,7 @@ export default function OnboardingModal({ type, accept }: OnboardingModalProps) 
 											</li>
 											<li className="active">
 												<button type="button">
-													{getMessage("rosealSettings", {
+													{getMessage("driftwoodSettings", {
 														sealEmoji: SEAL_EMOJI_COMPONENT,
 													})}
 												</button>

@@ -105,7 +105,7 @@ export default function PrivateServerLink({
 					linkCode,
 					overridePlatformType: deviceMeta?.platformType,
 					gameJoinAttemptId: crypto.randomUUID(),
-					joinOrigin: "RoSealFetchInfo",
+					joinOrigin: "DriftwoodFetchInfo",
 				}).then((data) => {
 					const realOwnerId = data?.data?.privateServer?.ownerUserId;
 

@@ -32,7 +32,7 @@ export default {
 			featureValueIs("customizeHomeSortsLayout", true, () => {
 				const el = <CustomizeLayoutButton state={state} />;
 
-				return watch("#roseal-home-header, #HomeContainer > .section", (section) => {
+				return watch("#driftwood-home-header, #HomeContainer > .section", (section) => {
 					if (section.parentElement?.querySelector("#customize-home-layout-btn")) {
 						return;
 					}
@@ -67,7 +67,7 @@ export default {
 				return watch(".game-home-page-container .friend-carousel-container", async (el) => {
 					let overrideRows: number | undefined;
 					const overrideRowsStr = getComputedStyle(el).getPropertyValue(
-						"--roseal-override-connection-rows",
+						"--driftwood-override-connection-rows",
 					);
 
 					if (overrideRowsStr?.length) {

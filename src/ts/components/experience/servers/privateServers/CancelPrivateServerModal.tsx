@@ -30,7 +30,7 @@ export default function CancelPrivateServerModal({
 	return (
 		<SimpleModal
 			show={show}
-			className="roseal-cancel-private-server-modal"
+			className="driftwood-cancel-private-server-modal"
 			title={getMessage("experience.servers.cancelPrivateServerModal.title", {
 				sealEmoji: SEAL_EMOJI_COMPONENT,
 			})}

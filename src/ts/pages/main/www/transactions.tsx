@@ -59,7 +59,7 @@ export default {
 				const rate = conversions.usd[currency.toLowerCase()];
 				if (!currency) return;
 
-				watch(".roseal-devex-transaction-amount", (data) => {
+				watch(".driftwood-devex-transaction-amount", (data) => {
 					const devexAmount = Math.abs(
 						Number.parseInt(data.dataset.devexAmount || "0", 10),
 					);

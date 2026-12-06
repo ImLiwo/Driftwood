@@ -370,7 +370,7 @@ export default function AvatarAssetContainer({ assetId }: AvatarAssetContainerPr
 	const itemOwnedPopover = !!itemInstances?.data.length && (
 		<span
 			className={classNames("item-owned", {
-				"roseal-item-owned": viewObtainedDatesPopoverEnabled,
+				"driftwood-item-owned": viewObtainedDatesPopoverEnabled,
 			})}
 		>
 			<div className="label-checkmark">
@@ -757,7 +757,7 @@ export default function AvatarAssetContainer({ assetId }: AvatarAssetContainerPr
 												)}
 												{data.description && (
 													<ItemField
-														className="roseal-toggle-target"
+														className="driftwood-toggle-target"
 														title={getMessage("item.description")}
 													>
 														<ToggleTarget

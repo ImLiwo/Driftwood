@@ -46,7 +46,7 @@ export default function CommunityJoinedDate({ groupId }: CommunityJoinedDateProp
 	return (
 		<>
 			{joinedDate && (
-				<span className="profile-insight-pill flex items-center bg-surface-300 radius-circle text-caption-medium padding-x-medium padding-y-xsmall roseal-joined-date roseal-community-insight">
+				<span className="profile-insight-pill flex items-center bg-surface-300 radius-circle text-caption-medium padding-x-medium padding-y-xsmall driftwood-joined-date driftwood-community-insight">
 					{getMessage("group.joined", {
 						date:
 							tooltipTimeType !== undefined ? (

@@ -42,7 +42,7 @@ export default function PlaceUpVoteRatio({ placeId, days }: PlaceUpVoteRatioProp
 				)}
 				{recentRatio && (
 					<div id="recent-upvote-ratio" className="text small">
-						<Tooltip button={<MdOutlineInfoIcon className="roseal-icon" />}>
+						<Tooltip button={<MdOutlineInfoIcon className="driftwood-icon" />}>
 							{getMessage("experience.voting.recentUpVoteRatio.tooltip", {
 								days: asLocaleString(days),
 							})}

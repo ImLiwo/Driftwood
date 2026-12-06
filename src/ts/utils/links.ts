@@ -5,7 +5,7 @@ import {
 	getMastodonLink,
 	getRobloxUrl,
 	getRolimonsUrl,
-	getRoSealWebsiteUrl,
+	getDriftwoodWebsiteUrl,
 	getXLink,
 } from "./baseUrls.ts";
 import currentUrl from "./currentUrl.ts";
@@ -105,8 +105,8 @@ export function getRobloxSettingsLink(tab?: string) {
 	return getLink("www", `/my/account${tab ? `#!/${tab}` : ""}`);
 }
 
-export function getRoSealSettingsLink(target?: string) {
-	return getLink("www", `/my/account?roseal${target ? `=${target}` : ""}`);
+export function getDriftwoodSettingsLink(target?: string) {
+	return getLink("www", `/my/account?driftwood${target ? `=${target}` : ""}`);
 }
 
 export function getEditAvatarLink() {
@@ -206,22 +206,43 @@ export function getRobloxSupportUrl() {
 	return getLink("www", "/support");
 }
 
-export function getRoSealSiteLink(path = "") {
-	return `http${import.meta.env.IS_DEV_WWW_ACCESSIBLE ? "" : "s"}://${getRoSealWebsiteUrl("")}/${path}`;
+// Driftwood has no website of its own; these point at the GitHub repository
+export function getDriftwoodSiteLink(path = "") {
+	return `${getDriftwoodWebsiteUrl("")}${path ? `/${path}` : ""}`;
 }
 
-export function getRoSealChangelogLink(path = "") {
-	return getRoSealSiteLink(`changelogs#${path}`);
+export function getDriftwoodChangelogLink(version = "") {
+	return getDriftwoodSiteLink(version ? `releases/tag/v${version}` : "releases");
 }
 
-export function getRoSealFriendInviteLink(code: string) {
-	return getRoSealSiteLink(`friend-invite?code=${code}`);
+export function getDriftwoodPrivacyPolicyLink() {
+	return getDriftwoodSiteLink("blob/main/PRIVACY.md");
 }
 
-export function getRoSealServerJoinLink(data: Record<string, string | undefined>) {
-	return getRoSealSiteLink(
-		`join?${new URLSearchParams(data as Record<string, string>).toString()}`,
-	);
+// Roblox's own friend invite share link, so it works for people without Driftwood
+export function getDriftwoodFriendInviteLink(code: string) {
+	return `https://${getRobloxUrl("www", `/share-links?type=FriendInvite&code=${code}`)}`;
+}
+
+export const DRIFTWOOD_JOIN_PATH = "/driftwood/join";
+
+export function getDriftwoodServerJoinLink(data: Record<string, string | undefined>) {
+	// Public servers can be joined through Roblox's own link, which works without Driftwood
+	if (data.placeId && data.gameInstanceId && !data.accessCode) {
+		return `https://${getRobloxUrl(
+			"www",
+			`/games/start?${new URLSearchParams({
+				placeId: data.placeId,
+				gameInstanceId: data.gameInstanceId,
+			}).toString()}`,
+		)}`;
+	}
+
+	// Private servers by access code need Driftwood, which handles this page (pages/main/www/driftwood-join.tsx)
+	return `https://${getRobloxUrl(
+		"www",
+		`${DRIFTWOOD_JOIN_PATH}?${new URLSearchParams(filterObject(data) as Record<string, string>).toString()}`,
+	)}`;
 }
 
 export function getBuyMeACoffeeLink(path = "") {
