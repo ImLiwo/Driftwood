@@ -212,7 +212,7 @@ export function getDriftwoodSiteLink(path = "") {
 }
 
 export function getDriftwoodChangelogLink(version = "") {
-	return getDriftwoodSiteLink(version ? `releases/tag/v${version}` : "releases");
+	return getDriftwoodSiteLink(version ? `releases/tag/${version}` : "releases");
 }
 
 export function getDriftwoodPrivacyPolicyLink() {
