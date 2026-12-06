@@ -15,7 +15,10 @@ export default function UserProfileField({
 	...otherProps
 }: UserProfileFieldProps) {
 	return (
-		<li className={classNames("profile-stat driftwood-profile-stat", className)} {...otherProps}>
+		<li
+			className={classNames("profile-stat driftwood-profile-stat", className)}
+			{...otherProps}
+		>
 			<p className="text-label">{title}</p>
 			{children}
 		</li>

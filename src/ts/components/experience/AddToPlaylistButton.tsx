@@ -117,9 +117,12 @@ export default function AddToPlaylistButton({ universeId }: AddToPlaylistButtonP
 										<li key={sort.id} className="playlist-item-container">
 											<button
 												type="button"
-												className={classNames("driftwood-btn playlist-item", {
-													"is-added": isAdded,
-												})}
+												className={classNames(
+													"driftwood-btn playlist-item",
+													{
+														"is-added": isAdded,
+													},
+												)}
 												onClick={() => {
 													const newItems = [...sort.items];
 													if (!isAdded) {

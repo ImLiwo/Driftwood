@@ -12,9 +12,9 @@ import { multigetUniversesByIds } from "src/ts/helpers/requests/services/univers
 import { blockedItemsKeywordToRegEx } from "src/ts/utils/blockedItems";
 import { getAssetTypeData } from "src/ts/utils/itemTypes";
 import {
+	getDriftwoodSettingsLink,
 	getGeneralReportAbuseLink,
 	getGeneralReportAbuseLinkV2,
-	getDriftwoodSettingsLink,
 } from "src/ts/utils/links";
 import Button from "../core/Button";
 import AgentMentionContainer from "../core/items/AgentMentionContainer";
@@ -394,7 +394,10 @@ export default function ItemBlockedScreen({
 					{getMessage(`item.viewBlocked.footer.${translationPrefix}.${blockedType}`, {
 						keyword: <span className="blocked-keyword">{keywords[0]}</span>,
 						settingsLink: (contents: string) => (
-							<a href={getDriftwoodSettingsLink("blocked_items")} className="text-link">
+							<a
+								href={getDriftwoodSettingsLink("blocked_items")}
+								className="text-link"
+							>
 								{contents}
 							</a>
 						),

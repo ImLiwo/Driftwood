@@ -342,7 +342,10 @@ export function transformState(
 		}
 	}
 	for (const sort of secondSorts) {
-		if (startingSecondIndex === -1 || !String(sort.sort.topicId).startsWith("driftwoodCustom_")) {
+		if (
+			startingSecondIndex === -1 ||
+			!String(sort.sort.topicId).startsWith("driftwoodCustom_")
+		) {
 			newState.push(sort.sort);
 		} else {
 			newState.splice(startingSecondIndex - 1, 0, sort.sort);

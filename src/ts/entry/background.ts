@@ -8,20 +8,20 @@ if (import.meta.env.IS_DEV_WS_ACCESSIBLE) {
 	keepAliveServiceWorker();
 }
 
-import { alarmListeners } from "#pages/background-alarms";
-import { messageListeners } from "#pages/background-listeners";
 import { COOKIE_HEADER_NAME } from "@driftwood/http-client";
 import { DRIFTWOOD_TRACKING_HEADER_NAME } from "scripts/build/constants";
 import type { AuthenticatedUserWithCreatedAndBadge } from "src/types/dataTypes";
+import { alarmListeners } from "#pages/background-alarms";
+import { messageListeners } from "#pages/background-listeners";
 import {
 	ACCOUNTS_DISCOVERY_FEATURE_ID,
 	ACCOUNTS_FEATURE_ID,
 	ACCOUNTS_RULES_SESSION_CACHE_STORAGE_KEY,
 	ACCOUNTS_UPDATE_TABS_FEATURE_ID,
 	type AccountsRulesStorageValue,
+	DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME,
 	ROBLOX_ACCOUNT_LIMIT,
 	ROBLOX_COOKIES,
-	DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME,
 	SET_COOKIE_STORE_DOMAIN,
 	type StoredAccount,
 	UNENCRYPTED_ACCOUNTS_STORAGE_KEY,
@@ -87,8 +87,8 @@ import { keepAliveServiceWorker } from "../utils/background/misc";
 import { getRobloxUrl } from "../utils/baseUrls";
 import { deepLinksParser } from "../utils/deepLinks";
 import {
-	getHomePageUrl,
 	getDriftwoodSettingsLink,
+	getHomePageUrl,
 	getTradesLink,
 	getUserProfileLink,
 } from "../utils/links";

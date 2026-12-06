@@ -18,7 +18,9 @@ const VARIANTS = {
 const template = await Bun.file(`${ICON_DIR}/driftwood.svg`).text();
 
 for (const [suffix, colors] of Object.entries(VARIANTS)) {
-	const svg = template.replaceAll("{{BG_TOP}}", colors.top).replaceAll("{{BG_BOTTOM}}", colors.bottom);
+	const svg = template
+		.replaceAll("{{BG_TOP}}", colors.top)
+		.replaceAll("{{BG_BOTTOM}}", colors.bottom);
 
 	for (const size of SIZES) {
 		const png = new Resvg(svg, { fitTo: { mode: "width", value: size } }).render().asPng();

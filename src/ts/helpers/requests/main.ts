@@ -3,9 +3,9 @@ import { HBAClient } from "roblox-bat";
 import { DRIFTWOOD_ACCOUNT_TOKEN_SEARCH_PARAM_NAME } from "src/ts/constants/accountsManager.ts";
 import { camelizeObject } from "src/ts/utils/objects.ts";
 import {
-	type PlatformType,
 	DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
 	DRIFTWOOD_TRACKING_HEADER_NAME,
+	type PlatformType,
 } from "../../../../scripts/build/constants.ts";
 import { getRobloxCDNUrl, getRobloxUrl } from "../../utils/baseUrls.ts";
 import { bypassCORSFetch } from "./utils/bypassCORSFetch.ts";

@@ -29,7 +29,7 @@ import {
 import {
 	type AvatarBundleType,
 	multigetBundlesByIds,
-    removeUserLookFavorite,
+	removeUserLookFavorite,
 } from "src/ts/helpers/requests/services/marketplace";
 import { storage } from "src/ts/helpers/storage";
 import type { InventoryCategoryData } from "src/ts/specials/handleInventorySorting";
@@ -165,8 +165,7 @@ export default function UserInventorySortOptions({
 		if (categoryData?.category?.categoryType === "Avatars") {
 			return {
 				isDeletingSupported: isViewingAuthenticatedUser && isFavoritesPage,
-				isArchivingSupported:
-					false,
+				isArchivingSupported: false,
 				isCountingSupported: false,
 				isArchivedPage: false,
 				isAvatarItem: true,
@@ -419,11 +418,13 @@ export default function UserInventorySortOptions({
 							.catch(() => false),
 					);
 				} else if (item.type === "Look") {
-					promises.push(removeUserLookFavorite({
-						id: item.id.toString(),
-					})
-						.then(() => true)
-						.catch(() => false));
+					promises.push(
+						removeUserLookFavorite({
+							id: item.id.toString(),
+						})
+							.then(() => true)
+							.catch(() => false),
+					);
 				}
 			} else if (item.type === "Asset") {
 				promises.push(

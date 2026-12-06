@@ -10,13 +10,13 @@ import * as sass from "sass-embedded";
 import { STATIC_RULES_START_ID } from "src/ts/constants/dnrRules.ts";
 import {
 	DEFAULT_OUTDIR,
+	DRIFTWOOD_GITHUB_REPOSITORY,
+	DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
+	DRIFTWOOD_TRACKING_HEADER_NAME,
 	getDomains,
 	getUserAgentOverrides,
 	type I18nFile,
 	type Manifest,
-	DRIFTWOOD_GITHUB_REPOSITORY,
-	DRIFTWOOD_OVERRIDE_PLATFORM_TYPE_HEADER_NAME,
-	DRIFTWOOD_TRACKING_HEADER_NAME,
 	SCSS_ENTRYPOINT,
 	TARGETS,
 	type Target,
@@ -167,13 +167,18 @@ function replaceTextVariable(
 		devServers,
 	);
 
-	return text
-		.replaceAll(/{ROBLOX_DOMAIN\('(.+?)'\)}/g, ROBLOX_DOMAIN.replace("{service}", "$1"))
-		.replaceAll(/{ROBLOX_CDN_DOMAIN\('(.+?)'\)}/g, ROBLOX_CDN_DOMAIN.replace("{service}", "$1"))
-		// Match patterns can't include a port
-		.replaceAll(/{DRIFTWOOD_DATA_DOMAIN}/g, DRIFTWOOD_DATA_DOMAIN.split(":")[0])
-		.replaceAll(/{ROLIMONS_DOMAIN\('(.+?)'\)}/g, ROLIMONS_DOMAIN.replace("{service}", "$1"))
-		.replaceAll(/{DRIFTWOOD_TRACKING_HEADER_NAME}/g, DRIFTWOOD_TRACKING_HEADER_NAME);
+	return (
+		text
+			.replaceAll(/{ROBLOX_DOMAIN\('(.+?)'\)}/g, ROBLOX_DOMAIN.replace("{service}", "$1"))
+			.replaceAll(
+				/{ROBLOX_CDN_DOMAIN\('(.+?)'\)}/g,
+				ROBLOX_CDN_DOMAIN.replace("{service}", "$1"),
+			)
+			// Match patterns can't include a port
+			.replaceAll(/{DRIFTWOOD_DATA_DOMAIN}/g, DRIFTWOOD_DATA_DOMAIN.split(":")[0])
+			.replaceAll(/{ROLIMONS_DOMAIN\('(.+?)'\)}/g, ROLIMONS_DOMAIN.replace("{service}", "$1"))
+			.replaceAll(/{DRIFTWOOD_TRACKING_HEADER_NAME}/g, DRIFTWOOD_TRACKING_HEADER_NAME)
+	);
 }
 
 export type WriteDNRRuleProps = {
@@ -244,10 +249,15 @@ export function writeDNRRules({
 								{
 									header: CONTENT_SECURITY_POLICY_HEADER_NAME,
 									operation: "set",
-									value: cspPolicy.replace(
-										"img-src 'self'",
-										`img-src 'self' ${TWEMOJI_EMOJI_BASE_URL} ${FLUENTUI_EMOJI_BASE_URL}`,
-									).replace('script-src', `script-src ${ROBLOX_DOMAIN.replace(/{service}/, "www-assets")}`),
+									value: cspPolicy
+										.replace(
+											"img-src 'self'",
+											`img-src 'self' ${TWEMOJI_EMOJI_BASE_URL} ${FLUENTUI_EMOJI_BASE_URL}`,
+										)
+										.replace(
+											"script-src",
+											`script-src ${ROBLOX_DOMAIN.replace(/{service}/, "www-assets")}`,
+										),
 								},
 							],
 						},

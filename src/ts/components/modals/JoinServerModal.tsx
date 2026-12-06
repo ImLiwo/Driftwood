@@ -12,13 +12,13 @@ import { getMessage, getMessageKeysWithPrefix } from "src/ts/helpers/i18n/getMes
 import { asLocaleString, getAbsoluteTime } from "src/ts/helpers/i18n/intlFormats";
 import { onNotificationType } from "src/ts/helpers/notifications";
 import { profileProcessor } from "src/ts/helpers/processors/profileProcessor";
+import { getRobloxDataCenters } from "src/ts/helpers/requests/services/driftwood";
 import {
 	getMatchmadeServerData,
 	getPrivateServerData,
 	getServerInstanceData,
 } from "src/ts/helpers/requests/services/join";
 import { multigetPlacesByIds } from "src/ts/helpers/requests/services/places";
-import { getRobloxDataCenters } from "src/ts/helpers/requests/services/driftwood";
 import { getRobloxCDNUrl } from "src/ts/utils/baseUrls";
 import { getDeviceMeta, getPlaceLauncherData } from "src/ts/utils/context";
 import {

@@ -13,6 +13,7 @@ import {
 } from "src/ts/helpers/requests/services/account";
 import { multigetLatestAssetsVersions } from "src/ts/helpers/requests/services/assets";
 import { getRobloxDataCenters } from "src/ts/helpers/requests/services/driftwood";
+import { getUniversePrivateServersSettings } from "src/ts/helpers/requests/services/privateServers";
 import {
 	getClientVersion,
 	getUserEnrollmentChannel,
@@ -34,7 +35,6 @@ import {
 	type ServersTabContextData,
 } from "./ServersTabProvider";
 import { getDistanceLatLong } from "./utils";
-import { getUniversePrivateServersSettings } from "src/ts/helpers/requests/services/privateServers";
 
 export type ServersTabContentProps = Omit<
 	ServersTabContextData,

@@ -26,10 +26,10 @@ import Tooltip from "../../core/Tooltip";
 import UserLookup from "../../core/UserLookup";
 import useAuthenticatedUser from "../../hooks/useAuthenticatedUser";
 import useFeatureValue from "../../hooks/useFeatureValue";
+import useFlag from "../../hooks/useFlag";
 import usePages from "../../hooks/usePages";
 import BadgesGrid from "./Grid";
 import BadgesList from "./List";
-import useFlag from "../../hooks/useFlag";
 
 export type Filters = {
 	showActive: boolean;
@@ -195,7 +195,7 @@ export default function BadgesTabContent({ universeId }: BadgesTabContentProps) 
 		"improvedExperienceBadges.showBadgeProgress",
 		false,
 	);
-		const shouldHandleChallenge = useFlag("badges", "handleChallengeForMultigetAwardedDates");
+	const shouldHandleChallenge = useFlag("badges", "handleChallengeForMultigetAwardedDates");
 
 	const [filters, setFilters] = useState<Filters>({
 		showActive: true,
@@ -831,7 +831,9 @@ export default function BadgesTabContent({ universeId }: BadgesTabContentProps) 
 											)}
 										</span>
 										<Tooltip
-											button={<MdOutlineInfoIcon className="driftwood-icon" />}
+											button={
+												<MdOutlineInfoIcon className="driftwood-icon" />
+											}
 										>
 											{getMessage(
 												"experience.badges.filtering.countAllBadgesProgress.tooltip",

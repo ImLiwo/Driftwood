@@ -1,7 +1,7 @@
 import { LAUNCH_DATA_STORAGE_KEY } from "src/ts/constants/misc";
 import {
-	getDriftwoodLaunchData,
 	type DriftwoodLaunchData,
+	getDriftwoodLaunchData,
 } from "src/ts/helpers/requests/services/driftwood";
 import { storage } from "src/ts/helpers/storage";
 import { error } from "src/ts/utils/console";

@@ -1,4 +1,9 @@
-import { getRobloxUrl, getRolimonsUrl, getDriftwoodDataHost, getDriftwoodDataUrl } from "src/ts/utils/baseUrls.ts";
+import {
+	getDriftwoodDataHost,
+	getDriftwoodDataUrl,
+	getRobloxUrl,
+	getRolimonsUrl,
+} from "src/ts/utils/baseUrls.ts";
 import * as background from "../../communication/background.ts";
 import * as dom from "../../communication/dom.ts";
 

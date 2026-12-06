@@ -38,12 +38,12 @@ import {
 } from "src/ts/constants/friends";
 import {
 	ALLOWED_ITEMS_STORAGE_KEY,
-	allowedItemsData,
 	type AllowedItemsStorage,
+	allowedItemsData,
 	animalTextCount,
 	BLOCKED_ITEMS_STORAGE_KEY,
-	blockedItemsData,
 	type BlockedItemsStorage,
+	blockedItemsData,
 	ONBOARDING_COMPLETED_STORAGE_KEY,
 	PENDING_ROBUX_SESSION_CACHE_STORAGE_KEY,
 	ROBUX_HISTORY_STORAGE_KEY,
@@ -99,11 +99,11 @@ import {
 	type UserSettingsOptions,
 } from "src/ts/helpers/requests/services/account";
 import type { Agent } from "src/ts/helpers/requests/services/assets";
+import { getDriftwoodAlerts } from "src/ts/helpers/requests/services/driftwood";
 import {
 	type MarketplaceItemType,
 	searchItems,
 } from "src/ts/helpers/requests/services/marketplace";
-import { getDriftwoodAlerts } from "src/ts/helpers/requests/services/driftwood";
 import {
 	getUserInformedOfBan,
 	getUserVoiceSettings,
@@ -128,8 +128,8 @@ import type { CurrentServerJoinMetadata } from "src/ts/utils/gameLauncher";
 import { clearFollowUserJoinData, determineCanJoinUser } from "src/ts/utils/joinData";
 import {
 	getAvatarMarketplaceLink,
-	getListCreationsLink,
 	getDriftwoodSettingsLink,
+	getListCreationsLink,
 	getUserInventoryLink,
 } from "src/ts/utils/links";
 import { camelizeObject } from "src/ts/utils/objects";

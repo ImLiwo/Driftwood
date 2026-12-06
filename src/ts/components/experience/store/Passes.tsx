@@ -1,5 +1,9 @@
 import { useEffect, useState } from "preact/hooks";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
+import {
+	getRobloxSharedExperiencePasses,
+	type RobloxSharedExperiencePass,
+} from "src/ts/helpers/requests/services/driftwood";
 import { userOwnsItem } from "src/ts/helpers/requests/services/inventory";
 import {
 	batchGetPassOwnerships,
@@ -7,10 +11,6 @@ import {
 	listUniversePasses,
 	type UniversePassDetails,
 } from "src/ts/helpers/requests/services/passes";
-import {
-	getRobloxSharedExperiencePasses,
-	type RobloxSharedExperiencePass,
-} from "src/ts/helpers/requests/services/driftwood";
 import type { RequestedUser } from "src/ts/helpers/requests/services/users";
 import { getManagePassesLink } from "src/ts/utils/links";
 import FiltersContainer from "../../core/filters/FiltersContainer";

@@ -199,7 +199,9 @@ export default {
 				currentUrl.value.url.searchParams.has(setting),
 			)
 		) {
-			renderDriftwoodSettings(currentUrl.value.url.searchParams.get("driftwood") || "features");
+			renderDriftwoodSettings(
+				currentUrl.value.url.searchParams.get("driftwood") || "features",
+			);
 		}
 	},
 } satisfies Page;

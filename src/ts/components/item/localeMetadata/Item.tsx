@@ -79,9 +79,12 @@ export function LocalizedMetadataItem({
 
 						{description && (
 							<div
-								className={classNames("locale-description text driftwood-scrollbar", {
-									"universe-description": itemType === "Universe",
-								})}
+								className={classNames(
+									"locale-description text driftwood-scrollbar",
+									{
+										"universe-description": itemType === "Universe",
+									},
+								)}
 							>
 								{isItemMentionsEnabled ? (
 									<MentionLinkify key="mention" content={description} />

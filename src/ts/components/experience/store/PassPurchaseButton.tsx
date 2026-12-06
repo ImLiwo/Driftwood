@@ -2,8 +2,8 @@ import classNames from "classnames";
 import { useState } from "preact/hooks";
 import { sendMessage } from "src/ts/helpers/communication/dom";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
-import type { PassProductInfo } from "src/ts/helpers/requests/services/passes";
 import type { RobloxSharedExperiencePass } from "src/ts/helpers/requests/services/driftwood";
+import type { PassProductInfo } from "src/ts/helpers/requests/services/passes";
 import Button from "../../core/Button";
 import SharedPassModal from "./SharedPassModal";
 

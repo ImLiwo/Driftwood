@@ -47,7 +47,6 @@ export default function AvatarItemResellerOwned({
 
 	const showRolimonsLink = showRolimonsLinkEnabled && !!rolimonsLink && isLimited && !isUGC;
 
-
 	if (isBundle && !showRolimonsLink) return null;
 
 	if (!item?.addTime && !rolimonsLink && !isBundle)

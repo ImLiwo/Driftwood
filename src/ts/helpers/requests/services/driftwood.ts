@@ -207,7 +207,9 @@ export async function getRobloxDataCenters() {
 	).body;
 }
 
-export async function getDriftwoodExperienceCountdown({ universeId }: GetExperienceCountdownRequest) {
+export async function getDriftwoodExperienceCountdown({
+	universeId,
+}: GetExperienceCountdownRequest) {
 	const data = (
 		await httpClient.httpRequest<ExperienceCountdown[]>({
 			url: getDriftwoodDataUrl("/experience-countdowns.json"),

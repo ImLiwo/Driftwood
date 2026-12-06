@@ -1,8 +1,8 @@
 import type { ComponentType, JSX, VNode } from "preact";
 import { error } from "src/ts/utils/console.ts";
 import currentUrl from "src/ts/utils/currentUrl.ts";
-import { hijackedSymbol, hijackFunction, onSet } from "./utils.ts";
 import { watch } from "../elements.ts";
+import { hijackedSymbol, hijackFunction, onSet } from "./utils.ts";
 
 const globalComponents: [VNode, Element][] = [];
 const globalComponentCleanupFns: (() => void)[] = [];

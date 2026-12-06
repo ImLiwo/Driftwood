@@ -37,8 +37,8 @@ import {
 import {
 	listPlaceServers,
 	listPublicPlaceServers,
-	PublicPlaceServersOrderBy,
 	type PlaceServer,
+	PublicPlaceServersOrderBy,
 } from "src/ts/helpers/requests/services/places";
 import {
 	listPlacePrivateServers,

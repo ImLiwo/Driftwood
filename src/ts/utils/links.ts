@@ -2,10 +2,10 @@ import {
 	getBlueskyLink,
 	getCrowdinLink,
 	getDiscordLink,
+	getDriftwoodWebsiteUrl,
 	getMastodonLink,
 	getRobloxUrl,
 	getRolimonsUrl,
-	getDriftwoodWebsiteUrl,
 	getXLink,
 } from "./baseUrls.ts";
 import currentUrl from "./currentUrl.ts";

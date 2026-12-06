@@ -54,7 +54,11 @@ export default function InExperienceOnlyUniversesField({
 				id="driftwood-sale-universes-text"
 			>
 				{experiences ? (
-					<button type="button" className="driftwood-btn" onClick={() => setIsOpen(!isOpen)}>
+					<button
+						type="button"
+						className="driftwood-btn"
+						onClick={() => setIsOpen(!isOpen)}
+					>
 						{getMessage("avatarItem.experienceOnlySales", {
 							arrowIcon: <Icon name={isOpen ? "up" : "down"} size="16x16" />,
 						})}

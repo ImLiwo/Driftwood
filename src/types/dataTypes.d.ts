@@ -22,6 +22,10 @@ import type {
 } from "src/ts/helpers/requests/services/avatar";
 import type { SortOrder } from "src/ts/helpers/requests/services/badges";
 import type {
+	DriftwoodLaunchData,
+	RobloxExperimentVariable,
+} from "src/ts/helpers/requests/services/driftwood";
+import type {
 	ListedUserInventoryAssetDetailed,
 	ListUserInventoryCategoriesResponse,
 	UserInventoryCategory,
@@ -31,10 +35,6 @@ import type {
 	MarketplaceItemType,
 } from "src/ts/helpers/requests/services/marketplace";
 import type { RealtimeNotifications } from "src/ts/helpers/requests/services/notifications";
-import type {
-	RobloxExperimentVariable,
-	DriftwoodLaunchData,
-} from "src/ts/helpers/requests/services/driftwood";
 import type { FriendInviteData } from "src/ts/helpers/requests/services/sharelinks";
 import type { OmniSort } from "src/ts/helpers/requests/services/universes";
 import type { ListUserOnlineFriendsResponse } from "src/ts/helpers/requests/services/users";

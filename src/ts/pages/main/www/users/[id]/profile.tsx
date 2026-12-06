@@ -11,8 +11,8 @@ import UserCommunityJoinedDateGrid from "src/ts/components/users/userProfile/com
 import FilteredTextPreview from "src/ts/components/users/userProfile/FilteredTextPreview";
 import UserJoinDate from "src/ts/components/users/userProfile/JoinDate";
 import UserLastSeen from "src/ts/components/users/userProfile/LastSeen";
-import ConfirmUnfriendModal from "src/ts/components/users/userProfile/modals/ConfirmUnfriendModal";
 import MutualFriendsHeader from "src/ts/components/users/userProfile/MutualFriendsHeader";
+import ConfirmUnfriendModal from "src/ts/components/users/userProfile/modals/ConfirmUnfriendModal";
 import PlayerBadgesContainer from "src/ts/components/users/userProfile/PlayerBadgesContainer";
 import UserPortraitView from "src/ts/components/users/userProfile/PortraitView";
 import UserProfilePublishedAvatars from "src/ts/components/users/userProfile/publishedAvatars/Carousel";

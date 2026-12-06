@@ -163,7 +163,9 @@ export default function AssetConfiguration({
 									{getMessage("avatar.advanced.asset.order")}
 								</span>
 								<Tooltip
-									button={<MdOutlineInfo className="more-info-btn driftwood-icon" />}
+									button={
+										<MdOutlineInfo className="more-info-btn driftwood-icon" />
+									}
 									placement="top"
 								>
 									{getMessage("avatar.advanced.asset.order.tooltip")}

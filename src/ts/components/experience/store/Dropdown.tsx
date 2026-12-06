@@ -20,7 +20,9 @@ export default function StoreDropdown({ universeId, placeId }: StoreDropdownProp
 			"#driftwood-game-passes, #rbx-game-passes",
 		);
 		const pane = passes?.closest<HTMLElement>(".tab-pane");
-		const devProducts = document.body.querySelector<HTMLElement>("#driftwood-developer-products");
+		const devProducts = document.body.querySelector<HTMLElement>(
+			"#driftwood-developer-products",
+		);
 
 		pane?.classList.add(`show-${newState.toLowerCase()}`);
 		pane?.classList.remove(`show-${state.value.toLowerCase()}`);

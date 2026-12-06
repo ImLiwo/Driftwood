@@ -4,16 +4,15 @@ import {
 	multigetBadgesAwardedDates,
 } from "src/ts/helpers/requests/services/badges";
 import { getUserInventoryLink } from "src/ts/utils/links";
+import useFlag from "../../hooks/useFlag";
 import usePromise from "../../hooks/usePromise";
 import { PlayerBadgeContainer } from "./PlayerBadgeContainer";
-import useFlag from "../../hooks/useFlag";
 
 export type PlayerBadgesContainerProps = {
 	userId: number;
 };
 
 export default function PlayerBadgesContainer({ userId }: PlayerBadgesContainerProps) {
-
 	const shouldHandleChallenge = useFlag("badges", "handleChallengeForMultigetAwardedDates");
 	const [badges] = usePromise(
 		() =>

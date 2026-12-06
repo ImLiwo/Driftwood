@@ -1,7 +1,7 @@
 import classNames from "classnames";
 import { useState } from "preact/hooks";
-import { CUSTOM_I18N_OVERRIDE_LOCALSESSIONSTORAGE_KEY } from "src/ts/constants/i18n";
 import { I18N_LOCALES_REPOSITORY_PATH } from "src/ts/constants/driftwoodSettings";
+import { CUSTOM_I18N_OVERRIDE_LOCALSESSIONSTORAGE_KEY } from "src/ts/constants/i18n";
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import { setLocalSessionStorage } from "src/ts/helpers/storage";
 import { getDriftwoodSiteLink } from "src/ts/utils/links";

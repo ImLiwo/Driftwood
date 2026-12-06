@@ -1,9 +1,9 @@
 import { getMessage } from "src/ts/helpers/i18n/getMessage";
 import { asLocaleString } from "src/ts/helpers/i18n/intlFormats";
 import { multigetLatestAssetsVersions } from "src/ts/helpers/requests/services/assets";
-import usePromise from "../hooks/usePromise";
-import { getPlaceJoinData } from "src/ts/utils/joinData";
 import { getDeviceMeta } from "src/ts/utils/context";
+import { getPlaceJoinData } from "src/ts/utils/joinData";
+import usePromise from "../hooks/usePromise";
 export type ExeprienceDevStatsProps = {
 	universeId: number;
 	placeId: number;

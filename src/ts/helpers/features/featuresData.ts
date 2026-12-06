@@ -49,7 +49,7 @@ import {
 	TRADING_NOTIFICATIONS_FEATURE_ID,
 	TRADING_NOTIFICATIONS_STORAGE_KEY,
 } from "src/ts/constants/trades";
-import { getRolimonsUrl, getDriftwoodDataPermissionOrigin } from "src/ts/utils/baseUrls";
+import { getDriftwoodDataPermissionOrigin, getRolimonsUrl } from "src/ts/utils/baseUrls";
 import { getHomePageUrl } from "src/ts/utils/links";
 import { getDelayKey } from "src/ts/utils/misc";
 import type { FlagCall } from "../flags/flags";
@@ -1338,7 +1338,9 @@ export const sections = [
 												},
 												permissions: {
 													required: {
-														origins: [getDriftwoodDataPermissionOrigin()],
+														origins: [
+															getDriftwoodDataPermissionOrigin(),
+														],
 													},
 												},
 											},
@@ -1351,7 +1353,9 @@ export const sections = [
 												},
 												permissions: {
 													required: {
-														origins: [getDriftwoodDataPermissionOrigin()],
+														origins: [
+															getDriftwoodDataPermissionOrigin(),
+														],
 													},
 												},
 											},
@@ -1364,7 +1368,9 @@ export const sections = [
 												},
 												permissions: {
 													required: {
-														origins: [getDriftwoodDataPermissionOrigin()],
+														origins: [
+															getDriftwoodDataPermissionOrigin(),
+														],
 													},
 												},
 											},

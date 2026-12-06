@@ -1,4 +1,3 @@
-import type messagesType from "#i18n/types";
 import { sendMessage } from "src/ts/helpers/communication/dom";
 import { getMessagesInject } from "src/ts/helpers/domInvokes";
 import { featureValueIsInject } from "src/ts/helpers/features/helpersInject";
@@ -14,6 +13,7 @@ import type {
 import { getRobloxUrl } from "src/ts/utils/baseUrls";
 import { assetTypes } from "src/ts/utils/itemTypes";
 import { AVATAR_MARKETPLACE_REGEX } from "src/ts/utils/regex";
+import type messagesType from "#i18n/types";
 
 const DRIFTWOOD_CUSTOM_CATEGORY_ID = 12252022;
 
